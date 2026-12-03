@@ -104,3 +104,6 @@ footer .fine{border-top:1px solid var(--dark-rule);padding-top:20px;display:flex
 }
 @media (max-width:520px){.nav nav a[aria-current]{display:none}}
 .prose .steps{padding-left:0}
+
+.yt-cta{margin:40px 0 0;padding:20px 22px;border:1px solid var(--rule2);border-radius:6px;background:var(--paper);display:flex;flex-direction:column;gap:14px}.yt-cta p{margin:0;font-size:16px;color:var(--muted)}
+.yt{align-self:flex-start;display:inline-flex;align-items:center;gap:12px;padding:10px 20px 10px 12px;border-radius:999px;background:#FF0033;color:#fff;font-size:16px;font-weight:600;text-decoration:none;box-shadow:0 6px 20px rgba(255,0,51,.35);transition:transform .15s,filter .15s}.yt:hover{color:#fff;filter:brightness(1.08);transform:translateY(-1px)}.yt svg{flex:none}.yt small{font-family:var(--mono);font-size:12.5px;font-weight:500;opacity:.9}
