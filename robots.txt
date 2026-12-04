@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://octonaut.id/sitemap.xml
+Sitemap: https://octonaut.id/video-sitemap.xml
