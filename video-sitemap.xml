@@ -111,4 +111,256 @@
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
+  <url>
+    <loc>https://octonaut.id/belajar/mulai-litebim/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/8EITcdPlzQ0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Mengenal Antarmuka LiteBIM, Aplikasi BIM Gratis di Browser</video:title>
+      <video:description>Kenali 5 tab utama, toolbar per disiplin, menu alat, panel Level &amp; Properti, serta tampilan denah + 3D di LiteBIM, aplikasi BIM ringan yang berjalan langsung di browser tanpa instalasi.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/8EITcdPlzQ0</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-11-28T03:07:03-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/mulai-litebim/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ArL7chH3czg/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Studi Kasus Pemodelan Rumah 2 Lantai di LiteBIM</video:title>
+      <video:description>Rangkuman cepat seluruh alur pemodelan: tapak dan arah utara, grid dan level, struktur, dinding, pintu, jendela, lantai, tangga, atap otomatis, ruang, furnitur, sampai simpan proyek.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/ArL7chH3czg</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-11-28T07:24:43-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/format-ifc/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/SXxghl1ePgk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Impor File IFC dari Revit &amp; ArchiCAD ke LiteBIM</video:title>
+      <video:description>Impor file .ifc ke LiteBIM: pilih mode ganti atau tambahkan, baca laporan elemen yang dikenali (dinding, kolom, ruang, pintu, jendela, atap), lalu periksa denah dan model 3D.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/SXxghl1ePgk</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-11-28T06:42:06-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/format-ifc/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/gQPa2k-tVpE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Ekspor IFC4, JSON, CSV &amp; Excel di LiteBIM</video:title>
+      <video:description>Ekspor model ke IFC4 untuk aplikasi BIM lain, salin IFC ke clipboard, cadangkan data model sebagai JSON, dan unduh kuantitas/RAB sebagai CSV, Excel, atau PDF.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/gQPa2k-tVpE</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-11-28T06:43:03-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/analisis-energi-model-ifc/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/S9oUagGpzOo/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Analisis OTTV, Lintasan Matahari &amp; Pencahayaan di LiteBIM</video:title>
+      <video:description>Lihat ringkasan analisis, hitung OTTV sesuai SNI 6389 per orientasi fasad, simulasikan lintasan matahari dan radiasi fasad, serta cek pencahayaan alami tiap ruang.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/S9oUagGpzOo</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-11-28T06:43:21-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/digital-twin-gedung/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ppmszgcQqEE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Kembar: Aplikasi Gratis Digital Twin Gedung dari Model IFC</video:title>
+      <video:description>Kenalan dengan Kembar, aplikasi kembaran digital gedung yang berjalan langsung di browser.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/ppmszgcQqEE</video:player_loc>
+      <video:duration>120</video:duration>
+      <video:publication_date>2026-12-02T21:01:58-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/digital-twin-gedung/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/FgJdR4q61o0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Data AIM ISO 19650-3 &amp; Register Aset dari Model IFC</video:title>
+      <video:description>Susun data AIM sesuai ISO 19650-3 dan register aset langsung dari model IFC.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/FgJdR4q61o0</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-02T20:59:25-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/bim-dan-gis/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/kgM8AA91H3E/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Buka Model IFC dari BIM: Elemen &amp; Georeferensi</video:title>
+      <video:description>Buka model IFC, periksa georeferensi, tipe elemen, dan properti, lalu pakai koordinat IFC sebagai lokasi aset.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/kgM8AA91H3E</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-11-29T04:08:08-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/bim-dan-gis/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/PLGa0no8j5g/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>GIM: Aplikasi Gratis Peta Aset Infrastruktur, IoT &amp; Satelit</video:title>
+      <video:description>Kenalan dengan GIM: peta aset infrastruktur dengan sensor IoT, laporan gangguan, perawatan, model 3D, medan DEM, dan citra satelit mingguan dalam satu aplikasi browser.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/PLGa0no8j5g</video:player_loc>
+      <video:duration>120</video:duration>
+      <video:publication_date>2026-11-29T03:57:49-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/kontur-dan-cut-fill/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/sIAUNZrjUI0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Hitung Galian &amp; Timbunan (Cut/Fill) Otomatis</video:title>
+      <video:description>Bandingkan tanah eksisting dengan titik desain CSV, atur grid hitung dan faktor tanah, lalu baca volume galian dan timbunan.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/sIAUNZrjUI0</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-11-28T16:22:53-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/kontur-dan-cut-fill/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/HOxBoOFzj9Y/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Gambar Kontur &amp; Potongan Tanah Otomatis</video:title>
+      <video:description>Atur kertas, skala, label kontur, elevasi titik, dan grid koordinat, lalu buat potongan tanah otomatis atau dari denah dengan skala horizontal dan vertikal.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/HOxBoOFzj9Y</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-11-28T16:22:27-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/kurva-s-dan-progres-proyek/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/mdCVUmSWOZI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Hitung SPI &amp; Kurva S Proyek Otomatis</video:title>
+      <video:description>Kinerja jadwal EVM, SPI per pekerjaan, aktivitas penyumbang keterlambatan.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/mdCVUmSWOZI</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:04:58-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/kurva-s-dan-progres-proyek/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/zQ1Azw7gqlM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Simulasi Jadwal 4D Progres Proyek di Model</video:title>
+      <video:description>Lihat elemen finish, terlambat dan belum mulai, putar jadwal 4D per minggu.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/zQ1Azw7gqlM</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:43:10-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/pra-desain-tapak-dan-program-ruang/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/wfPz9cCCH9Q/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Ukuran Tapak dari Sertifikat Tanah</video:title>
+      <video:description>Isi ukuran lahan dengan mode persegi, sisi dan diagonal, atau koordinat titik, hitung diagonal dari luas sertifikat, dan tentukan sisi jalan serta arah hadap.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/wfPz9cCCH9Q</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T20:14:21-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/pra-desain-tapak-dan-program-ruang/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/4RvpPMlAtco/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Program Ruang Rumah Otomatis dari Jumlah Penghuni</video:title>
+      <video:description>Pilih fungsi bangunan, isi jumlah penghuni dan kendaraan, lalu dapatkan program ruang dan luas bangunan secara otomatis.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/4RvpPMlAtco</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T20:16:45-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/bangunan-usaha-kecil/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Nget4bKd-SU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Studi Kasus Desain Ruko 2 Lantai</video:title>
+      <video:description>Alur utuh ruko 2 lantai dari lahan 5 × 15 m, program usaha, model dua lantai, sampai cek KLB.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Nget4bKd-SU</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T20:58:24-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/bangunan-usaha-kecil/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/rjgE53adkXc/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Batasan, Program Ruang Manual &amp; Fungsi Usaha</video:title>
+      <video:description>Atur jumlah lantai, batas luas, sirkulasi, dan carport, ubah program ruang secara manual, serta susun program untuk ruko atau restoran.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/rjgE53adkXc</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T20:17:36-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/beda-imb-dan-pbg/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/mYHLLTKA2UI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Checklist Berkas PBG SIMBG untuk Arsitek</video:title>
+      <video:description>Kelola daftar berkas PBG untuk administrasi, arsitektur, struktur, utilitas, dan lingkungan, lengkap dengan status dan catatan.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/mYHLLTKA2UI</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T20:56:46-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/pbg-slf-simbg/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/3MVticjDs9E/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Studi Kasus dari Tapak ke Berkas PBG</video:title>
+      <video:description>Alur utuh dari Gerbang A dan Gerbang B sampai gambar kerja, RAB, dan checklist berkas SIMBG.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/3MVticjDs9E</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T20:59:10-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/pbg-slf-simbg/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/mYHLLTKA2UI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Checklist Berkas PBG SIMBG untuk Arsitek</video:title>
+      <video:description>Kelola daftar berkas PBG untuk administrasi, arsitektur, struktur, utilitas, dan lingkungan, lengkap dengan status dan catatan.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/mYHLLTKA2UI</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T20:56:46-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/glosarium-bim-perizinan/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/rvxphjkMRZ8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Aplikasi BIM Gratis di Browser: Denah, 3D, RAB &amp; Gambar Kerja</video:title>
+      <video:description>Desain rumah jadi model BIM langsung di browser, tanpa instal. Ini intro singkat LiteBIM dalam 20 detik.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/rvxphjkMRZ8</video:player_loc>
+      <video:duration>20</video:duration>
+      <video:publication_date>2026-12-07T21:42:28-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
 </urlset>
