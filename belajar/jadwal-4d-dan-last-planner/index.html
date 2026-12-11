@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jadwal 4D dan Last Planner di Kolab · Octonaut</title>
+<meta name="description" content="Cara menghubungkan jadwal MS Project ke model IFC lewat kode WBS, memutar simulasi 4D, lalu menjalankan Last Planner dengan lookahead, kendala, komitmen mingguan, dan PPC.">
+<link rel="canonical" href="https://octonaut.id/belajar/jadwal-4d-dan-last-planner/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/jadwal-4d-dan-last-planner/">
+<meta property="og:title" content="Jadwal 4D dan Last Planner di Kolab · Octonaut">
+<meta property="og:description" content="Cara menghubungkan jadwal MS Project ke model IFC lewat kode WBS, memutar simulasi 4D, lalu menjalankan Last Planner dengan lookahead, kendala, komitmen mingguan, dan PPC.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Robot gurita Octonaut di studio arsitektur">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Jadwal 4D dan Last Planner: menghubungkan jadwal MS Project ke model di Kolab", "description": "Cara menghubungkan jadwal MS Project ke model IFC lewat kode WBS, memutar simulasi 4D, lalu menjalankan Last Planner dengan lookahead, kendala, komitmen mingguan, dan PPC.", "inLanguage": "id-ID", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/favicon.svg"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/jadwal-4d-dan-last-planner/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Belajar", "item": "https://octonaut.id/belajar/"}, {"@type": "ListItem", "position": 3, "name": "Jadwal 4D dan Last Planner: menghubungkan jadwal MS Project ke model di Kolab", "item": "https://octonaut.id/belajar/jadwal-4d-dan-last-planner/"}]}, {"@type": "VideoObject", "@id": "https://www.youtube.com/watch?v=zQ1Azw7gqlM", "name": "Simulasi Jadwal 4D Progres Proyek di Model", "description": "Lihat elemen finish, terlambat dan belum mulai, putar jadwal 4D per minggu.", "thumbnailUrl": ["https://i.ytimg.com/vi/zQ1Azw7gqlM/hqdefault.jpg"], "uploadDate": "2026-12-01T21:43:10-08:00", "duration": "PT3M", "contentUrl": "https://www.youtube.com/watch?v=zQ1Azw7gqlM", "embedUrl": "https://www.youtube.com/embed/zQ1Azw7gqlM", "inLanguage": "id", "publisher": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/", "sameAs": ["https://www.youtube.com/@octonautid"]}}, {"@type": "VideoObject", "@id": "https://www.youtube.com/watch?v=mdCVUmSWOZI", "name": "Hitung SPI & Kurva S Proyek Otomatis", "description": "Kinerja jadwal EVM, SPI per pekerjaan, aktivitas penyumbang keterlambatan.", "thumbnailUrl": ["https://i.ytimg.com/vi/mdCVUmSWOZI/hqdefault.jpg"], "uploadDate": "2026-12-01T21:04:58-08:00", "duration": "PT3M", "contentUrl": "https://www.youtube.com/watch?v=mdCVUmSWOZI", "embedUrl": "https://www.youtube.com/embed/mdCVUmSWOZI", "inLanguage": "id", "publisher": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/", "sameAs": ["https://www.youtube.com/@octonautid"]}}]}</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="#1F5FD1" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="18" cy="13" r="9"/><path d="M10 20c-2 6-6 8-8 8M14 22c0 6-2 9-4 11M18 22v12M22 22c0 6 2 9 4 11M26 20c2 6 6 8 8 8"/><circle cx="15" cy="12" r="1.2" fill="#1F5FD1"/><circle cx="21" cy="12" r="1.2" fill="#1F5FD1"/></svg><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/#kolaborasi">Kolaborasi</a>
+<a href="/belajar/" aria-current="page">Belajar</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/belajar/">Belajar</a></div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">PANDUAN</span>
+<h1>Jadwal 4D dan Last Planner: menghubungkan jadwal MS Project ke model di Kolab</h1>
+<p class="lede">Dari kode WBS di jadwal dan model sampai simulasi 4D, lalu lookahead, daftar kendala, komitmen mingguan, dan PPC dengan Last Planner.</p>
+<div class="meta"><span>Diperbarui 11 Desember 2026</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+
+<p>Jadwal batang di MS Project menjawab <em>kapan</em>, sedangkan model BIM menjawab <em>apa</em> dan <em>di mana</em>. Jadwal 4D menggabungkan keduanya: setiap elemen model dihubungkan ke aktivitas jadwal, sehingga gedung bisa "diputar" minggu demi minggu dan progres terlihat langsung di model, bukan hanya di angka persen.</p>
+<p>Jadwal yang rapi belum tentu dikerjakan sesuai rencana. Last Planner adalah cara kerja lean construction untuk menjaga janji mingguan tetap realistis. Panduan ini membahas keduanya di <a href="https://kolab.octonaut.id/">Kolab</a>, aplikasi koordinasi proyek berbasis model yang berjalan di browser. Nama tombol ditulis persis seperti di aplikasi. Kolab perlu login dengan akun Gmail, dan ada mode demo dengan gedung contoh 4 lantai untuk mencoba.</p>
+
+<h2>Kunci utamanya: kode WBS yang sama di jadwal dan model</h2>
+<p>Jadwal dan model terhubung lewat satu kode. Di Kolab, penghubungnya dipilih di <strong>Kunci penghubung ke model</strong>: <strong>Kode WBS</strong> atau <strong>ID aktivitas</strong>. Kode yang sama harus ada di dua tempat:</p>
+<ul>
+<li><strong>Di jadwal</strong>, sebagai kolom WBS atau ID aktivitas, misalnya <span class="mono">1.2.3</span> untuk "Kolom lantai 2".</li>
+<li><strong>Di model</strong>, sebagai parameter pada elemen, misalnya parameter bernama <span class="mono">WBS</span> pada setiap kolom lantai 2 yang berisi <span class="mono">1.2.3</span>. Parameter ini diisi oleh pemodel sebelum IFC diekspor.</li>
+</ul>
+<p>Susun WBS mengikuti cara gedung dibangun, yaitu per lantai atau zona lalu per jenis pekerjaan. WBS yang disusun per jenis pekerjaan untuk seluruh gedung membuat simulasi 4D melompat-lompat dan sulit dibaca.</p>
+
+<h2>Langkah 1: bawa jadwal dari MS Project</h2>
+<ol class="steps">
+<li><b>Simpan sebagai XML</b>File <span class="mono">.mpp</span> tidak bisa dibaca langsung di browser. Di MS Project, pilih <strong>File → Simpan Sebagai → XML Format</strong>, lalu di Kolab klik <strong>Impor MS Project (.xml)</strong>. Jadwal masuk ke panel Gantt dan langsung diterapkan ke model.</li>
+<li><b>Atau pakai CSV</b>Di tab <strong>Progres</strong>, bagian <strong>Jadwal MS Project (CSV)</strong>, klik <strong>Pilih file CSV</strong>. Kalau belum punya contoh format, unduh <strong>Template CSV</strong>. Kolomnya antara lain WBS, Nama Tugas, Durasi, Mulai, Selesai, Baseline Start, Baseline Finish, Bobot, % Selesai, Status, dan Predecessors.</li>
+<li><b>Cocokkan kolom</b>Atur <strong>Kolom WBS</strong>, <strong>Kolom status</strong>, <strong>Kolom mulai</strong>, <strong>Kolom selesai</strong>, dan <strong>Format tanggal</strong> bila tidak terbaca otomatis. Isi <strong>Nilai yang dianggap finish</strong> sesuai isi kolom status, misalnya <span class="mono">Complete</span>.</li>
+</ol>
+<p>Belum punya jadwal di MS Project? Tombol <strong>Jadwal (Gantt)</strong> membuka penjadwal sederhana di Kolab. <strong>Buat dari model</strong> menyusun jadwal awal otomatis per lantai dan jenis elemen, dan <strong>Set baseline</strong> membekukan tanggalnya sebagai rencana.</p>
+
+<h2>Langkah 2: hubungkan ke model dan periksa yang belum cocok</h2>
+<ol class="steps">
+<li><b>Muat model</b>Di bagian <strong>Model IFC</strong>, klik <strong>Pilih folder proyek</strong> atau <strong>Pilih file IFC</strong>.</li>
+<li><b>Tunjuk parameter WBS di model</b>Di <strong>Properti WBS di IFC</strong>, isi nama parameter yang memuat kode WBS, lalu klik <strong>Terapkan</strong>.</li>
+<li><b>Pakai pewarisan bila perlu</b>Bila dicentang, elemen ikut status dan tanggal WBS induknya. Kalau elemen diberi kode <span class="mono">1.2</span> dan jadwal memecahnya menjadi 1.2.1, 1.2.2, dan seterusnya, pilihan ini menjaga elemen tetap terhubung.</li>
+<li><b>Baca Laporan pencocokan</b>Daftar ini memuat WBS yang tidak cocok antara model dan jadwal. Perbaiki sumbernya, di model atau di jadwal, bukan dengan menebak. Elemen yang tidak terhubung tidak akan muncul di simulasi.</li>
+<li><b>Tautkan manual untuk sisa elemen</b>Di panel Gantt, pilih tugas, aktifkan <strong>Tautkan elemen</strong>, lalu klik elemen di model untuk menautkan atau melepasnya.</li>
+</ol>
+
+<h2>Langkah 3: putar jadwal 4D</h2>
+<ul>
+<li><strong>Jadwal 4D</strong> menampilkan model menurut tanggal. Pakai tombol putar, pilih kecepatan 1 hari, 1 minggu, atau 1 bulan per langkah, lalu geser slider tanggal.</li>
+<li>Centang <strong>Tampilkan elemen yang belum mulai (transparan)</strong> supaya bentuk gedung tetap terlihat saat simulasi masih di awal.</li>
+<li><strong>Semua status</strong> mewarnai setiap elemen menurut statusnya, dan <strong>Hanya finish</strong> hanya menampilkan elemen yang sudah selesai. Klik elemen dengan alat <strong>Pilih</strong> (<kbd>V</kbd>) untuk melihat baris jadwalnya.</li>
+<li><strong>Tanggal status</strong> menentukan "hari ini" dalam laporan. Untuk rapat mingguan, samakan dengan tanggal pembaruan progres.</li>
+</ul>
+<p>Simulasi 4D paling berguna untuk menemukan urutan yang janggal: dinding yang muncul sebelum pelat di bawahnya, atau dua lantai yang dikerjakan bersamaan padahal timnya sama. Untuk membaca keterlambatan dalam angka, buka <strong>Action Plan</strong>, yang berisi kurva S rencana, realisasi, prakiraan, dan SPI. Cara membaca kurva S dan SPI dijelaskan di <a href="/belajar/kurva-s-dan-progres-proyek/">Kurva S dan progres proyek</a>.</p>
+
+<h2>Last Planner: dari jadwal induk ke janji mingguan</h2>
+<p>Last Planner System memecah perencanaan menjadi beberapa tingkat. Jadwal induk menetapkan tonggak. Lookahead beberapa minggu ke depan menyiapkan pekerjaan dengan membereskan kendalanya. Rencana mingguan berisi janji yang dibuat oleh pelaksana di lapangan, yaitu orang yang memang akan mengerjakannya. Setiap minggu, janji itu diukur dan alasan kegagalannya dicatat.</p>
+<p>Ukurannya adalah <strong>PPC</strong> (percent plan complete):</p>
+<p><span class="mono">PPC = komitmen yang selesai ÷ seluruh komitmen minggu itu × 100%</span></p>
+<p>Contoh: minggu ini tim berkomitmen pada 10 pekerjaan, dan 8 selesai. PPC = 8 ÷ 10 × 100% = 80%. Angka ini bukan progres fisik proyek. PPC mengukur seberapa bisa dipercaya rencana mingguan tim.</p>
+
+<h2>Menjalankan Last Planner di tab Rencana</h2>
+<p>Tab <strong>Rencana</strong> butuh jadwal dengan kolom tanggal mulai dan selesai yang sudah dimuat di tab Progres.</p>
+<ol class="steps">
+<li><b>Buka Lookahead 6 minggu</b>Daftar ini berisi pekerjaan enam minggu ke depan menurut jadwal.</li>
+<li><b>Catat kendala</b>Untuk tiap pekerjaan, klik <strong>+ Kendala</strong> lalu <strong>Simpan kendala</strong>. Jenisnya antara lain Gambar / RFI, Material, Tenaga kerja, Alat, Izin / akses / K3, dan Pekerjaan pendahulu. Klik <strong>Tandai selesai</strong> setelah teratasi.</li>
+<li><b>Komit hanya yang siap</b>Klik <strong>Komit minggu ini</strong>. Pekerjaan hanya bisa dikomit bila semua kendalanya sudah selesai, sehingga janji mingguan tidak berisi pekerjaan yang jelas belum bisa dimulai. Isi <strong>Pelaksana / subkon</strong> bila perlu.</li>
+<li><b>Tutup minggu</b>Tandai setiap komitmen <strong>Selesai</strong> atau <strong>Tidak selesai</strong>. Bila tidak selesai, pilih alasannya: gambar atau informasi belum siap, material terlambat, tenaga kerja kurang, alat tidak tersedia, pekerjaan pendahulu belum selesai, cuaca, izin atau K3, pengerjaan ulang, atau lainnya.</li>
+<li><b>Baca PPC dan trennya</b><strong>PPC minggu ini</strong> dan tren per minggu tampil di <strong>Rencana mingguan</strong>. Rekap alasan menunjukkan masalah yang berulang, misalnya material yang selalu terlambat dari pemasok yang sama.</li>
+</ol>
+<div class="note">PPC yang selalu 100% bukan selalu kabar baik. Bisa jadi tim hanya berani berkomitmen pada pekerjaan yang mudah. Bandingkan dengan progres di kurva S: PPC tinggi tapi SPI terus turun berarti yang dikomit terlalu sedikit.</div>
+
+<h2>Ritme mingguan yang bisa dicoba</h2>
+<ol class="steps">
+<li><b>Perbarui progres</b>Perbarui % selesai di jadwal, lewat MS Project atau panel Gantt, atau lewat tab <strong>Opnam</strong> bila supervisor mencatat volume lapangan.</li>
+<li><b>Putar 4D di rapat</b>Tunjukkan posisi hari ini dan dua minggu ke depan di model, supaya semua pihak melihat area kerja yang sama.</li>
+<li><b>Bersihkan kendala lookahead</b>Bagi siapa yang mengurus gambar, material, atau izin untuk pekerjaan tiga sampai enam minggu ke depan.</li>
+<li><b>Tutup minggu lalu, komit minggu depan</b>Catat hasil dan alasan, lalu biarkan pelaksana yang menentukan komitmennya.</li>
+</ol>
+
+<h2>Batasan yang perlu diketahui</h2>
+<ul>
+<li>Data Last Planner tersimpan di browser yang dipakai, per proyek, dan belum disinkronkan ke Drive tim. Pakai <strong>Ekspor CSV</strong> untuk arsip atau bahan rapat.</li>
+<li>Simulasi 4D hanya sebaik penghubungnya. Elemen tanpa kode WBS yang cocok tidak ikut tampil, jadi selalu cek Laporan pencocokan setelah model atau jadwal berubah.</li>
+<li>File .mpp perlu disimpan dulu sebagai XML atau CSV dari MS Project.</li>
+</ul>
+<div class="note warn">Jadwal dan cara mengukur progres di proyek berkontrak mengikuti ketentuan kontrak. Simulasi 4D dan PPC adalah alat bantu koordinasi, bukan pengganti laporan resmi.</div>
+
+<section class="yt-videos" aria-label="Video tutorial">
+<h2>Video tutorial</h2>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/zQ1Azw7gqlM" title="Simulasi Jadwal 4D Progres Proyek di Model" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Simulasi Jadwal 4D Progres Proyek di Model · <a href="https://www.youtube.com/watch?v=zQ1Azw7gqlM" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/mdCVUmSWOZI" title="Hitung SPI &amp; Kurva S Proyek Otomatis" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Hitung SPI &amp; Kurva S Proyek Otomatis · <a href="https://www.youtube.com/watch?v=mdCVUmSWOZI" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+</section>
+
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul><li>Nama menu, tombol, dan pilihan diambil dari tampilan <a href="https://kolab.octonaut.id/">Kolab</a> pada tanggal artikel ini diperbarui.</li></ul>
+</section>
+<div class="more"><a class="fill" href="/belajar/">Semua artikel</a><a href="/belajar/kurva-s-dan-progres-proyek/">Kurva S dan progres proyek</a><a href="/belajar/clash-detection-dan-bcf/">Clash detection dan issue BCF di Kolab</a><a href="/belajar/tata-letak-proyek-dan-gudang/">Merencanakan tata letak lokasi proyek dan stok material gudang</a><a href="/belajar/format-ifc/">Mengenal format IFC</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="https://litebim.octonaut.id/">LiteBIM</a>
+<a href="https://kolab.octonaut.id/">Kolab</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk keputusan perizinan, pakai dokumen resmi daerah Anda.</span></div>
+</footer>
+
+</div>
+</body>
+</html>
