@@ -18,6 +18,10 @@ Octonaut dirancang untuk bangunan skala kecil (rumah tinggal, ruko, kantor kecil
 - [Kalkulator RAB](https://octonaut.id/kalkulator/): Hitung batas luas bangunan dari KDB, KLB, KDH, dan GSB, lalu perkiraan biaya bangun per m², tanpa login.
 - [Aplikasi RAB](https://octonaut.id/aplikasi-rab/): Susun RAB rumah langsung dari model 3D di browser dengan LiteBIM.
 
+## BIM Academy
+
+- [BIM Academy](https://octonaut.id/bim-academy/): Media belajar BIM mandiri yang disusun mengikuti 30 unit kompetensi SKKNI bidang Building Information Modelling (Kepmenaker No. 3 Tahun 2023, kode M.71BIM02.001.01 sampai M.71BIM02.030.01). Setiap unit punya ringkasan, status materi, dan tautan ke artikel, video, dan aplikasi Octonaut. Bukan pelatihan atau sertifikasi resmi; sertifikat kompetensi diterbitkan LSP berlisensi BNSP.
+
 ## Belajar
 
 - [Semua artikel Belajar](https://octonaut.id/belajar/): Panduan BIM, RAB, aturan bangunan, dan perizinan untuk arsitek.
