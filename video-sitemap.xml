@@ -363,4 +363,28 @@
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
+  <url>
+    <loc>https://octonaut.id/belajar/jadwal-4d-dan-last-planner/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/zQ1Azw7gqlM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Simulasi Jadwal 4D Progres Proyek di Model</video:title>
+      <video:description>Lihat elemen finish, terlambat dan belum mulai, putar jadwal 4D per minggu.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/zQ1Azw7gqlM</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:43:10-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/jadwal-4d-dan-last-planner/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/mdCVUmSWOZI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Hitung SPI &amp; Kurva S Proyek Otomatis</video:title>
+      <video:description>Kinerja jadwal EVM, SPI per pekerjaan, aktivitas penyumbang keterlambatan.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/mdCVUmSWOZI</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:04:58-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
 </urlset>
