@@ -1,0 +1,59 @@
+# Octonaut
+
+> Octonaut adalah kumpulan aplikasi web BIM ringan untuk arsitek dan kontraktor di Indonesia: pra-desain, model 2D/3D, RAB otomatis dari model, gambar kerja sederhana, dan kelengkapan berkas PBG, ditambah aplikasi koordinasi proyek (jadwal 4D, clash detection, BCF, Last Planner), stok gudang, digital twin gedung, dan peta aset. Semua aplikasi berjalan di browser tanpa instalasi; Kalkulator RAB terbuka tanpa login, aplikasi lain memakai login akun Gmail. Situs dan isinya berbahasa Indonesia.
+
+Octonaut dirancang untuk bangunan skala kecil (rumah tinggal, ruko, kantor kecil, showroom, restoran) dan pekerjaan tahap awal. Model bisa dipindahkan ke dan dari Revit, ArchiCAD, dan software BIM lain lewat IFC. Nilai aturan dan harga di aplikasi bersifat perkiraan; verifikasi dengan dokumen resmi daerah.
+
+## Aplikasi
+
+- [LiteBIM](https://litebim.octonaut.id/): Alat pemodelan BIM ringan di browser: denah 2D dan tampilan 3D bertingkat, analisis indikatif, peta eksisting, RAB otomatis dari model, dan lembar gambar siap cetak.
+- [Civil](https://civil.octonaut.id/): Perencanaan tapak dan pekerjaan sipil dari data survei: kontur, grading, jalan, drainase, sampai RAB dan laporan.
+- [Octopus Studio](https://studio.octonaut.id/): Ruang kerja arsitek untuk pra-desain, pemodelan, RAB, dan gambar kerja sederhana.
+- [Analisa](https://analisis.octonaut.id/): Analisis pra-desain bangunan dari model IFC: energi dan biaya listrik, kebakaran dan evakuasi, aspek arsitek, serta struktur dan gempa.
+- [Konstruksi](https://konstruksi.octonaut.id/): Perencanaan tata letak lokasi konstruksi: tower crane, passenger hoist, concrete pump, jalur truk mixer, dan fasilitas proyek.
+- [Gudang](https://gudang.octonaut.id/): Pencatatan stok material proyek: barang masuk, keluar, dan opname, terhubung ke rencana WBS dan model BIM.
+- [Kolab](https://kolab.octonaut.id/): Koordinasi proyek berbasis model untuk kontraktor utama: progres 4D, review, clash detection, issue BCF, dan Last Planner.
+- [Kembar](https://kembar.octonaut.id/): Kembaran digital (digital twin) gedung dari model IFC: data BIM, sensor IoT, dan catatan inspeksi.
+- [GIM](https://gim.octonaut.id/): GIM (Geographic Information Model): peta aset infrastruktur dengan sensor IoT, laporan gangguan, dan perawatan.
+- [Kalkulator RAB](https://octonaut.id/kalkulator/): Hitung batas luas bangunan dari KDB, KLB, KDH, dan GSB, lalu perkiraan biaya bangun per m², tanpa login.
+- [Aplikasi RAB](https://octonaut.id/aplikasi-rab/): Susun RAB rumah langsung dari model 3D di browser dengan LiteBIM.
+
+## Belajar
+
+- [Semua artikel Belajar](https://octonaut.id/belajar/): Panduan BIM, RAB, aturan bangunan, dan perizinan untuk arsitek.
+- [Clash detection dan issue BCF: koordinasi model antar disiplin di Kolab](https://octonaut.id/belajar/clash-detection-dan-bcf/): Cara mencari benturan antar model arsitektur, struktur, dan MEP di Kolab, mengubah clash menjadi issue, lalu bertukar issue dengan aplikasi BIM lain lewat BCF.
+- [Jadwal 4D dan Last Planner: menghubungkan jadwal MS Project ke model di Kolab](https://octonaut.id/belajar/jadwal-4d-dan-last-planner/): Cara menghubungkan jadwal MS Project ke model IFC lewat kode WBS, memutar simulasi 4D, lalu menjalankan Last Planner dengan lookahead, kendala, komitmen mingguan, dan PPC.
+- [Apa itu BIM dan bedanya dengan gambar CAD](https://octonaut.id/belajar/apa-itu-bim/): BIM menyimpan bangunan sebagai model berisi informasi, bukan sekadar garis. Ini penjelasan singkatnya, plus kapan Anda perlu memakainya.
+- [Cara menghitung KDB, KLB, KDH, dan GSB: contoh perhitungan lahan 10 × 20 m](https://octonaut.id/belajar/kdb-klb-kdh-gsb/): Rumus KDB, KLB, KDH, dan GSB dengan contoh hitung lahan 10×20 m, plus cara mengecek apakah rancangan rumah Anda masih dalam batas aturan.
+- [Urutan kerja membuat model rumah dua lantai di LiteBIM](https://octonaut.id/belajar/mulai-litebim/): Urutan kerja membuat model rumah dua lantai di LiteBIM, dari dinding lantai satu, tangga, dan atap sampai RAB, lembar gambar, serta ekspor IFC dan DXF.
+- [Mengenal format IFC dan cara memindahkan model antar-aplikasi](https://octonaut.id/belajar/format-ifc/): IFC adalah format terbuka untuk model BIM. Kenali versinya, apa yang ikut terbawa saat model dipindah, dan cara memeriksa hasil ekspor sebelum dikirim.
+- [Digital twin untuk gedung: apa gunanya setelah bangunan jadi](https://octonaut.id/belajar/digital-twin-gedung/): Digital twin melanjutkan model BIM ke masa pakai gedung dengan data sensor, inspeksi, dan aset: penjelasan singkat, contoh, dan kapan layak dipakai.
+- [Glosarium istilah BIM dan perizinan bangunan](https://octonaut.id/belajar/glosarium-bim-perizinan/): Arti singkat istilah yang sering muncul saat merancang dan mengurus izin rumah: BIM, IFC, KDB, KLB, KDH, GSB, KRK, PBG, SLF, SIMBG, RAB, dan lainnya.
+- [Cara menghitung RAB rumah dari model BIM](https://octonaut.id/belajar/cara-menghitung-rab-rumah/): Rumus dasar RAB rumah tinggal, contoh hitungan dinding bata dan plester, dan cara mengambil volume otomatis dari model BIM supaya tidak mengukur ulang.
+- [Membaca hasil analisis energi dan radiasi matahari dari model IFC](https://octonaut.id/belajar/analisis-energi-model-ifc/): Cara memakai file IFC untuk perkiraan konsumsi listrik, beban pendinginan, OTTV, radiasi matahari per fasad, dan skenario hemat energi di tahap pra-desain.
+- [Merencanakan tata letak lokasi proyek dan stok material gudang](https://octonaut.id/belajar/tata-letak-proyek-dan-gudang/): Cara menempatkan tower crane, hoist, concrete pump, dan jalur truk di denah, membaca clash dan skor tower crane, lalu mencatat stok material gudang per WBS.
+- [Alur PBG dan SLF lewat SIMBG untuk bangunan kecil](https://octonaut.id/belajar/pbg-slf-simbg/): Tahapan PBG dan SLF lewat SIMBG untuk rumah, ruko, kantor kecil, dan restoran: dasar hukum, dokumen arsitektur, struktur, MEP, dan kesalahan umum.
+- [Yang dicek sebelum mendesain ruko, kantor kecil, showroom, dan restoran](https://octonaut.id/belajar/bangunan-usaha-kecil/): Daftar cek pra-desain bangunan usaha kecil: fungsi dan klas bangunan, zonasi dan KKPR, intensitas, parkir, evakuasi, kebakaran, aksesibilitas, dapur.
+- [Pra-desain: membaca tapak dan menyusun program ruang sebelum menggambar](https://octonaut.id/belajar/pra-desain-tapak-dan-program-ruang/): Sebelum menggambar: baca sisi, luas, dan diagonal di surat ukur, analisis tapak singkat, susun program ruang, lalu uji ke batas KDB dan KLB.
+- [Membaca kontur dan menghitung galian-timbunan untuk tapak kecil](https://octonaut.id/belajar/kontur-dan-cut-fill/): Dari titik survei X, Y, Z ke kontur TIN, elevasi rencana, dan volume galian-timbunan metode grid dan luas ujung, plus faktor tanah dan talud.
+- [Kurva S dan memantau progres proyek konstruksi kecil](https://octonaut.id/belajar/kurva-s-dan-progres-proyek/): Cara menyusun kurva S dari bobot RAB, membaca deviasi rencana dan realisasi, menghitung PV, EV, AC, SPI, CPI, lalu membuat laporan mingguan proyek.
+- [BIM dan GIS: bedanya, sistem koordinat, dan memetakan aset gedung](https://octonaut.id/belajar/bim-dan-gis/): Beda BIM dan GIS, arti WGS84, UTM, dan koordinat lokal proyek, cara georeferensi model IFC dengan IfcMapConversion, dan contoh peta aset gedung.
+- [Harga bangun rumah per m² 2026: kisaran, cara menghitung, dan yang belum termasuk](https://octonaut.id/belajar/harga-bangun-rumah-per-m2/): Kisaran harga bangun rumah per m² 2026 per kelas, contoh hitung rumah 2 lantai, faktor yang menaikkan biaya, dan item yang sering belum termasuk.
+- [Contoh RAB rumah 2 lantai 8 × 12 m, dari volume sampai rekap](https://octonaut.id/belajar/contoh-rab-rumah-2-lantai/): Contoh RAB rumah 2 lantai 8×12 m langkah demi langkah: volume pondasi, beton, dinding, dan atap, harga satuan, rekap biaya, dan cara mengeceknya.
+- [Beda IMB dan PBG, plus syarat dan cara mengurus PBG rumah](https://octonaut.id/belajar/beda-imb-dan-pbg/): Perbedaan IMB dan PBG, status IMB lama, syarat dokumen PBG untuk rumah tinggal, langkah mengurusnya lewat SIMBG, lama proses, dan rumus retribusi PBG.
+
+## Tanya jawab
+
+- **Apa itu Octonaut?** Octonaut adalah kumpulan aplikasi web untuk arsitek dan kontraktor di Indonesia. Aplikasinya membantu pra-desain, pemodelan BIM 2D dan 3D, perhitungan RAB, gambar kerja sederhana, dan kelengkapan berkas PBG, ditambah aplikasi untuk koordinasi proyek, stok gudang, digital twin gedung, dan peta aset.
+- **Apakah aplikasi Octonaut perlu diinstal?** Tidak. Semua aplikasi Octonaut berjalan langsung di browser komputer atau tablet. Cukup buka tautannya.
+- **Apakah perlu akun untuk memakai Octonaut?** Kalkulator RAB di octonaut.id/kalkulator bisa dibuka tanpa login. Aplikasi lainnya, seperti LiteBIM, Civil, Octopus Studio, Analisa, Konstruksi, Gudang, Kolab, Kembar, dan GIM, dibuka dengan login akun Gmail.
+- **Aplikasi Octonaut mana yang cocok untuk pekerjaan saya?** Untuk memodelkan rumah dan menghitung RAB dari model, pakai LiteBIM. Untuk kontur dan galian-timbunan, pakai Civil. Untuk analisis energi, kebakaran, dan gempa dari model IFC, pakai Analisa. Untuk koordinasi proyek dengan jadwal 4D, clash detection, issue BCF, dan Last Planner, pakai Kolab. Untuk batas luas bangunan dari KDB, KLB, KDH, dan GSB, pakai Kalkulator RAB.
+- **Apakah Octonaut bisa dipakai bersama Revit atau ArchiCAD?** Bisa, lewat format IFC. LiteBIM dapat mengimpor model IFC dari Revit, ArchiCAD, dan software BIM lain, serta mengekspor model ke IFC untuk dilanjutkan di aplikasi CAD atau BIM lain.
+- **Untuk bangunan apa Octonaut dirancang?** Octonaut dirancang sederhana untuk bangunan skala kecil seperti rumah tinggal, ruko, kantor kecil, showroom, dan restoran, serta untuk pekerjaan tahap awal. Untuk gambar yang sangat detail, model bisa dilanjutkan di aplikasi lain lewat IFC.
+- **Apakah nilai aturan dan harga di aplikasi Octonaut bersifat resmi?** Tidak. Nilai aturan bangunan dan harga satuan di aplikasi bersifat perkiraan. Verifikasi selalu dengan dokumen resmi pemerintah daerah setempat.
+
+## Optional
+
+- [Kanal YouTube @octonautid](https://www.youtube.com/@octonautid): Tutorial video aplikasi Octonaut.
+- [TikTok @octopusarsitek](https://www.tiktok.com/@octopusarsitek): Video singkat tips desain dan aplikasi.
+- [Masukan dan kontak](https://octonaut.id/#masukan): Formulir masukan untuk semua aplikasi.
