@@ -20,13 +20,13 @@ Octonaut dirancang untuk bangunan skala kecil (rumah tinggal, ruko, kantor kecil
 
 ## BIM Academy
 
-- [BIM Academy](https://octonaut.id/bim-academy/): Media belajar BIM mandiri yang disusun mengikuti 30 unit kompetensi SKKNI bidang Building Information Modelling (Kepmenaker No. 3 Tahun 2023, kode M.71BIM02.001.01 sampai M.71BIM02.030.01). Setiap unit punya ringkasan, status materi, dan tautan ke artikel, video, dan aplikasi Octonaut. Ada lima jalur belajar menurut skema sertifikasi LSP: juru gambar pemula BIM, modeler BIM, koordinator BIM, manajer BIM muda, dan manajer BIM madya. Bukan pelatihan atau sertifikasi resmi; sertifikat kompetensi diterbitkan LSP berlisensi BNSP.
+- [BIM Academy](https://octonaut.id/bim-academy/): Media belajar BIM mandiri yang disusun mengikuti 30 unit kompetensi SKKNI bidang Building Information Modelling (Kepmenaker No. 3 Tahun 2023, kode M.71BIM02.001.01 sampai M.71BIM02.030.01). Setiap unit punya ringkasan, status materi, dan tautan ke artikel, video, dan aplikasi Octonaut. Ada lima jalur belajar menurut skema sertifikasi LSP: juru gambar pemula BIM, modeler BIM (level 5), koordinator BIM (level 6), manajer BIM atau BIM manager muda (level 7), dan madya (level 8). Bukan pelatihan atau sertifikasi resmi; sertifikat kompetensi diterbitkan LSP berlisensi BNSP.
 
 ## Belajar
 
 - [Semua artikel Belajar](https://octonaut.id/belajar/): Panduan BIM, RAB, aturan bangunan, dan perizinan untuk arsitek.
-- [Clash detection dan issue BCF: koordinasi model antar disiplin di Kolab](https://octonaut.id/belajar/clash-detection-dan-bcf/): Cara mencari benturan antar model arsitektur, struktur, dan MEP di Kolab, mengubah clash menjadi issue, lalu bertukar issue dengan aplikasi BIM lain lewat BCF.
-- [Jadwal 4D dan Last Planner: menghubungkan jadwal MS Project ke model di Kolab](https://octonaut.id/belajar/jadwal-4d-dan-last-planner/): Cara menghubungkan jadwal MS Project ke model IFC lewat kode WBS, memutar simulasi 4D, lalu menjalankan Last Planner dengan lookahead, kendala, komitmen mingguan, dan PPC.
+- [Clash detection BIM dan issue BCF: koordinasi model antar disiplin](https://octonaut.id/belajar/clash-detection-dan-bcf/): Clash detection adalah pemeriksaan benturan antar model arsitektur, struktur, dan MEP. Kenali hard dan soft clash, cara menjalankannya, dan issue BCF.
+- [Jadwal 4D BIM dan Last Planner: dari time schedule MS Project ke model](https://octonaut.id/belajar/jadwal-4d-dan-last-planner/): Cara menghubungkan time schedule proyek dari MS Project ke model BIM lewat kode WBS, memutar simulasi 4D, dan menjalankan Last Planner System dengan PPC.
 - [Apa itu BIM dan bedanya dengan gambar CAD](https://octonaut.id/belajar/apa-itu-bim/): BIM menyimpan bangunan sebagai model berisi informasi, bukan sekadar garis. Ini penjelasan singkatnya, plus kapan Anda perlu memakainya.
 - [Cara menghitung KDB, KLB, KDH, dan GSB: contoh perhitungan lahan 10 × 20 m](https://octonaut.id/belajar/kdb-klb-kdh-gsb/): Rumus KDB, KLB, KDH, dan GSB dengan contoh hitung lahan 10×20 m, plus cara mengecek apakah rancangan rumah Anda masih dalam batas aturan.
 - [Urutan kerja membuat model rumah dua lantai di LiteBIM](https://octonaut.id/belajar/mulai-litebim/): Urutan kerja membuat model rumah dua lantai di LiteBIM, dari dinding lantai satu, tangga, dan atap sampai RAB, lembar gambar, serta ekspor IFC dan DXF.
