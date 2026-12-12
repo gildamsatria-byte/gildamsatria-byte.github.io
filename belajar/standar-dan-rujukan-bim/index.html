@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Standar dan rujukan BIM: seri ISO 19650, openBIM, SNI, dan regulasi · Octonaut</title>
+<meta name="description" content="Peta rujukan BIM di Indonesia: regulasi dan SKKNI, seri ISO 19650 bagian 1 sampai 6, ISO 7817-1, openBIM (IFC, BCF, IDS), SNI teknis, dan langkah mengembangkan solusi berbasis rujukan.">
+<link rel="canonical" href="https://octonaut.id/belajar/standar-dan-rujukan-bim/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/standar-dan-rujukan-bim/">
+<meta property="og:title" content="Standar dan rujukan BIM: seri ISO 19650, openBIM, SNI, dan regulasi">
+<meta property="og:description" content="Peta rujukan BIM di Indonesia: regulasi dan SKKNI, seri ISO 19650 bagian 1 sampai 6, ISO 7817-1, openBIM (IFC, BCF, IDS), SNI teknis, dan langkah mengembangkan solusi berbasis rujukan.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Robot gurita Octonaut di studio arsitektur">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Peta standar dan rujukan BIM, dan cara memakainya untuk mencari solusi", "description": "Peta rujukan BIM di Indonesia: regulasi dan SKKNI, seri ISO 19650 bagian 1 sampai 6, ISO 7817-1, openBIM (IFC, BCF, IDS), SNI teknis, dan langkah mengembangkan solusi berbasis rujukan.", "inLanguage": "id-ID", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/favicon.svg"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/standar-dan-rujukan-bim/", "about": [{"@type": "Thing", "name": "ISO 19650"}, {"@type": "Thing", "name": "openBIM"}, {"@type": "Thing", "name": "Standar Nasional Indonesia (SNI)"}], "isPartOf": {"@id": "https://octonaut.id/#website"}, "video": [{"@type": "VideoObject", "name": "Cek KDB, KLB, KDH, GSB & Pustaka Aturan Bangunan | Tutorial Studio #2.1", "embedUrl": "https://www.youtube.com/embed/7Hl_5tCzayk", "url": "https://www.youtube.com/watch?v=7Hl_5tCzayk", "thumbnailUrl": "https://i.ytimg.com/vi/7Hl_5tCzayk/hqdefault.jpg", "description": "Cek KDB, KLB, KDH, GSB & Pustaka Aturan Bangunan | Tutorial Studio #2.1", "uploadDate": "2026-12-12"}, {"@type": "VideoObject", "name": "Beban, Penulangan & Gempa SNI + Laporan PDF di LiteBIM | Tutorial LiteBIM #8.3", "embedUrl": "https://www.youtube.com/embed/7QikWX10GyQ", "url": "https://www.youtube.com/watch?v=7QikWX10GyQ", "thumbnailUrl": "https://i.ytimg.com/vi/7QikWX10GyQ/hqdefault.jpg", "description": "Beban, Penulangan & Gempa SNI + Laporan PDF di LiteBIM | Tutorial LiteBIM #8.3", "uploadDate": "2026-12-12"}, {"@type": "VideoObject", "name": "Analisis Kebakaran: Jarak Tempuh, APAR & Detektor di LiteBIM | Tutorial LiteBIM #8.2", "embedUrl": "https://www.youtube.com/embed/JBfYf2oRZlA", "url": "https://www.youtube.com/watch?v=JBfYf2oRZlA", "thumbnailUrl": "https://i.ytimg.com/vi/JBfYf2oRZlA/hqdefault.jpg", "description": "Analisis Kebakaran: Jarak Tempuh, APAR & Detektor di LiteBIM | Tutorial LiteBIM #8.2", "uploadDate": "2026-12-12"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Belajar", "item": "https://octonaut.id/belajar/"}, {"@type": "ListItem", "position": 3, "name": "Standar dan rujukan BIM", "item": "https://octonaut.id/belajar/standar-dan-rujukan-bim/"}]}, {"@type": "FAQPage", "@id": "https://octonaut.id/belajar/standar-dan-rujukan-bim/#faq", "mainEntity": [{"@type": "Question", "name": "Apa saja bagian seri ISO 19650?", "acceptedAnswer": {"@type": "Answer", "text": "Bagian 1 (2018) konsep dan prinsip, bagian 2 (2018) tahap penyerahan aset, bagian 3 (2020) tahap operasional, bagian 4 (2022) pertukaran informasi, bagian 5 (2020) keamanan informasi, dan bagian 6 (2025) informasi kesehatan dan keselamatan."}}, {"@type": "Question", "name": "Apa itu openBIM?", "acceptedAnswer": {"@type": "Answer", "text": "Pendekatan kolaborasi BIM yang memakai standar terbuka, seperti IFC untuk model, BCF untuk issue, dan IDS untuk persyaratan informasi, sehingga pihak yang memakai aplikasi berbeda tetap bisa bertukar informasi."}}, {"@type": "Question", "name": "Bagaimana mengembangkan solusi berbasis rujukan?", "acceptedAnswer": {"@type": "Answer", "text": "Rumuskan masalah, cari rujukan yang berlaku (regulasi, SNI, pedoman), bandingkan beberapa alternatif, uji alternatif terpilih di model, lalu dokumentasikan rujukan dan hasil ujinya."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="#1F5FD1" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="18" cy="13" r="9"/><path d="M10 20c-2 6-6 8-8 8M14 22c0 6-2 9-4 11M18 22v12M22 22c0 6 2 9 4 11M26 20c2 6 6 8 8 8"/><circle cx="15" cy="12" r="1.2" fill="#1F5FD1"/><circle cx="21" cy="12" r="1.2" fill="#1F5FD1"/></svg><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/#kolaborasi">Kolaborasi</a>
+<a href="/belajar/" aria-current="page">Belajar</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/belajar/">Belajar</a></div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">KONSEP</span>
+<h1>Peta standar dan rujukan BIM, dan cara memakainya untuk mencari solusi</h1>
+<p class="lede">Saat menemui masalah di model, jawaban yang bisa dipertanggungjawabkan selalu bersandar pada rujukan. Artikel ini memetakan rujukan BIM dan menunjukkan cara memakainya.</p>
+<div class="meta"><span>Diperbarui 12 Desember 2026</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+
+<p>Rujukan BIM datang dari beberapa lapis: regulasi yang menentukan kewajiban, standar proses yang mengatur cara informasi dikelola, standar data yang memungkinkan aplikasi saling bicara, dan standar teknis yang menentukan apakah desainnya benar.</p>
+<figure>
+<svg viewBox="0 0 680 300" role="img" aria-label="Empat lapis rujukan BIM: regulasi Indonesia, standar proses informasi ISO 19650 dan ISO 7817, standar data openBIM IFC, BCF, IDS, dan standar teknis SNI serta aturan daerah."><rect x="0" y="0" width="680" height="300" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker></defs><rect x="20" y="18" width="640" height="58" rx="3" fill="#141922" stroke="#141922" stroke-width="1.2"/><text x="40" y="44" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="19" font-weight="700" fill="#fff" text-anchor="start">Regulasi Indonesia</text><text x="40" y="64" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" font-weight="400" fill="#fff" text-anchor="start">UU Bangunan Gedung · PP 16/2021 · SKKNI BIM (Kepmenaker 3/2023)</text><rect x="20" y="88" width="640" height="58" rx="3" fill="#1F5FD1" stroke="#141922" stroke-width="1.2"/><text x="40" y="114" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="19" font-weight="700" fill="#fff" text-anchor="start">Standar proses informasi</text><text x="40" y="134" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" font-weight="400" fill="#fff" text-anchor="start">ISO 19650-1 s.d. -6 · ISO 7817-1 (level of information need)</text><rect x="20" y="158" width="640" height="58" rx="3" fill="#E8EEF9" stroke="#141922" stroke-width="1.2"/><text x="40" y="184" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="19" font-weight="700" fill="#141922" text-anchor="start">Standar data openBIM</text><text x="40" y="204" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="start">IFC (ISO 16739-1) · BCF · IDS</text><rect x="20" y="228" width="640" height="58" rx="3" fill="#F7E6C2" stroke="#141922" stroke-width="1.2"/><text x="40" y="254" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="19" font-weight="700" fill="#141922" text-anchor="start">Standar teknis</text><text x="40" y="274" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="start">SNI gempa, beban, beton · aturan daerah (KDB, KLB, GSB) · pedoman pabrikan</text></svg>
+<figcaption>Peta rujukan saat menerapkan BIM. Lapis atas menentukan kewajiban, lapis bawah menentukan jawaban teknisnya.</figcaption>
+</figure>
+
+<h2>Seri ISO 19650</h2>
+<div class="tw"><table><thead><tr><th>Bagian</th><th class="n">Tahun</th><th>Topik</th></tr></thead><tbody><tr><td>ISO 19650-1</td><td class="n">2018</td><td>Konsep dan prinsip: kebutuhan informasi, model informasi, CDE</td></tr><tr><td>ISO 19650-2</td><td class="n">2018</td><td>Tahap penyerahan aset: tender, penunjukan, produksi informasi</td></tr><tr><td>ISO 19650-3</td><td class="n">2020</td><td>Tahap operasional aset</td></tr><tr><td>ISO 19650-4</td><td class="n">2022</td><td>Pertukaran informasi</td></tr><tr><td>ISO 19650-5</td><td class="n">2020</td><td>Pendekatan keamanan informasi</td></tr><tr><td>ISO 19650-6</td><td class="n">2025</td><td>Informasi kesehatan dan keselamatan (K3)</td></tr></tbody></table></div>
+<p>Pelengkapnya, <strong>ISO 7817-1:2024</strong> menjabarkan <a href="/belajar/level-of-information-need/">level of information need</a>.</p>
+
+<h2>Standar data openBIM</h2>
+<ul>
+<li><strong>IFC</strong> (ISO 16739-1): format terbuka untuk model. Lihat <a href="/belajar/format-ifc/">Mengenal format IFC</a>.</li>
+<li><strong>BCF</strong>: format terbuka untuk bertukar issue model. Lihat <a href="/belajar/clash-detection-dan-bcf/">clash detection dan BCF</a>.</li>
+<li><strong>IDS</strong>: format untuk menuliskan persyaratan informasi yang bisa diperiksa otomatis terhadap model IFC.</li>
+</ul>
+
+<h2>Regulasi dan standar teknis di Indonesia</h2>
+<ul>
+<li><strong>Bangunan gedung</strong>: UU 28/2002 sebagaimana diubah UU Cipta Kerja, dan PP 16/2021 sebagai peraturan pelaksanaannya. Ketentuan penggunaan BIM untuk bangunan gedung tertentu, termasuk bangunan gedung negara, dirinci dalam PP ini dan aturan turunannya. Cek pasal yang berlaku untuk proyek Anda.</li>
+<li><strong>Kompetensi</strong>: SKKNI BIM (Kepmenaker 3/2023) dengan 30 unit kompetensi. Lihat <a href="/bim-academy/">BIM Academy</a>.</li>
+<li><strong>Teknis struktur</strong>: misalnya SNI 1726:2019 (ketahanan gempa), SNI 1727:2020 (beban), dan SNI 2847:2019 (beton struktural).</li>
+<li><strong>Tata bangunan</strong>: aturan daerah tentang KDB, KLB, KDH, dan GSB. Lihat <a href="/belajar/kdb-klb-kdh-gsb/">cara menghitung KDB, KLB, KDH, GSB</a>.</li>
+</ul>
+
+<h2>Mengembangkan solusi berbasis rujukan</h2>
+<ol class="steps">
+<li><b>Rumuskan masalahnya</b>Contoh: jarak tempuh ke tangga darurat di lantai 3 terlalu jauh.</li>
+<li><b>Cari rujukan yang berlaku</b>Mulai dari regulasi dan SNI, lalu pedoman perusahaan dan pedoman pabrikan.</li>
+<li><b>Bandingkan alternatif</b>Misalnya menggeser tangga, menambah tangga, atau mengubah tata ruang. Nilai terhadap rujukan, biaya, dan dampak ke disiplin lain.</li>
+<li><b>Uji di model</b>Jalankan analisis atau pengecekan aturan untuk memastikan alternatif terpilih memenuhi rujukan.</li>
+<li><b>Dokumentasikan</b>Catat rujukan, pasal, dan hasil uji di issue atau laporan, supaya keputusan bisa ditelusuri.</li>
+</ol>
+<div class="note">Rujukan berubah. Selalu cek versi terbaru standar dan peraturan sebelum memakainya untuk keputusan proyek.</div>
+
+<div class="note">Di <a href="/bim-academy/">BIM Academy</a>, artikel ini menjadi materi unit SKKNI BIM <a href="/bim-academy/#unit-025">mengembangkan solusi berbasis rujukan tepat guna</a> (M.71BIM02.025.01) dan <a href="/bim-academy/#unit-002">merumuskan kebijakan penerapan BIM organisasi</a> (M.71BIM02.002.01), bagian dari <a href="/bim-academy/#jalur-modeler">jalur modeler BIM</a>, <a href="/bim-academy/#jalur-koordinator">jalur koordinator BIM</a>, <a href="/bim-academy/#jalur-manajer-muda">jalur manajer BIM muda</a>, <a href="/bim-academy/#jalur-manajer-madya">jalur manajer BIM madya</a>.</div>
+
+<h2>Pertanyaan yang sering muncul</h2>
+<h3>Apa saja bagian seri ISO 19650?</h3>
+<p>Bagian 1 (2018) konsep dan prinsip, bagian 2 (2018) tahap penyerahan aset, bagian 3 (2020) tahap operasional, bagian 4 (2022) pertukaran informasi, bagian 5 (2020) keamanan informasi, dan bagian 6 (2025) informasi kesehatan dan keselamatan.</p>
+<h3>Apa itu openBIM?</h3>
+<p>Pendekatan kolaborasi BIM yang memakai standar terbuka, seperti IFC untuk model, BCF untuk issue, dan IDS untuk persyaratan informasi, sehingga pihak yang memakai aplikasi berbeda tetap bisa bertukar informasi.</p>
+<h3>Bagaimana mengembangkan solusi berbasis rujukan?</h3>
+<p>Rumuskan masalah, cari rujukan yang berlaku (regulasi, SNI, pedoman), bandingkan beberapa alternatif, uji alternatif terpilih di model, lalu dokumentasikan rujukan dan hasil ujinya.</p>
+
+<section class="yt-videos" aria-label="Video tutorial">
+<h2>Video tutorial</h2>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/7Hl_5tCzayk" title="Cek KDB, KLB, KDH, GSB &amp; Pustaka Aturan Bangunan | Tutorial Studio #2.1" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Cek KDB, KLB, KDH, GSB &amp; Pustaka Aturan Bangunan | Tutorial Studio #2.1 · <a href="https://www.youtube.com/watch?v=7Hl_5tCzayk" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/7QikWX10GyQ" title="Beban, Penulangan &amp; Gempa SNI + Laporan PDF di LiteBIM | Tutorial LiteBIM #8.3" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Beban, Penulangan &amp; Gempa SNI + Laporan PDF di LiteBIM | Tutorial LiteBIM #8.3 · <a href="https://www.youtube.com/watch?v=7QikWX10GyQ" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/JBfYf2oRZlA" title="Analisis Kebakaran: Jarak Tempuh, APAR &amp; Detektor di LiteBIM | Tutorial LiteBIM #8.2" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Analisis Kebakaran: Jarak Tempuh, APAR &amp; Detektor di LiteBIM | Tutorial LiteBIM #8.2 · <a href="https://www.youtube.com/watch?v=JBfYf2oRZlA" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+</section>
+
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul><li>ISO 19650-1:2018, <i>Organization and digitization of information about buildings and civil engineering works, including BIM: Information management using BIM, Part 1: Concepts and principles</i>.</li><li>ISO 19650-2:2018, <i>Part 2: Delivery phase of the assets</i>.</li><li><a href="https://www.iso.org/standard/82705.html">ISO 19650-6:2025, <i>Health and safety information</i></a>.</li><li><a href="https://www.iso.org/standard/82914.html">ISO 7817-1:2024, <i>Level of information need</i></a>.</li><li><a href="https://peraturan.bpk.go.id/Details/161846/pp-no-16-tahun-2021">PP Nomor 16 Tahun 2021 tentang Peraturan Pelaksanaan UU Nomor 28 Tahun 2002 tentang Bangunan Gedung</a> (JDIH BPK).</li><li>Keputusan Menteri Ketenagakerjaan Nomor 3 Tahun 2023 tentang SKKNI bidang Building Information Modelling. Ringkasan unit ada di <a href="/bim-academy/">BIM Academy</a>.</li></ul>
+</section>
+<div class="more"><a class="fill" href="/belajar/">Semua artikel</a><a href="/belajar/format-ifc/">Mengenal format IFC dan cara memindahkan model antar-aplikasi</a><a href="/belajar/level-of-information-need/">Level of information need: menentukan informasi secukupnya per tahap</a><a href="/belajar/kdb-klb-kdh-gsb/">Cara menghitung KDB, KLB, KDH, dan GSB: contoh perhitungan lahan 10 × 20 m</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="https://litebim.octonaut.id/">LiteBIM</a>
+<a href="https://kolab.octonaut.id/">Kolab</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk keputusan perizinan, pakai dokumen resmi daerah Anda.</span></div>
+</footer>
+
+</div>
+</body>
+</html>

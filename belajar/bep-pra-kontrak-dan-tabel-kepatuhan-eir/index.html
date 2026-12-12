@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BEP pra kontrak dan tabel kepatuhan EIR untuk tender BIM · Octonaut</title>
+<meta name="description" content="Cara menjawab EIR saat tender proyek BIM: isi BEP pra kontrak, contoh tabel kepatuhan EIR dengan tiga status, dan bukti kemampuan yang perlu dilampirkan.">
+<link rel="canonical" href="https://octonaut.id/belajar/bep-pra-kontrak-dan-tabel-kepatuhan-eir/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/bep-pra-kontrak-dan-tabel-kepatuhan-eir/">
+<meta property="og:title" content="BEP pra kontrak dan tabel kepatuhan EIR untuk tender BIM">
+<meta property="og:description" content="Cara menjawab EIR saat tender proyek BIM: isi BEP pra kontrak, contoh tabel kepatuhan EIR dengan tiga status, dan bukti kemampuan yang perlu dilampirkan.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Robot gurita Octonaut di studio arsitektur">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Menyusun BEP pra kontrak dan tabel kepatuhan EIR saat tender", "description": "Cara menjawab EIR saat tender proyek BIM: isi BEP pra kontrak, contoh tabel kepatuhan EIR dengan tiga status, dan bukti kemampuan yang perlu dilampirkan.", "inLanguage": "id-ID", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/favicon.svg"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/bep-pra-kontrak-dan-tabel-kepatuhan-eir/", "about": [{"@type": "Thing", "name": "BIM Execution Plan (BEP)"}, {"@type": "Thing", "name": "Exchange Information Requirements (EIR)"}, {"@type": "Thing", "name": "Tender"}], "isPartOf": {"@id": "https://octonaut.id/#website"}, "video": [{"@type": "VideoObject", "name": "Cara Menyusun BEP Pra Kontrak & Tabel Kepatuhan EIR | Seri BIM Manager #01", "embedUrl": "https://www.youtube.com/embed/5bD9_8UpbBo", "url": "https://www.youtube.com/watch?v=5bD9_8UpbBo", "thumbnailUrl": "https://i.ytimg.com/vi/5bD9_8UpbBo/hqdefault.jpg", "description": "Cara Menyusun BEP Pra Kontrak & Tabel Kepatuhan EIR | Seri BIM Manager #01", "uploadDate": "2026-12-12"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Belajar", "item": "https://octonaut.id/belajar/"}, {"@type": "ListItem", "position": 3, "name": "BEP pra kontrak dan tabel kepatuhan EIR", "item": "https://octonaut.id/belajar/bep-pra-kontrak-dan-tabel-kepatuhan-eir/"}]}, {"@type": "FAQPage", "@id": "https://octonaut.id/belajar/bep-pra-kontrak-dan-tabel-kepatuhan-eir/#faq", "mainEntity": [{"@type": "Question", "name": "Apa beda BEP pra kontrak dan BEP paska penunjukan?", "acceptedAnswer": {"@type": "Answer", "text": "BEP pra kontrak disusun saat tender untuk menunjukkan cara tim memenuhi EIR. Setelah penyedia jasa ditunjuk, dokumen itu diperinci menjadi BEP paska penunjukan yang disepakati semua pihak, lengkap dengan nama anggota tim, prosedur, dan jadwal penyerahan detail."}}, {"@type": "Question", "name": "Apa itu tabel kepatuhan EIR?", "acceptedAnswer": {"@type": "Answer", "text": "Tabel yang memuat setiap butir EIR, jawaban tim, rujukan bab BEP yang menjelaskannya, dan status: dipenuhi, dipenuhi dengan catatan, atau perlu klarifikasi. Tabel ini membantu evaluator memeriksa jawaban dengan cepat."}}, {"@type": "Question", "name": "Berapa panjang BEP pra kontrak yang ideal?", "acceptedAnswer": {"@type": "Answer", "text": "Tidak ada angka baku. Yang penting setiap butir EIR terjawab dan dirujuk. Untuk proyek gedung menengah, BEP pra kontrak yang ringkas dan spesifik biasanya lebih mudah dinilai daripada dokumen tebal yang umum."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="#1F5FD1" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="18" cy="13" r="9"/><path d="M10 20c-2 6-6 8-8 8M14 22c0 6-2 9-4 11M18 22v12M22 22c0 6 2 9 4 11M26 20c2 6 6 8 8 8"/><circle cx="15" cy="12" r="1.2" fill="#1F5FD1"/><circle cx="21" cy="12" r="1.2" fill="#1F5FD1"/></svg><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/#kolaborasi">Kolaborasi</a>
+<a href="/belajar/" aria-current="page">Belajar</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/belajar/">Belajar</a></div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">PANDUAN</span>
+<h1>Menyusun BEP pra kontrak dan tabel kepatuhan EIR saat tender</h1>
+<p class="lede">BEP pra kontrak adalah jawaban tim atas EIR. Panduan ini membahas isinya, cara membuat tabel kepatuhan yang mudah diperiksa evaluator, dan lampiran yang memperkuat penawaran.</p>
+<div class="meta"><span>Diperbarui 12 Desember 2026</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+
+<p><strong>BEP pra kontrak</strong> (pre-appointment BIM execution plan) adalah dokumen yang disusun calon penyedia jasa saat tender untuk menunjukkan bagaimana timnya akan memenuhi EIR. Dokumen ini dinilai bersama penawaran teknis. Setelah penyedia jasa ditunjuk, BEP ini dikembangkan menjadi BEP yang disepakati semua pihak.</p>
+<figure>
+<svg viewBox="0 0 680 250" role="img" aria-label="Alur dari dokumen EIR, matriks kajian, BEP pra kontrak, tabel kepatuhan, sampai penawaran. Ada panah balik klarifikasi ke pemberi tugas."><rect x="0" y="0" width="680" height="250" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker></defs><rect x="14" y="92" width="118" height="64" rx="3" fill="#F7E6C2" stroke="#B7791F" stroke-width="1.5"/><text x="73.0" y="122.875" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="20" font-weight="700" fill="#141922" text-anchor="middle">EIR</text><text x="73.0" y="148.25" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">dari pemberi tugas</text><rect x="150" y="92" width="118" height="64" rx="3" fill="#FBFBFA" stroke="#141922" stroke-width="1.5"/><text x="209.0" y="122.875" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="20" font-weight="700" fill="#141922" text-anchor="middle">Kajian</text><text x="209.0" y="148.25" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">uji tiap butir</text><rect x="286" y="92" width="118" height="64" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="345.0" y="122.875" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="20" font-weight="700" fill="#141922" text-anchor="middle">BEP</text><text x="345.0" y="148.25" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">pra kontrak</text><rect x="422" y="92" width="118" height="64" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="481.0" y="122.875" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="20" font-weight="700" fill="#141922" text-anchor="middle">Tabel</text><text x="481.0" y="148.25" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">kepatuhan EIR</text><rect x="558" y="92" width="108" height="64" rx="3" fill="#141922" stroke="#141922" stroke-width="1.5"/><text x="612.0" y="121.82499999999999" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">Penawaran</text><text x="612.0" y="145.7" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#fff" text-anchor="middle">teknis</text><line x1="132" y1="124" x2="148" y2="124" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><line x1="268" y1="124" x2="284" y2="124" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><line x1="404" y1="124" x2="420" y2="124" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><line x1="540" y1="124" x2="556" y2="124" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><path d="M209 92 Q209 30 120 30 Q73 30 73 88" fill="none" stroke="#C2410C" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ah)"/><text x="164" y="24" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#C2410C" text-anchor="middle">pertanyaan klarifikasi</text><path d="M345 156 Q345 220 470 220 Q481 220 481 160" fill="none" stroke="#1F5FD1" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ah)"/><text x="410" y="238" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#1F5FD1" text-anchor="middle">setiap butir dirujuk ke bab BEP</text></svg>
+<figcaption>Urutan kerja menyiapkan tanggapan BIM saat tender.</figcaption>
+</figure>
+
+<h2>Tujuh bagian inti BEP pra kontrak</h2>
+<ol class="steps">
+<li><b>Tim dan peran</b>Siapa manajer BIM, koordinator per disiplin, dan task team yang terlibat, beserta pengalamannya.</li>
+<li><b>BIM Uses</b>Tujuan penggunaan BIM yang akan dijalankan, dikaitkan dengan butir EIR. Pilih yang benar-benar diminta dan bermanfaat.</li>
+<li><b>Strategi federasi</b>Bagaimana model dibagi per disiplin, lantai, atau zona, dan bagaimana model digabung dengan titik acuan yang sama. Lihat <a href="/belajar/clash-detection-dan-bcf/">clash detection dan BCF</a>.</li>
+<li><b>Garis besar jadwal penyerahan informasi</b>Milestone utama dan apa yang diserahkan di setiap milestone.</li>
+<li><b>Perangkat lunak dan format</b>Aplikasi per peran dan format pertukarannya, misalnya IFC 4, BCF, PDF, dan XLSX.</li>
+<li><b>CDE</b>Tempat informasi disimpan, alur status, dan hak akses. Lihat <a href="/belajar/common-data-environment-cde/">common data environment</a>.</li>
+<li><b>Risiko utama</b>Risiko yang mengancam penyerahan informasi beserta mitigasinya. Lihat <a href="/belajar/register-risiko-bim/">register risiko BIM</a>.</li>
+</ol>
+
+<h2>Tabel kepatuhan EIR</h2>
+<p>Evaluator biasanya memeriksa BEP dengan EIR di sebelahnya. Tabel kepatuhan memudahkan pekerjaan itu: setiap butir EIR punya jawaban tim, rujukan bab BEP, dan status.</p>
+<div class="tw"><table><thead><tr><th>No</th><th>Butir EIR</th><th>Jawaban tim</th><th>Bagian BEP</th><th>Status</th></tr></thead><tbody><tr><td>1</td><td>Model IFC 4</td><td>Ekspor IFC 4 per disiplin</td><td>BEP 5.2</td><td><span class="mono" style="color:#157A56">Dipenuhi</span></td></tr><tr><td>2</td><td>Clash detection</td><td>Mingguan, laporan BCF</td><td>BEP 4.3</td><td><span class="mono" style="color:#157A56">Dipenuhi</span></td></tr><tr><td>3</td><td>LOD 350 semua elemen</td><td>Detail tinggi untuk struktur dan MEP</td><td>BEP 3.4</td><td><span class="mono" style="color:#B7791F">Dengan catatan</span></td></tr><tr><td>4</td><td>CDE disediakan penyedia</td><td>Menunggu jawaban klarifikasi</td><td>BEP 6.1</td><td><span class="mono" style="color:#C2410C">Perlu klarifikasi</span></td></tr></tbody></table></div>
+<ul>
+<li><strong>Dipenuhi</strong>: tim menyanggupi butir itu persis seperti diminta.</li>
+<li><strong>Dipenuhi dengan catatan</strong>: tim menyanggupi dengan penyesuaian yang dijelaskan, misalnya cakupan elemen yang dibatasi.</li>
+<li><strong>Perlu klarifikasi</strong>: butir belum bisa dijawab karena masih menunggu jawaban pemberi tugas.</li>
+</ul>
+<div class="note warn">Jangan biarkan satu butir pun tanpa jawaban. Butir yang dilewati sering dianggap tidak dipenuhi.</div>
+
+<h2>Bukti kemampuan yang dilampirkan</h2>
+<ul>
+<li><strong>Proyek sejenis</strong>: daftar proyek BIM dengan lingkup, nilai, dan peran tim.</li>
+<li><strong>Sertifikat kompetensi</strong>: sertifikat modeler, koordinator, atau manajer BIM dari LSP berlisensi BNSP.</li>
+<li><strong>Contoh keluaran</strong>: cuplikan model IFC, laporan clash, atau gambar kerja dari proyek sebelumnya.</li>
+</ul>
+
+<h2>Agar mudah dinilai</h2>
+<ul>
+<li>Pakai urutan bab yang sama dengan urutan EIR.</li>
+<li>Tulis singkat dan spesifik. Hindari kalimat umum seperti "tim akan menerapkan BIM secara optimal".</li>
+<li>Sertakan nama orang dan perangkat, bukan hanya jabatan.</li>
+</ul>
+
+<div class="note">Di <a href="/bim-academy/">BIM Academy</a>, artikel ini menjadi materi unit SKKNI BIM <a href="/bim-academy/#unit-010">menyusun tanggapan dokumen tender terkait penerapan BIM</a> (M.71BIM02.010.01) dan <a href="/bim-academy/#unit-006">mengkaji information requirements proyek dari pihak penunjuk</a> (M.71BIM02.006.01), bagian dari <a href="/bim-academy/#jalur-manajer-muda">jalur manajer BIM muda</a>, <a href="/bim-academy/#jalur-manajer-madya">jalur manajer BIM madya</a>.</div>
+
+<h2>Pertanyaan yang sering muncul</h2>
+<h3>Apa beda BEP pra kontrak dan BEP paska penunjukan?</h3>
+<p>BEP pra kontrak disusun saat tender untuk menunjukkan cara tim memenuhi EIR. Setelah penyedia jasa ditunjuk, dokumen itu diperinci menjadi BEP paska penunjukan yang disepakati semua pihak, lengkap dengan nama anggota tim, prosedur, dan jadwal penyerahan detail.</p>
+<h3>Apa itu tabel kepatuhan EIR?</h3>
+<p>Tabel yang memuat setiap butir EIR, jawaban tim, rujukan bab BEP yang menjelaskannya, dan status: dipenuhi, dipenuhi dengan catatan, atau perlu klarifikasi. Tabel ini membantu evaluator memeriksa jawaban dengan cepat.</p>
+<h3>Berapa panjang BEP pra kontrak yang ideal?</h3>
+<p>Tidak ada angka baku. Yang penting setiap butir EIR terjawab dan dirujuk. Untuk proyek gedung menengah, BEP pra kontrak yang ringkas dan spesifik biasanya lebih mudah dinilai daripada dokumen tebal yang umum.</p>
+
+<section class="yt-videos" aria-label="Video tutorial">
+<h2>Video tutorial</h2>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/5bD9_8UpbBo" title="Cara Menyusun BEP Pra Kontrak &amp; Tabel Kepatuhan EIR | Seri BIM Manager #01" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Cara Menyusun BEP Pra Kontrak &amp; Tabel Kepatuhan EIR | Seri BIM Manager #01 · <a href="https://www.youtube.com/watch?v=5bD9_8UpbBo" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+</section>
+
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul><li>ISO 19650-2:2018, <i>Part 2: Delivery phase of the assets</i>.</li><li><a href="https://www.ukbimframework.org/wp-content/uploads/2020/02/ISO_19650_Guidance_Part_2_Processes_for_Project_Delivery_ThirdEdition.pdf?">UK BIM Framework, <i>Information management according to BS EN ISO 19650, Guidance Part 2: Processes for project delivery</i></a>.</li><li>Keputusan Menteri Ketenagakerjaan Nomor 3 Tahun 2023 tentang SKKNI bidang Building Information Modelling. Ringkasan unit ada di <a href="/bim-academy/">BIM Academy</a>.</li></ul>
+</section>
+<div class="more"><a class="fill" href="/belajar/">Semua artikel</a><a href="/belajar/information-requirements-bim/">Information requirements BIM: dari kebutuhan organisasi sampai EIR proyek</a><a href="/belajar/bep-midp-dan-log-perubahan/">BEP paska penunjukan, MIDP, dan log perubahan BEP</a><a href="/belajar/register-risiko-bim/">Register risiko BIM untuk organisasi dan proyek</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="https://litebim.octonaut.id/">LiteBIM</a>
+<a href="https://kolab.octonaut.id/">Kolab</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk keputusan perizinan, pakai dokumen resmi daerah Anda.</span></div>
+</footer>
+
+</div>
+</body>
+</html>

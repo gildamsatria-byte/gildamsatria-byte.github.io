@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Common data environment (CDE): status WIP, Shared, Published, Archived · Octonaut</title>
+<meta name="description" content="Apa itu CDE dalam ISO 19650, empat status kontainer informasi, metadata status dan revisi, struktur folder, hak akses, dan cara memulai CDE sederhana di Google Drive.">
+<link rel="canonical" href="https://octonaut.id/belajar/common-data-environment-cde/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/common-data-environment-cde/">
+<meta property="og:title" content="Common data environment (CDE): status WIP, Shared, Published, Archived">
+<meta property="og:description" content="Apa itu CDE dalam ISO 19650, empat status kontainer informasi, metadata status dan revisi, struktur folder, hak akses, dan cara memulai CDE sederhana di Google Drive.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Robot gurita Octonaut di studio arsitektur">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Common data environment (CDE): satu sumber informasi proyek", "description": "Apa itu CDE dalam ISO 19650, empat status kontainer informasi, metadata status dan revisi, struktur folder, hak akses, dan cara memulai CDE sederhana di Google Drive.", "inLanguage": "id-ID", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/favicon.svg"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/common-data-environment-cde/", "about": [{"@type": "Thing", "name": "Common data environment (CDE)"}, {"@type": "Thing", "name": "ISO 19650"}, {"@type": "Thing", "name": "Kontrol dokumen"}], "isPartOf": {"@id": "https://octonaut.id/#website"}, "video": [{"@type": "VideoObject", "name": "Buat Proyek Baru, Simpan & Buka dari Google Drive di LiteBIM | Tutorial LiteBIM #0.2", "embedUrl": "https://www.youtube.com/embed/7QUopM7VdiY", "url": "https://www.youtube.com/watch?v=7QUopM7VdiY", "thumbnailUrl": "https://i.ytimg.com/vi/7QUopM7VdiY/hqdefault.jpg", "description": "Buat Proyek Baru, Simpan & Buka dari Google Drive di LiteBIM | Tutorial LiteBIM #0.2", "uploadDate": "2026-12-12"}, {"@type": "VideoObject", "name": "Muat Model IFC Gabungan dari Google Drive & OneDrive | Tutorial Kolab #1.1", "embedUrl": "https://www.youtube.com/embed/lLQ-WwbYF38", "url": "https://www.youtube.com/watch?v=lLQ-WwbYF38", "thumbnailUrl": "https://i.ytimg.com/vi/lLQ-WwbYF38/hqdefault.jpg", "description": "Muat Model IFC Gabungan dari Google Drive & OneDrive | Tutorial Kolab #1.1", "uploadDate": "2026-12-12"}, {"@type": "VideoObject", "name": "Membuat Proyek, Simpan ke Google Drive & Riwayat Versi | Tutorial Civil #0.2", "embedUrl": "https://www.youtube.com/embed/w0LuNR5vyUU", "url": "https://www.youtube.com/watch?v=w0LuNR5vyUU", "thumbnailUrl": "https://i.ytimg.com/vi/w0LuNR5vyUU/hqdefault.jpg", "description": "Membuat Proyek, Simpan ke Google Drive & Riwayat Versi | Tutorial Civil #0.2", "uploadDate": "2026-12-12"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Belajar", "item": "https://octonaut.id/belajar/"}, {"@type": "ListItem", "position": 3, "name": "Common data environment (CDE)", "item": "https://octonaut.id/belajar/common-data-environment-cde/"}]}, {"@type": "FAQPage", "@id": "https://octonaut.id/belajar/common-data-environment-cde/#faq", "mainEntity": [{"@type": "Question", "name": "Apa itu CDE dalam BIM?", "acceptedAnswer": {"@type": "Answer", "text": "CDE adalah sumber informasi bersama untuk satu proyek atau aset. Setiap file punya status (WIP, Shared, Published, Archived), revisi, dan pemilik, sehingga semua pihak bekerja dari versi yang sama."}}, {"@type": "Question", "name": "Apakah Google Drive bisa dipakai sebagai CDE?", "acceptedAnswer": {"@type": "Answer", "text": "Bisa untuk proyek kecil, asalkan ada struktur folder status, hak akses per peran, konvensi penamaan, dan log perpindahan status. Drive tidak punya gerbang persetujuan bawaan, jadi alurnya dijaga lewat aturan tim."}}, {"@type": "Question", "name": "Apa beda status Shared dan Published?", "acceptedAnswer": {"@type": "Answer", "text": "Shared berarti informasi sudah dicek dan dibagikan untuk koordinasi atau komentar, tetapi belum boleh dipakai untuk konstruksi. Published berarti informasi sudah diotorisasi dan boleh dipakai sesuai tujuannya."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="#1F5FD1" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="18" cy="13" r="9"/><path d="M10 20c-2 6-6 8-8 8M14 22c0 6-2 9-4 11M18 22v12M22 22c0 6 2 9 4 11M26 20c2 6 6 8 8 8"/><circle cx="15" cy="12" r="1.2" fill="#1F5FD1"/><circle cx="21" cy="12" r="1.2" fill="#1F5FD1"/></svg><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/#kolaborasi">Kolaborasi</a>
+<a href="/belajar/" aria-current="page">Belajar</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/belajar/">Belajar</a></div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">KONSEP</span>
+<h1>Common data environment (CDE): satu sumber informasi proyek</h1>
+<p class="lede">CDE menjawab pertanyaan sehari-hari di proyek: file mana yang terbaru, siapa yang boleh mengubahnya, dan mana yang sudah boleh dipakai untuk konstruksi.</p>
+<div class="meta"><span>Diperbarui 12 Desember 2026</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+
+<p><strong>Common data environment</strong> (CDE) adalah sumber informasi bersama untuk satu proyek atau aset. Di dalamnya setiap file (disebut kontainer informasi) punya status, revisi, dan pemilik, sehingga semua pihak bekerja dari versi yang sama. CDE adalah gabungan alur kerja dan perangkat. Folder bersama tanpa aturan belum bisa disebut CDE.</p>
+
+<h2>Empat status kontainer informasi</h2>
+<figure>
+<svg viewBox="0 0 680 280" role="img" aria-label="Alur empat status CDE: Work in progress, Shared, Published, dan Archived, dengan gerbang cek dan persetujuan di antaranya."><rect x="0" y="0" width="680" height="280" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker></defs><rect x="16" y="96" width="132" height="72" rx="3" fill="#F7E6C2" stroke="#B7791F" stroke-width="1.5"/><text x="82.0" y="132.275" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="24" font-weight="700" fill="#141922" text-anchor="middle">WIP</text><text x="82.0" y="159.65" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">work in progress</text><rect x="200" y="96" width="132" height="72" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="266.0" y="132.275" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="24" font-weight="700" fill="#141922" text-anchor="middle">SHARED</text><text x="266.0" y="159.65" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">dibagikan</text><rect x="384" y="96" width="132" height="72" rx="3" fill="#DCF1E3" stroke="#157A56" stroke-width="1.5"/><text x="450.0" y="130.875" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="20" font-weight="700" fill="#141922" text-anchor="middle">PUBLISHED</text><text x="450.0" y="156.25" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">diterbitkan</text><rect x="548" y="96" width="116" height="72" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.5"/><text x="606.0" y="130.875" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="20" font-weight="700" fill="#141922" text-anchor="middle">ARCHIVED</text><text x="606.0" y="156.25" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">arsip</text><line x1="148" y1="132" x2="198" y2="132" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><line x1="332" y1="132" x2="382" y2="132" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><line x1="516" y1="132" x2="546" y2="132" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="94.4" y="60" width="157.2" height="21" rx="2" fill="#FBFBFA" stroke="#141922" stroke-width="1"/><text x="173.0" y="74" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#141922" text-anchor="middle">cek · review · setuju</text><rect x="288.6" y="60" width="136.8" height="21" rx="2" fill="#FBFBFA" stroke="#141922" stroke-width="1"/><text x="357.0" y="74" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#141922" text-anchor="middle">review · otorisasi</text><path d="M266 168 Q266 246 190 246 Q130 246 120 172" fill="none" stroke="#C2410C" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ah)"/><text x="266" y="268" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#C2410C" text-anchor="middle">dikembalikan untuk diperbaiki</text><text x="60" y="192.0" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">hanya tim</text><text x="60" y="207.6" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">pembuat</text><text x="450" y="198.0" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">dipakai untuk</text><text x="450" y="213.6" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">konstruksi / serah</text></svg>
+<figcaption>Empat status kontainer informasi di CDE menurut ISO 19650-1. Informasi hanya berpindah status setelah melewati gerbang pemeriksaan.</figcaption>
+</figure>
+<ul>
+<li><strong>Work in progress (WIP)</strong>: informasi yang sedang dikerjakan satu task team. Hanya tim itu yang melihat dan mengubahnya.</li>
+<li><strong>Shared</strong>: informasi yang sudah dicek dan dibagikan ke tim lain untuk koordinasi atau komentar. Tidak boleh dipakai untuk konstruksi.</li>
+<li><strong>Published</strong>: informasi yang sudah diotorisasi dan boleh dipakai sesuai tujuannya, misalnya gambar untuk pelaksanaan.</li>
+<li><strong>Archived</strong>: rekam jejak semua versi yang pernah dibagikan atau diterbitkan, untuk penelusuran dan serah terima.</li>
+</ul>
+
+<h2>Metadata: status, revisi, dan kesesuaian</h2>
+<p>Status sebaiknya disimpan sebagai metadata, bukan hanya nama folder. Banyak proyek memakai kode dari National Annex Inggris untuk ISO 19650-2, misalnya:</p>
+<div class="tw"><table><thead><tr><th>Kode</th><th>Arti</th><th>Status CDE</th></tr></thead><tbody><tr><td>S0</td><td>Status awal, masih dikerjakan</td><td>WIP</td></tr><tr><td>S1 · S2</td><td>Cocok untuk koordinasi · untuk informasi</td><td>Shared</td></tr><tr><td>S3 · S4</td><td>Untuk review dan komentar · untuk review dan otorisasi</td><td>Shared</td></tr><tr><td>A1, A2, …</td><td>Diotorisasi dan diterima untuk tahap tertentu</td><td>Published</td></tr><tr><td>B1, B2, …</td><td>Diterima sebagian, dengan komentar</td><td>Published</td></tr><tr><td>CR</td><td>Rekaman as-built</td><td>Published</td></tr></tbody></table></div>
+<p>Revisi biasanya dibedakan antara versi awal (misalnya P01, P02) dan versi kontraktual (C01, C02). Pakai satu konvensi untuk seluruh proyek dan tuliskan di BEP.</p>
+
+<h2>Struktur folder dan hak akses</h2>
+<div class="tw"><table><thead><tr><th>Peran</th><th>WIP tim sendiri</th><th>Shared</th><th>Published</th><th>Archived</th></tr></thead><tbody><tr><td>Modeler</td><td>Ubah</td><td>Baca</td><td>Baca</td><td>Baca</td></tr><tr><td>Koordinator BIM</td><td>Ubah</td><td>Ubah status</td><td>Baca</td><td>Baca</td></tr><tr><td>Manajer BIM</td><td>Baca</td><td>Ubah status</td><td>Terbitkan</td><td>Kelola</td></tr><tr><td>Pemberi tugas</td><td>-</td><td>Baca dan komentar</td><td>Baca</td><td>Baca</td></tr></tbody></table></div>
+<pre class="mono" style="background:#FBFBFA;border:1.5px solid #141922;padding:16px;overflow-x:auto;font-size:14.5px;line-height:1.6">PRJ01_Gedung-Kantor/
+├── 01_WIP/
+│   ├── A_Arsitektur/
+│   ├── S_Struktur/
+│   └── M_MEP/
+├── 02_SHARED/
+├── 03_PUBLISHED/
+└── 04_ARCHIVE/</pre>
+
+<h2>Memulai CDE sederhana di Google Drive atau OneDrive</h2>
+<ol class="steps">
+<li><b>Buat empat folder status</b>Pakai struktur di atas. Beri folder WIP per disiplin dan batasi aksesnya ke tim pemilik.</li>
+<li><b>Pakai penamaan yang sama</b>Ikuti pola penamaan di <a href="/belajar/kebijakan-dan-pedoman-bim-organisasi/">pedoman BIM organisasi</a>, termasuk kode status dan revisi.</li>
+<li><b>Pindahkan, jangan salin</b>Saat status naik, pindahkan file ke folder berikutnya dan simpan versi lama di arsip.</li>
+<li><b>Catat transisi</b>Simpan log siapa yang mengubah status dan kapan, misalnya di spreadsheet atau komentar file.</li>
+</ol>
+<div class="note warn">Drive dan OneDrive tidak punya gerbang persetujuan bawaan. Alur status harus dijaga lewat hak akses, penamaan, dan disiplin tim. Untuk proyek besar, pertimbangkan platform CDE khusus.</div>
+
+<div class="note">Di <a href="/bim-academy/">BIM Academy</a>, artikel ini menjadi materi unit SKKNI BIM <a href="/bim-academy/#unit-028">menyediakan data dalam common data environment</a> (M.71BIM02.028.01) dan <a href="/bim-academy/#unit-014">membuat dokumentasi tim kerja BIM</a> (M.71BIM02.014.01), bagian dari <a href="/bim-academy/#jalur-juru-gambar">jalur juru gambar pemula BIM</a>, <a href="/bim-academy/#jalur-modeler">jalur modeler BIM</a>, <a href="/bim-academy/#jalur-koordinator">jalur koordinator BIM</a>.</div>
+
+<h2>Pertanyaan yang sering muncul</h2>
+<h3>Apa itu CDE dalam BIM?</h3>
+<p>CDE adalah sumber informasi bersama untuk satu proyek atau aset. Setiap file punya status (WIP, Shared, Published, Archived), revisi, dan pemilik, sehingga semua pihak bekerja dari versi yang sama.</p>
+<h3>Apakah Google Drive bisa dipakai sebagai CDE?</h3>
+<p>Bisa untuk proyek kecil, asalkan ada struktur folder status, hak akses per peran, konvensi penamaan, dan log perpindahan status. Drive tidak punya gerbang persetujuan bawaan, jadi alurnya dijaga lewat aturan tim.</p>
+<h3>Apa beda status Shared dan Published?</h3>
+<p>Shared berarti informasi sudah dicek dan dibagikan untuk koordinasi atau komentar, tetapi belum boleh dipakai untuk konstruksi. Published berarti informasi sudah diotorisasi dan boleh dipakai sesuai tujuannya.</p>
+
+<section class="yt-videos" aria-label="Video tutorial">
+<h2>Video tutorial</h2>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/7QUopM7VdiY" title="Buat Proyek Baru, Simpan &amp; Buka dari Google Drive di LiteBIM | Tutorial LiteBIM #0.2" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Buat Proyek Baru, Simpan &amp; Buka dari Google Drive di LiteBIM | Tutorial LiteBIM #0.2 · <a href="https://www.youtube.com/watch?v=7QUopM7VdiY" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/lLQ-WwbYF38" title="Muat Model IFC Gabungan dari Google Drive &amp; OneDrive | Tutorial Kolab #1.1" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Muat Model IFC Gabungan dari Google Drive &amp; OneDrive | Tutorial Kolab #1.1 · <a href="https://www.youtube.com/watch?v=lLQ-WwbYF38" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/w0LuNR5vyUU" title="Membuat Proyek, Simpan ke Google Drive &amp; Riwayat Versi | Tutorial Civil #0.2" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Membuat Proyek, Simpan ke Google Drive &amp; Riwayat Versi | Tutorial Civil #0.2 · <a href="https://www.youtube.com/watch?v=w0LuNR5vyUU" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+</section>
+
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul><li>ISO 19650-1:2018, <i>Organization and digitization of information about buildings and civil engineering works, including BIM: Information management using BIM, Part 1: Concepts and principles</i>.</li><li><a href="https://www.ukbimframework.org/wp-content/uploads/2020/02/ISO_19650_Guidance_Part_2_Processes_for_Project_Delivery_ThirdEdition.pdf?">UK BIM Framework, <i>Information management according to BS EN ISO 19650, Guidance Part 2: Processes for project delivery</i></a>.</li><li><a href="https://www.ukbimframework.org/wp-content/uploads/2021/02/Guidance-Part-C_Facilitating-the-common-data-environment-workflow-and-technical-solutions_Edition-1.pdf">UK BIM Framework, <i>Guidance Part C: Facilitating the common data environment</i></a>.</li><li>Keputusan Menteri Ketenagakerjaan Nomor 3 Tahun 2023 tentang SKKNI bidang Building Information Modelling. Ringkasan unit ada di <a href="/bim-academy/">BIM Academy</a>.</li></ul>
+</section>
+<div class="more"><a class="fill" href="/belajar/">Semua artikel</a><a href="/belajar/bep-midp-dan-log-perubahan/">BEP paska penunjukan, MIDP, dan log perubahan BEP</a><a href="/belajar/kebijakan-dan-pedoman-bim-organisasi/">Kebijakan BIM dan pedoman pelaksanaan untuk organisasi</a><a href="/belajar/format-ifc/">Mengenal format IFC dan cara memindahkan model antar-aplikasi</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="https://litebim.octonaut.id/">LiteBIM</a>
+<a href="https://kolab.octonaut.id/">Kolab</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk keputusan perizinan, pakai dokumen resmi daerah Anda.</span></div>
+</footer>
+
+</div>
+</body>
+</html>
