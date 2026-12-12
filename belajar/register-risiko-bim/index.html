@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Register risiko BIM: contoh risiko, matriks skor, mitigasi, dan pemantauan · Octonaut</title>
+<meta name="description" content="Cara menyusun register risiko BIM: contoh risiko organisasi dan proyek, pola penyebab-kejadian-dampak, matriks skor 5×5, mitigasi dengan pemilik, dan pemantauan berkala.">
+<link rel="canonical" href="https://octonaut.id/belajar/register-risiko-bim/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/register-risiko-bim/">
+<meta property="og:title" content="Register risiko BIM: contoh risiko, matriks skor, mitigasi, dan pemantauan">
+<meta property="og:description" content="Cara menyusun register risiko BIM: contoh risiko organisasi dan proyek, pola penyebab-kejadian-dampak, matriks skor 5×5, mitigasi dengan pemilik, dan pemantauan berkala.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Robot gurita Octonaut di studio arsitektur">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Register risiko BIM untuk organisasi dan proyek", "description": "Cara menyusun register risiko BIM: contoh risiko organisasi dan proyek, pola penyebab-kejadian-dampak, matriks skor 5×5, mitigasi dengan pemilik, dan pemantauan berkala.", "inLanguage": "id-ID", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/favicon.svg"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/register-risiko-bim/", "about": [{"@type": "Thing", "name": "Manajemen risiko"}, {"@type": "Thing", "name": "Register risiko"}, {"@type": "Thing", "name": "Building Information Modelling"}], "isPartOf": {"@id": "https://octonaut.id/#website"}, "video": [{"@type": "VideoObject", "name": "Cara Membuat Register Risiko BIM Proyek | Seri BIM Manager #03", "embedUrl": "https://www.youtube.com/embed/X701jL1pA6U", "url": "https://www.youtube.com/watch?v=X701jL1pA6U", "thumbnailUrl": "https://i.ytimg.com/vi/X701jL1pA6U/hqdefault.jpg", "description": "Cara Membuat Register Risiko BIM Proyek | Seri BIM Manager #03", "uploadDate": "2026-12-12"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Belajar", "item": "https://octonaut.id/belajar/"}, {"@type": "ListItem", "position": 3, "name": "Register risiko BIM", "item": "https://octonaut.id/belajar/register-risiko-bim/"}]}, {"@type": "FAQPage", "@id": "https://octonaut.id/belajar/register-risiko-bim/#faq", "mainEntity": [{"@type": "Question", "name": "Apa isi register risiko BIM?", "acceptedAnswer": {"@type": "Answer", "text": "Setiap baris berisi uraian risiko (penyebab, kejadian, dampak), skor peluang dan dampak, mitigasi, pemilik risiko, tenggat, dan status. Register ditinjau berkala dan diperbarui."}}, {"@type": "Question", "name": "Bagaimana menghitung skor risiko?", "acceptedAnswer": {"@type": "Answer", "text": "Beri nilai peluang dan dampak masing-masing 1 sampai 5, lalu kalikan. Contoh: peluang 4 dan dampak 5 menghasilkan skor 20. Organisasi menetapkan batas skor untuk tingkat tinggi, sedang, dan rendah."}}, {"@type": "Question", "name": "Apa beda risiko BIM organisasi dan proyek?", "acceptedAnswer": {"@type": "Answer", "text": "Risiko organisasi berkaitan dengan peralihan ke BIM secara umum, misalnya biaya perangkat dan kurva belajar staf. Risiko proyek berkaitan dengan produksi dan penyerahan informasi di satu proyek, misalnya EIR tidak jelas atau format file tidak cocok."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="#1F5FD1" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="18" cy="13" r="9"/><path d="M10 20c-2 6-6 8-8 8M14 22c0 6-2 9-4 11M18 22v12M22 22c0 6 2 9 4 11M26 20c2 6 6 8 8 8"/><circle cx="15" cy="12" r="1.2" fill="#1F5FD1"/><circle cx="21" cy="12" r="1.2" fill="#1F5FD1"/></svg><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/#kolaborasi">Kolaborasi</a>
+<a href="/belajar/" aria-current="page">Belajar</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/belajar/">Belajar</a></div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">PANDUAN</span>
+<h1>Register risiko BIM untuk organisasi dan proyek</h1>
+<p class="lede">Peralihan ke BIM dan setiap proyek BIM punya risikonya sendiri. Register risiko membuat risiko itu terlihat, punya pemilik, dan dipantau sampai turun.</p>
+<div class="meta"><span>Diperbarui 12 Desember 2026</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+
+<p><strong>Register risiko BIM</strong> adalah daftar risiko yang bisa mengganggu penerapan BIM, lengkap dengan skor, mitigasi, pemilik, dan tenggat. Ada dua tingkat: risiko di tingkat <strong>organisasi</strong> saat beralih ke BIM, dan risiko di tingkat <strong>proyek</strong> saat informasi diproduksi dan diserahkan.</p>
+
+<h2>Contoh risiko di dua tingkat</h2>
+<div class="tw"><table><thead><tr><th>Risiko organisasi</th><th>Risiko proyek</th></tr></thead><tbody><tr><td>Biaya perangkat keras dan lisensi melebihi anggaran</td><td>EIR tidak jelas atau berubah di tengah proyek</td></tr><tr><td>Produktivitas turun selama staf belajar</td><td>Mitra belum siap BIM</td></tr><tr><td>Bergantung pada satu orang ahli</td><td>Format file tidak cocok antar aplikasi</td></tr><tr><td>Data proyek lama tidak konsisten</td><td>Perubahan desain terlambat masuk ke model</td></tr><tr><td>Keamanan dan cadangan data lemah</td><td>Model tidak sesuai kondisi lapangan</td></tr></tbody></table></div>
+
+<h2>Langkah 1: tulis risiko dengan pola yang jelas</h2>
+<p>Tulis setiap risiko dalam satu kalimat dengan pola <strong>penyebab → kejadian → dampak</strong>. Kalimat seperti ini lebih mudah dicari mitigasinya daripada kata kunci pendek.</p>
+<div class="note">Contoh: <b>karena</b> mitra belum pernah memakai IFC, <b>maka</b> pertukaran model gagal, <b>sehingga</b> koordinasi terlambat dua minggu.</div>
+
+<h2>Langkah 2: beri skor</h2>
+<p>Nilai <strong>peluang</strong> dan <strong>dampak</strong> masing-masing dari 1 sampai 5, lalu kalikan. Dampak bisa dinilai terhadap waktu, biaya, atau mutu informasi; pakai yang terbesar.</p>
+<figure>
+<svg viewBox="0 0 680 330" role="img" aria-label="Matriks risiko 5 kali 5: peluang di sumbu tegak, dampak di sumbu mendatar. Empat risiko R1 sampai R4 ditempatkan sesuai skornya. Legenda tiga tingkat: tinggi, sedang, rendah."><rect x="0" y="0" width="680" height="330" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker></defs><rect x="120" y="24" width="48" height="48" fill="#DCF1E3" stroke="#157A56"/><text x="144" y="54" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#157A56" text-anchor="middle">5</text><rect x="172" y="24" width="48" height="48" fill="#FDF0D5" stroke="#B7791F"/><text x="196" y="54" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#B7791F" text-anchor="middle">10</text><rect x="224" y="24" width="48" height="48" fill="#FDE4D8" stroke="#C2410C"/><text x="248" y="54" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#C2410C" text-anchor="middle">15</text><rect x="276" y="24" width="48" height="48" fill="#FDE4D8" stroke="#C2410C"/><text x="300" y="54" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#C2410C" text-anchor="middle">20</text><rect x="328" y="24" width="48" height="48" fill="#FDE4D8" stroke="#C2410C"/><text x="352" y="54" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#C2410C" text-anchor="middle">25</text><text x="104" y="54" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="400" fill="#4A5261" text-anchor="middle">5</text><rect x="120" y="76" width="48" height="48" fill="#DCF1E3" stroke="#157A56"/><text x="144" y="106" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#157A56" text-anchor="middle">4</text><rect x="172" y="76" width="48" height="48" fill="#FDF0D5" stroke="#B7791F"/><text x="196" y="106" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#B7791F" text-anchor="middle">8</text><rect x="224" y="76" width="48" height="48" fill="#FDF0D5" stroke="#B7791F"/><text x="248" y="106" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#B7791F" text-anchor="middle">12</text><rect x="276" y="76" width="48" height="48" fill="#FDE4D8" stroke="#C2410C"/><text x="300" y="106" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#C2410C" text-anchor="middle">16</text><rect x="328" y="76" width="48" height="48" fill="#FDE4D8" stroke="#C2410C"/><text x="352" y="106" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#C2410C" text-anchor="middle">20</text><text x="104" y="106" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="400" fill="#4A5261" text-anchor="middle">4</text><rect x="120" y="128" width="48" height="48" fill="#DCF1E3" stroke="#157A56"/><text x="144" y="158" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#157A56" text-anchor="middle">3</text><rect x="172" y="128" width="48" height="48" fill="#DCF1E3" stroke="#157A56"/><text x="196" y="158" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#157A56" text-anchor="middle">6</text><rect x="224" y="128" width="48" height="48" fill="#FDF0D5" stroke="#B7791F"/><text x="248" y="158" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#B7791F" text-anchor="middle">9</text><rect x="276" y="128" width="48" height="48" fill="#FDF0D5" stroke="#B7791F"/><text x="300" y="158" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#B7791F" text-anchor="middle">12</text><rect x="328" y="128" width="48" height="48" fill="#FDE4D8" stroke="#C2410C"/><text x="352" y="158" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#C2410C" text-anchor="middle">15</text><text x="104" y="158" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="400" fill="#4A5261" text-anchor="middle">3</text><rect x="120" y="180" width="48" height="48" fill="#DCF1E3" stroke="#157A56"/><text x="144" y="210" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#157A56" text-anchor="middle">2</text><rect x="172" y="180" width="48" height="48" fill="#DCF1E3" stroke="#157A56"/><text x="196" y="210" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#157A56" text-anchor="middle">4</text><rect x="224" y="180" width="48" height="48" fill="#DCF1E3" stroke="#157A56"/><text x="248" y="210" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#157A56" text-anchor="middle">6</text><rect x="276" y="180" width="48" height="48" fill="#FDF0D5" stroke="#B7791F"/><text x="300" y="210" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#B7791F" text-anchor="middle">8</text><rect x="328" y="180" width="48" height="48" fill="#FDF0D5" stroke="#B7791F"/><text x="352" y="210" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#B7791F" text-anchor="middle">10</text><text x="104" y="210" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="400" fill="#4A5261" text-anchor="middle">2</text><rect x="120" y="232" width="48" height="48" fill="#DCF1E3" stroke="#157A56"/><text x="144" y="262" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#157A56" text-anchor="middle">1</text><rect x="172" y="232" width="48" height="48" fill="#DCF1E3" stroke="#157A56"/><text x="196" y="262" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#157A56" text-anchor="middle">2</text><rect x="224" y="232" width="48" height="48" fill="#DCF1E3" stroke="#157A56"/><text x="248" y="262" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#157A56" text-anchor="middle">3</text><rect x="276" y="232" width="48" height="48" fill="#DCF1E3" stroke="#157A56"/><text x="300" y="262" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#157A56" text-anchor="middle">4</text><rect x="328" y="232" width="48" height="48" fill="#DCF1E3" stroke="#157A56"/><text x="352" y="262" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="400" fill="#157A56" text-anchor="middle">5</text><text x="104" y="262" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="400" fill="#4A5261" text-anchor="middle">1</text><text x="144" y="302" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="400" fill="#4A5261" text-anchor="middle">1</text><text x="196" y="302" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="400" fill="#4A5261" text-anchor="middle">2</text><text x="248" y="302" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="400" fill="#4A5261" text-anchor="middle">3</text><text x="300" y="302" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="400" fill="#4A5261" text-anchor="middle">4</text><text x="352" y="302" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="400" fill="#4A5261" text-anchor="middle">5</text><text x="248" y="324" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="400" fill="#141922" text-anchor="middle">DAMPAK</text><text x="78" y="174" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" fill="#141922" transform="rotate(-90 78 174)" text-anchor="middle">PELUANG</text><circle cx="352" cy="100" r="15" fill="#141922"/><text x="352" y="104" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#fff" text-anchor="middle">R1</text><circle cx="300" cy="152" r="15" fill="#141922"/><text x="300" y="156" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#fff" text-anchor="middle">R2</text><circle cx="248" cy="204" r="15" fill="#141922"/><text x="248" y="208" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#fff" text-anchor="middle">R3</text><circle cx="300" cy="100" r="15" fill="#141922"/><text x="300" y="104" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#fff" text-anchor="middle">R4</text><rect x="420" y="40" width="240" height="58" rx="3" fill="#FDE4D8" stroke="#C2410C" stroke-width="1.5"/><text x="540.0" y="67.175" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#C2410C" text-anchor="middle">≥ 15 · tinggi</text><text x="540.0" y="91.55" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#C2410C" text-anchor="middle">tangani lebih dulu, lapor pimpinan</text><rect x="420" y="112" width="240" height="58" rx="3" fill="#FDF0D5" stroke="#B7791F" stroke-width="1.5"/><text x="540.0" y="139.175" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#B7791F" text-anchor="middle">8–12 · sedang</text><text x="540.0" y="163.55" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#B7791F" text-anchor="middle">mitigasi terjadwal, pantau</text><rect x="420" y="184" width="240" height="58" rx="3" fill="#DCF1E3" stroke="#157A56" stroke-width="1.5"/><text x="540.0" y="211.175" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#157A56" text-anchor="middle">≤ 6 · rendah</text><text x="540.0" y="235.55" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#157A56" text-anchor="middle">terima, pantau berkala</text></svg>
+<figcaption>Skor = peluang × dampak. Contoh R1: peluang 4, dampak 5, skor 20 (tinggi). Batas tingkat ditetapkan organisasi; angka di sini contoh.</figcaption>
+</figure>
+
+<h2>Langkah 3: tetapkan mitigasi dan pemiliknya</h2>
+<p>Respons risiko yang umum ada empat: <strong>hindari</strong> (ubah rencana), <strong>kurangi</strong> peluang atau dampaknya, <strong>alihkan</strong> ke pihak yang lebih mampu, atau <strong>terima</strong> dengan pemantauan. Setiap risiko punya satu pemilik dan satu tenggat.</p>
+<div class="tw"><table><thead><tr><th>No</th><th>Risiko</th><th class="n">Skor</th><th>Mitigasi</th><th>Pemilik</th><th>Tenggat</th></tr></thead><tbody><tr><td>R1</td><td>Pertukaran IFC gagal</td><td class="n">20</td><td>Uji tukar IFC di minggu pertama</td><td>Koordinator BIM</td><td>Minggu 1</td></tr><tr><td>R4</td><td>Staf belum terlatih</td><td class="n">16</td><td>Pelatihan bertahap dan pendampingan</td><td>Manajer BIM</td><td>Bulan 2</td></tr><tr><td>R2</td><td>Biaya perangkat melebihi anggaran</td><td class="n">12</td><td>Mulai dari proyek percontohan kecil</td><td>Direktur teknik</td><td>Kuartal 1</td></tr><tr><td>R3</td><td>Kehilangan data model</td><td class="n">6</td><td>Pencadangan data rutin</td><td>Admin TI</td><td>Mingguan</td></tr></tbody></table></div>
+
+<h2>Langkah 4: pantau dan perbarui</h2>
+<figure>
+<svg viewBox="0 0 680 320" role="img" aria-label="Siklus empat langkah manajemen risiko: kenali, nilai, tangani, pantau, kembali ke kenali."><rect x="0" y="0" width="680" height="320" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker></defs><rect x="270" y="24" width="140" height="52" rx="3" fill="#F2B84B" stroke="#141922" stroke-width="1.5"/><text x="340.0" y="57.0" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="20" font-weight="700" fill="#141922" text-anchor="middle">Kenali</text><rect x="490" y="134" width="140" height="52" rx="3" fill="#FBFBFA" stroke="#141922" stroke-width="1.5"/><text x="560.0" y="167.0" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="20" font-weight="700" fill="#141922" text-anchor="middle">Nilai</text><rect x="270" y="244" width="140" height="52" rx="3" fill="#FBFBFA" stroke="#141922" stroke-width="1.5"/><text x="340.0" y="277.0" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="20" font-weight="700" fill="#141922" text-anchor="middle">Tangani</text><rect x="50" y="134" width="140" height="52" rx="3" fill="#FBFBFA" stroke="#141922" stroke-width="1.5"/><text x="120.0" y="167.0" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="20" font-weight="700" fill="#141922" text-anchor="middle">Pantau</text><path d="M410 60 Q520 70 545 132" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><path d="M560 186 Q540 262 412 274" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><path d="M270 274 Q140 262 120 188" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><path d="M135 134 Q160 66 268 56" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><text x="340" y="150.0" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="15" font-weight="600" fill="#1F5FD1" text-anchor="middle">register risiko</text><text x="340" y="169.5" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="15" font-weight="600" fill="#1F5FD1" text-anchor="middle">diperbarui</text><text x="340" y="196.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">rapat koordinasi · tiap kuartal</text></svg>
+<figcaption>Register risiko adalah dokumen hidup. Siklus diulang di setiap rapat koordinasi untuk risiko proyek dan setiap kuartal untuk risiko organisasi.</figcaption>
+</figure>
+<ul>
+<li>Tinjau risiko proyek di setiap rapat koordinasi, dan risiko organisasi setiap kuartal.</li>
+<li>Turunkan skor bila mitigasi terbukti berhasil, dan tutup risiko yang sudah tidak relevan.</li>
+<li>Tambahkan risiko baru yang muncul, misalnya pergantian versi perangkat lunak.</li>
+<li>Masukkan risiko utama proyek ke <a href="/belajar/bep-pra-kontrak-dan-tabel-kepatuhan-eir/">BEP</a>, dan mitigasinya ke jadwal penyerahan informasi.</li>
+</ul>
+
+<div class="note">Di <a href="/bim-academy/">BIM Academy</a>, artikel ini menjadi materi unit SKKNI BIM <a href="/bim-academy/#unit-004">melaksanakan manajemen risiko penerapan BIM organisasi</a> (M.71BIM02.004.01) dan <a href="/bim-academy/#unit-009">menganalisis risiko penerapan BIM dalam proyek</a> (M.71BIM02.009.01), bagian dari <a href="/bim-academy/#jalur-manajer-muda">jalur manajer BIM muda</a>, <a href="/bim-academy/#jalur-manajer-madya">jalur manajer BIM madya</a>.</div>
+
+<h2>Pertanyaan yang sering muncul</h2>
+<h3>Apa isi register risiko BIM?</h3>
+<p>Setiap baris berisi uraian risiko (penyebab, kejadian, dampak), skor peluang dan dampak, mitigasi, pemilik risiko, tenggat, dan status. Register ditinjau berkala dan diperbarui.</p>
+<h3>Bagaimana menghitung skor risiko?</h3>
+<p>Beri nilai peluang dan dampak masing-masing 1 sampai 5, lalu kalikan. Contoh: peluang 4 dan dampak 5 menghasilkan skor 20. Organisasi menetapkan batas skor untuk tingkat tinggi, sedang, dan rendah.</p>
+<h3>Apa beda risiko BIM organisasi dan proyek?</h3>
+<p>Risiko organisasi berkaitan dengan peralihan ke BIM secara umum, misalnya biaya perangkat dan kurva belajar staf. Risiko proyek berkaitan dengan produksi dan penyerahan informasi di satu proyek, misalnya EIR tidak jelas atau format file tidak cocok.</p>
+
+<section class="yt-videos" aria-label="Video tutorial">
+<h2>Video tutorial</h2>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/X701jL1pA6U" title="Cara Membuat Register Risiko BIM Proyek | Seri BIM Manager #03" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Cara Membuat Register Risiko BIM Proyek | Seri BIM Manager #03 · <a href="https://www.youtube.com/watch?v=X701jL1pA6U" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+</section>
+
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul><li>ISO 31000:2018, <i>Risk management: Guidelines</i>.</li><li>ISO 19650-2:2018, <i>Part 2: Delivery phase of the assets</i>.</li><li>Keputusan Menteri Ketenagakerjaan Nomor 3 Tahun 2023 tentang SKKNI bidang Building Information Modelling. Ringkasan unit ada di <a href="/bim-academy/">BIM Academy</a>.</li></ul>
+</section>
+<div class="more"><a class="fill" href="/belajar/">Semua artikel</a><a href="/belajar/bep-pra-kontrak-dan-tabel-kepatuhan-eir/">Menyusun BEP pra kontrak dan tabel kepatuhan EIR saat tender</a><a href="/belajar/kebijakan-dan-pedoman-bim-organisasi/">Kebijakan BIM dan pedoman pelaksanaan untuk organisasi</a><a href="/belajar/penjaminan-mutu-informasi-bim/">Penjaminan mutu informasi BIM: dari cek model sampai audit organisasi</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="https://litebim.octonaut.id/">LiteBIM</a>
+<a href="https://kolab.octonaut.id/">Kolab</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk keputusan perizinan, pakai dokumen resmi daerah Anda.</span></div>
+</footer>
+
+</div>
+</body>
+</html>

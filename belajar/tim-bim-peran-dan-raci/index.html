@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tim BIM proyek: peran, task team, matriks RACI, dan dokumentasi tim · Octonaut</title>
+<meta name="description" content="Struktur pihak dalam ISO 19650, peran manajer BIM, koordinator, modeler, dan juru gambar, contoh matriks RACI, penilaian kapasitas tim, dan cara mendokumentasikan kerja tim.">
+<link rel="canonical" href="https://octonaut.id/belajar/tim-bim-peran-dan-raci/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/tim-bim-peran-dan-raci/">
+<meta property="og:title" content="Tim BIM proyek: peran, task team, matriks RACI, dan dokumentasi tim">
+<meta property="og:description" content="Struktur pihak dalam ISO 19650, peran manajer BIM, koordinator, modeler, dan juru gambar, contoh matriks RACI, penilaian kapasitas tim, dan cara mendokumentasikan kerja tim.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Robot gurita Octonaut di studio arsitektur">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Menyusun tim BIM proyek: peran, matriks RACI, dan dokumentasi", "description": "Struktur pihak dalam ISO 19650, peran manajer BIM, koordinator, modeler, dan juru gambar, contoh matriks RACI, penilaian kapasitas tim, dan cara mendokumentasikan kerja tim.", "inLanguage": "id-ID", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/favicon.svg"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/tim-bim-peran-dan-raci/", "about": [{"@type": "Thing", "name": "Tim BIM"}, {"@type": "Thing", "name": "Matriks RACI"}, {"@type": "Thing", "name": "ISO 19650"}], "isPartOf": {"@id": "https://octonaut.id/#website"}, "video": [{"@type": "VideoObject", "name": "Atur Proyek, Undang Tim & Hak Akses per Peran | Tutorial Kolab #0.2", "embedUrl": "https://www.youtube.com/embed/DL6mLL6VNVw", "url": "https://www.youtube.com/watch?v=DL6mLL6VNVw", "thumbnailUrl": "https://i.ytimg.com/vi/DL6mLL6VNVw/hqdefault.jpg", "description": "Atur Proyek, Undang Tim & Hak Akses per Peran | Tutorial Kolab #0.2", "uploadDate": "2026-12-12"}, {"@type": "VideoObject", "name": "Studi Kasus: Koordinasi Tim Proyek Berbasis Peran | Tutorial Kolab #6.2", "embedUrl": "https://www.youtube.com/embed/B-MF-7Auxx8", "url": "https://www.youtube.com/watch?v=B-MF-7Auxx8", "thumbnailUrl": "https://i.ytimg.com/vi/B-MF-7Auxx8/hqdefault.jpg", "description": "Studi Kasus: Koordinasi Tim Proyek Berbasis Peran | Tutorial Kolab #6.2", "uploadDate": "2026-12-12"}, {"@type": "VideoObject", "name": "Komentar Review & Issue BCF di Model BIM | Tutorial Kolab #2.2", "embedUrl": "https://www.youtube.com/embed/UHH_unYkcM4", "url": "https://www.youtube.com/watch?v=UHH_unYkcM4", "thumbnailUrl": "https://i.ytimg.com/vi/UHH_unYkcM4/hqdefault.jpg", "description": "Komentar Review & Issue BCF di Model BIM | Tutorial Kolab #2.2", "uploadDate": "2026-12-12"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Belajar", "item": "https://octonaut.id/belajar/"}, {"@type": "ListItem", "position": 3, "name": "Tim BIM, peran, dan RACI", "item": "https://octonaut.id/belajar/tim-bim-peran-dan-raci/"}]}, {"@type": "FAQPage", "@id": "https://octonaut.id/belajar/tim-bim-peran-dan-raci/#faq", "mainEntity": [{"@type": "Question", "name": "Apa beda manajer BIM dan koordinator BIM?", "acceptedAnswer": {"@type": "Answer", "text": "Manajer BIM mengelola informasi lintas disiplin di tingkat proyek: BEP, MIDP, CDE, dan hubungan dengan pemberi tugas. Koordinator BIM menjaga mutu model satu disiplin atau task team, menjalankan clash detection, dan mengelola issue."}}, {"@type": "Question", "name": "Apa itu matriks RACI?", "acceptedAnswer": {"@type": "Answer", "text": "Tabel yang menunjukkan untuk setiap kegiatan siapa yang mengerjakan (Responsible), siapa yang bertanggung jawab akhir (Accountable, hanya satu), siapa yang dimintai masukan (Consulted), dan siapa yang diberi tahu (Informed)."}}, {"@type": "Question", "name": "Apa saja dokumentasi tim BIM yang perlu disimpan?", "acceptedAnswer": {"@type": "Answer", "text": "Notulen rapat koordinasi, issue model beserta statusnya, riwayat versi model, dan register keputusan penting. Semuanya disimpan di CDE agar bisa dibuka anggota tim sesuai haknya."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="#1F5FD1" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="18" cy="13" r="9"/><path d="M10 20c-2 6-6 8-8 8M14 22c0 6-2 9-4 11M18 22v12M22 22c0 6 2 9 4 11M26 20c2 6 6 8 8 8"/><circle cx="15" cy="12" r="1.2" fill="#1F5FD1"/><circle cx="21" cy="12" r="1.2" fill="#1F5FD1"/></svg><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/#kolaborasi">Kolaborasi</a>
+<a href="/belajar/" aria-current="page">Belajar</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/belajar/">Belajar</a></div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">PANDUAN</span>
+<h1>Menyusun tim BIM proyek: peran, matriks RACI, dan dokumentasi</h1>
+<p class="lede">BIM berhasil atau gagal karena orangnya. Panduan ini membahas struktur pihak dalam proyek, pembagian peran, matriks tanggung jawab, dan dokumentasi yang membuat keputusan tim bisa dilacak.</p>
+<div class="meta"><span>Diperbarui 12 Desember 2026</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+
+<p>ISO 19650-2 membagi pihak dalam proyek menjadi <strong>pihak penunjuk</strong> (pemberi tugas), <strong>penyedia utama</strong> yang ditunjuk langsung, dan <strong>task team</strong> yang mengerjakan informasi per disiplin. Setiap task team punya orang yang memodelkan, menggambar, dan mengoordinasikan.</p>
+<figure>
+<svg viewBox="0 0 680 300" role="img" aria-label="Bagan organisasi ISO 19650: pihak penunjuk menunjuk penyedia utama, yang membawahi task team arsitektur, struktur, dan MEP. Manajer BIM berada di penyedia utama."><rect x="0" y="0" width="680" height="300" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker></defs><rect x="250" y="16" width="180" height="56" rx="3" fill="#141922" stroke="#141922" stroke-width="1.5"/><text x="340.0" y="42.175" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">Pihak penunjuk</text><text x="340.0" y="66.55" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#fff" text-anchor="middle">pemberi tugas / pemilik</text><rect x="250" y="112" width="180" height="56" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="340.0" y="138.175" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="middle">Penyedia utama</text><text x="340.0" y="162.55" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">lead appointed party</text><rect x="30" y="220" width="180" height="64" rx="3" fill="#FBFBFA" stroke="#141922" stroke-width="1.5"/><text x="120.0" y="241.35000000000002" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Task team arsitektur</text><text x="120.0" y="264.725" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">koordinator</text><text x="120.0" y="280.35" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">modeler · juru gambar</text><rect x="250" y="220" width="180" height="64" rx="3" fill="#FBFBFA" stroke="#141922" stroke-width="1.5"/><text x="340.0" y="241.35000000000002" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Task team struktur</text><text x="340.0" y="264.725" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">koordinator</text><text x="340.0" y="280.35" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">modeler · juru gambar</text><rect x="470" y="220" width="180" height="64" rx="3" fill="#FBFBFA" stroke="#141922" stroke-width="1.5"/><text x="560.0" y="241.35000000000002" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Task team MEP</text><text x="560.0" y="264.725" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">koordinator</text><text x="560.0" y="280.35" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">modeler · juru gambar</text><line x1="340" y1="72" x2="340" y2="110" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><path d="M340 168 L340 194 L120 194 L120 218" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><line x1="340" y1="194" x2="340" y2="218" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><path d="M340 194 L560 194 L560 218" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><text x="352" y="96" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#4A5261" text-anchor="start">penunjukan + EIR</text><rect x="470" y="112" width="180" height="56" rx="3" fill="#F7E6C2" stroke="#B7791F" stroke-width="1.5"/><text x="560.0" y="137.825" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle">Manajer BIM</text><text x="560.0" y="161.7" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">di penyedia utama</text><line x1="430" y1="140" x2="470" y2="140" stroke="#B7791F" stroke-dasharray="4 3"/></svg>
+<figcaption>Struktur pihak dalam ISO 19650-2. Setiap task team punya koordinator dan modeler; manajer BIM penyedia utama menyatukan semuanya.</figcaption>
+</figure>
+
+<h2>Peran dalam tim BIM</h2>
+<div class="tw"><table><thead><tr><th>Peran</th><th>Tanggung jawab utama</th></tr></thead><tbody><tr><td>Manajer BIM</td><td>Menyusun BEP dan MIDP, mengatur CDE, memimpin koordinasi lintas disiplin, melapor ke pemberi tugas.</td></tr><tr><td>Koordinator BIM</td><td>Menjaga mutu model disiplinnya, menjalankan clash detection, mengelola issue, menyusun TIDP.</td></tr><tr><td>Modeler BIM</td><td>Memproduksi model sesuai tingkat informasi, mengisi properti, mengekspor IFC.</td></tr><tr><td>Juru gambar BIM</td><td>Menyusun lembar gambar dari model: denah, tampak, potongan, detail, dan tabel.</td></tr></tbody></table></div>
+<p>Peran ini sejalan dengan jalur kompetensi di <a href="/bim-academy/">BIM Academy</a>, dari juru gambar pemula sampai manajer BIM madya.</p>
+
+<h2>Matriks RACI</h2>
+<p>RACI menunjukkan siapa yang <strong>R</strong>esponsible (mengerjakan), <strong>A</strong>ccountable (bertanggung jawab akhir, hanya satu orang), <strong>C</strong>onsulted (dimintai masukan), dan <strong>I</strong>nformed (diberi tahu).</p>
+<div class="tw"><table><thead><tr><th>Kegiatan</th><th>Manajer BIM</th><th>Koordinator</th><th>Modeler</th><th>Pemberi tugas</th></tr></thead><tbody><tr><td>Menyusun BEP</td><td>A/R</td><td>C</td><td>-</td><td>C</td></tr><tr><td>Model arsitektur</td><td>I</td><td>A</td><td>R</td><td>-</td></tr><tr><td>Clash detection mingguan</td><td>A</td><td>R</td><td>C</td><td>I</td></tr><tr><td>Menerbitkan gambar pelaksanaan</td><td>A</td><td>R</td><td>C</td><td>I</td></tr><tr><td>Menerima model as-built</td><td>R</td><td>C</td><td>-</td><td>A</td></tr></tbody></table></div>
+
+<h2>Menilai kapasitas task team</h2>
+<ul>
+<li><strong>Jumlah orang</strong> dibandingkan volume informasi di TIDP.</li>
+<li><strong>Kompetensi</strong>: pengalaman proyek sejenis dan sertifikat kompetensi.</li>
+<li><strong>Perangkat</strong>: perangkat lunak, perangkat keras, dan akses CDE.</li>
+<li><strong>Beban lain</strong>: proyek lain yang sedang dikerjakan orang yang sama.</li>
+</ul>
+<p>Hasilnya dipakai untuk rencana mobilisasi: kapan setiap orang masuk, pelatihan apa yang dibutuhkan, dan hak akses CDE per peran.</p>
+
+<h2>Dokumentasi tim</h2>
+<ul>
+<li><strong>Notulen rapat koordinasi</strong>: keputusan, penanggung jawab, dan tenggat.</li>
+<li><strong>Issue model</strong>: temuan yang terhubung ke elemen dan bisa dilacak sampai ditutup.</li>
+<li><strong>Riwayat versi</strong> model dan alasan perubahannya.</li>
+<li><strong>Register keputusan</strong> untuk hal penting, misalnya perubahan jalur utama MEP.</li>
+</ul>
+<figure>
+<svg viewBox="0 0 680 200" role="img" aria-label="Siklus hidup issue: Open, In progress, Closed, dengan isi yang dicatat di setiap tahap."><rect x="0" y="0" width="680" height="200" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker></defs><rect x="40" y="60" width="160" height="60" rx="3" fill="#FBFBFA" stroke="#C2410C" stroke-width="1.5"/><text x="120.0" y="97.7" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="22" font-weight="700" fill="#C2410C" text-anchor="middle">Open</text><line x1="200" y1="90" x2="258" y2="90" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="260" y="60" width="160" height="60" rx="3" fill="#FBFBFA" stroke="#B7791F" stroke-width="1.5"/><text x="340.0" y="97.7" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="22" font-weight="700" fill="#B7791F" text-anchor="middle">In progress</text><line x1="420" y1="90" x2="478" y2="90" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="480" y="60" width="160" height="60" rx="3" fill="#FBFBFA" stroke="#157A56" stroke-width="1.5"/><text x="560.0" y="97.7" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="22" font-weight="700" fill="#157A56" text-anchor="middle">Closed</text><text x="120" y="150.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">judul · penanggung jawab</text><text x="120" y="165.6" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">tenggat · titik di model</text><text x="340" y="150.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">diperbaiki di model</text><text x="340" y="165.6" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">yang bersangkutan</text><text x="560" y="150.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">dicek ulang, lalu</text><text x="560" y="165.6" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">ditutup dengan catatan</text></svg>
+<figcaption>Setiap keputusan koordinasi sebaiknya hidup sebagai issue yang bisa dilacak, bukan pesan di grup chat.</figcaption>
+</figure>
+<p>Issue bisa dipertukarkan antar aplikasi lewat BCF. Caranya ada di <a href="/belajar/clash-detection-dan-bcf/">clash detection dan BCF</a>.</p>
+
+<div class="note">Di <a href="/bim-academy/">BIM Academy</a>, artikel ini menjadi materi unit SKKNI BIM <a href="/bim-academy/#unit-008">menyusun rencana task team untuk penerapan BIM dalam proyek</a> (M.71BIM02.008.01) dan <a href="/bim-academy/#unit-014">membuat dokumentasi tim kerja BIM</a> (M.71BIM02.014.01), bagian dari <a href="/bim-academy/#jalur-koordinator">jalur koordinator BIM</a>, <a href="/bim-academy/#jalur-manajer-muda">jalur manajer BIM muda</a>, <a href="/bim-academy/#jalur-manajer-madya">jalur manajer BIM madya</a>.</div>
+
+<h2>Pertanyaan yang sering muncul</h2>
+<h3>Apa beda manajer BIM dan koordinator BIM?</h3>
+<p>Manajer BIM mengelola informasi lintas disiplin di tingkat proyek: BEP, MIDP, CDE, dan hubungan dengan pemberi tugas. Koordinator BIM menjaga mutu model satu disiplin atau task team, menjalankan clash detection, dan mengelola issue.</p>
+<h3>Apa itu matriks RACI?</h3>
+<p>Tabel yang menunjukkan untuk setiap kegiatan siapa yang mengerjakan (Responsible), siapa yang bertanggung jawab akhir (Accountable, hanya satu), siapa yang dimintai masukan (Consulted), dan siapa yang diberi tahu (Informed).</p>
+<h3>Apa saja dokumentasi tim BIM yang perlu disimpan?</h3>
+<p>Notulen rapat koordinasi, issue model beserta statusnya, riwayat versi model, dan register keputusan penting. Semuanya disimpan di CDE agar bisa dibuka anggota tim sesuai haknya.</p>
+
+<section class="yt-videos" aria-label="Video tutorial">
+<h2>Video tutorial</h2>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/DL6mLL6VNVw" title="Atur Proyek, Undang Tim &amp; Hak Akses per Peran | Tutorial Kolab #0.2" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Atur Proyek, Undang Tim &amp; Hak Akses per Peran | Tutorial Kolab #0.2 · <a href="https://www.youtube.com/watch?v=DL6mLL6VNVw" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/B-MF-7Auxx8" title="Studi Kasus: Koordinasi Tim Proyek Berbasis Peran | Tutorial Kolab #6.2" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Studi Kasus: Koordinasi Tim Proyek Berbasis Peran | Tutorial Kolab #6.2 · <a href="https://www.youtube.com/watch?v=B-MF-7Auxx8" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/UHH_unYkcM4" title="Komentar Review &amp; Issue BCF di Model BIM | Tutorial Kolab #2.2" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Komentar Review &amp; Issue BCF di Model BIM | Tutorial Kolab #2.2 · <a href="https://www.youtube.com/watch?v=UHH_unYkcM4" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+</section>
+
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul><li>ISO 19650-2:2018, <i>Part 2: Delivery phase of the assets</i>.</li><li><a href="https://www.ukbimframework.org/wp-content/uploads/2020/02/ISO_19650_Guidance_Part_2_Processes_for_Project_Delivery_ThirdEdition.pdf?">UK BIM Framework, <i>Information management according to BS EN ISO 19650, Guidance Part 2: Processes for project delivery</i></a>.</li><li>Keputusan Menteri Ketenagakerjaan Nomor 3 Tahun 2023 tentang SKKNI bidang Building Information Modelling. Ringkasan unit ada di <a href="/bim-academy/">BIM Academy</a>.</li></ul>
+</section>
+<div class="more"><a class="fill" href="/belajar/">Semua artikel</a><a href="/belajar/bep-midp-dan-log-perubahan/">BEP paska penunjukan, MIDP, dan log perubahan BEP</a><a href="/belajar/clash-detection-dan-bcf/">Clash detection BIM dan issue BCF: koordinasi model antar disiplin</a><a href="/belajar/common-data-environment-cde/">Common data environment (CDE): satu sumber informasi proyek</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="https://litebim.octonaut.id/">LiteBIM</a>
+<a href="https://kolab.octonaut.id/">Kolab</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk keputusan perizinan, pakai dokumen resmi daerah Anda.</span></div>
+</footer>
+
+</div>
+</body>
+</html>

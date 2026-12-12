@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BEP paska penunjukan, TIDP, MIDP, dan log perubahan BEP · Octonaut</title>
+<meta name="description" content="Setelah tender dimenangkan: kembangkan BEP yang disepakati, susun TIDP per tim dan gabungkan jadi MIDP, lakukan mobilisasi, lalu kendalikan perubahan BEP.">
+<link rel="canonical" href="https://octonaut.id/belajar/bep-midp-dan-log-perubahan/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/bep-midp-dan-log-perubahan/">
+<meta property="og:title" content="BEP paska penunjukan, TIDP, MIDP, dan log perubahan BEP">
+<meta property="og:description" content="Setelah tender dimenangkan: kembangkan BEP yang disepakati, susun TIDP per tim dan gabungkan jadi MIDP, lakukan mobilisasi, lalu kendalikan perubahan BEP.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Robot gurita Octonaut di studio arsitektur">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "BEP paska penunjukan, MIDP, dan log perubahan BEP", "description": "Setelah tender dimenangkan: kembangkan BEP yang disepakati, susun TIDP per tim dan gabungkan jadi MIDP, lakukan mobilisasi, lalu kendalikan perubahan BEP.", "inLanguage": "id-ID", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/favicon.svg"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/bep-midp-dan-log-perubahan/", "about": [{"@type": "Thing", "name": "BIM Execution Plan (BEP)"}, {"@type": "Thing", "name": "Master Information Delivery Plan (MIDP)"}, {"@type": "Thing", "name": "Task Information Delivery Plan (TIDP)"}], "isPartOf": {"@id": "https://octonaut.id/#website"}, "video": [{"@type": "VideoObject", "name": "BEP Pasca Kontrak: MIDP & Log Perubahan BEP | Seri BIM Manager #02", "embedUrl": "https://www.youtube.com/embed/TrvbTf-K_FM", "url": "https://www.youtube.com/watch?v=TrvbTf-K_FM", "thumbnailUrl": "https://i.ytimg.com/vi/TrvbTf-K_FM/hqdefault.jpg", "description": "BEP Pasca Kontrak: MIDP & Log Perubahan BEP | Seri BIM Manager #02", "uploadDate": "2026-12-12"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Belajar", "item": "https://octonaut.id/belajar/"}, {"@type": "ListItem", "position": 3, "name": "BEP, MIDP, dan log perubahan", "item": "https://octonaut.id/belajar/bep-midp-dan-log-perubahan/"}]}, {"@type": "FAQPage", "@id": "https://octonaut.id/belajar/bep-midp-dan-log-perubahan/#faq", "mainEntity": [{"@type": "Question", "name": "Apa beda TIDP dan MIDP?", "acceptedAnswer": {"@type": "Answer", "text": "TIDP adalah rencana penyerahan informasi milik satu task team. MIDP adalah gabungan semua TIDP yang disusun penyedia utama dan dikaitkan dengan jadwal proyek, sehingga setiap tanggal serah bisa dipantau."}}, {"@type": "Question", "name": "Kapan BEP perlu direvisi?", "acceptedAnswer": {"@type": "Answer", "text": "Saat ada perubahan yang memengaruhi cara informasi diproduksi atau diserahkan, misalnya lingkup berubah, anggota tim berganti, perangkat lunak diganti, atau jadwal bergeser. Setiap revisi dicatat di log perubahan dan disetujui pihak penunjuk."}}, {"@type": "Question", "name": "Apa yang diuji saat mobilisasi?", "acceptedAnswer": {"@type": "Answer", "text": "CDE (unggah, status, hak akses), pertukaran IFC antar disiplin, kesepakatan titik koordinat dan nama level, serta pemahaman tim tentang prosedur kerja."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="#1F5FD1" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="18" cy="13" r="9"/><path d="M10 20c-2 6-6 8-8 8M14 22c0 6-2 9-4 11M18 22v12M22 22c0 6 2 9 4 11M26 20c2 6 6 8 8 8"/><circle cx="15" cy="12" r="1.2" fill="#1F5FD1"/><circle cx="21" cy="12" r="1.2" fill="#1F5FD1"/></svg><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/#kolaborasi">Kolaborasi</a>
+<a href="/belajar/" aria-current="page">Belajar</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/belajar/">Belajar</a></div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">PANDUAN</span>
+<h1>BEP paska penunjukan, MIDP, dan log perubahan BEP</h1>
+<p class="lede">Menang tender adalah awal pekerjaan informasi yang sesungguhnya. Panduan ini membahas BEP yang disepakati, rencana penyerahan informasi per tim dan induknya, mobilisasi, serta cara mencatat perubahan BEP.</p>
+<div class="meta"><span>Diperbarui 12 Desember 2026</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+
+<p>Setelah penyedia jasa ditunjuk, <strong>BEP pra kontrak</strong> diperinci menjadi BEP yang disepakati pemberi tugas dan penyedia jasa. Bersamaan dengan itu disusun rencana penyerahan informasi: <strong>TIDP</strong> untuk setiap task team dan <strong>MIDP</strong> sebagai rencana induknya. Keduanya menjadi acuan kendali sampai proyek selesai.</p>
+
+<h2>Yang ditambahkan ke BEP setelah penunjukan</h2>
+<ul>
+<li>Nama, peran, dan kontak setiap anggota tim, termasuk penanggung jawab informasi di tiap task team.</li>
+<li>Standar dan prosedur kerja: penamaan file, satuan, struktur model, dan cara pemeriksaan mutu.</li>
+<li>Titik koordinat bersama dan aturan level, supaya semua model menempel saat digabung.</li>
+<li>Struktur CDE, alur status, dan hak akses per peran.</li>
+<li>Jadwal penyerahan informasi yang detail, yang dituangkan dalam MIDP.</li>
+</ul>
+
+<h2>TIDP dan MIDP</h2>
+<p><strong>TIDP</strong> (task information delivery plan) adalah daftar kontainer informasi yang akan dibuat satu task team: model, gambar, tabel, atau laporan, lengkap dengan pembuat, tingkat informasi, dan tanggal serahnya. <strong>MIDP</strong> (master information delivery plan) adalah gabungan semua TIDP yang dikaitkan dengan jadwal proyek.</p>
+<figure>
+<svg viewBox="0 0 680 300" role="img" aria-label="Tiga TIDP dari tim arsitektur, struktur, dan MEP digabung menjadi satu MIDP yang tertaut ke jadwal proyek dengan tiga milestone."><rect x="0" y="0" width="680" height="300" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker></defs><rect x="20" y="30" width="170" height="56" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="105.0" y="63.95" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle">TIDP Arsitektur</text><rect x="20" y="110" width="170" height="56" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.5"/><text x="105.0" y="143.95" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle">TIDP Struktur</text><rect x="20" y="190" width="170" height="56" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.5"/><text x="105.0" y="223.95" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle">TIDP MEP</text><path d="M190 58 Q230 58 240 130" fill="none" stroke="#1F5FD1" stroke-width="1.6" marker-end="url(#ah)"/><path d="M190 138 L238 138" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><path d="M190 218 Q230 218 240 146" fill="none" stroke="#E07A2F" stroke-width="1.6" marker-end="url(#ah)"/><rect x="250" y="40" width="410" height="200" rx="3" fill="#FBFBFA" stroke="#141922" stroke-width="1.5"/><rect x="250" y="40" width="410" height="28" fill="#141922"/><text x="270" y="59" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="14" font-weight="600" fill="#fff" text-anchor="start">MIDP</text><text x="352" y="59" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#fff" text-anchor="middle">M1</text><text x="402" y="59" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#fff" text-anchor="middle">M3</text><text x="452" y="59" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#fff" text-anchor="middle">M5</text><text x="502" y="59" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#fff" text-anchor="middle">M7</text><text x="552" y="59" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#fff" text-anchor="middle">M9</text><text x="602" y="59" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#fff" text-anchor="middle">M11</text><rect x="330" y="84" width="150" height="26" fill="#1F5FD1"/><rect x="480" y="84" width="90" height="26" fill="#7EA6F0"/><rect x="330" y="132" width="150" height="26" fill="#4A5261"/><rect x="480" y="132" width="120" height="26" fill="#9AA4B2"/><rect x="360" y="180" width="150" height="26" fill="#E07A2F"/><rect x="510" y="180" width="120" height="26" fill="#F2B184"/><line x1="480" y1="70" x2="480" y2="232" stroke="#F2B84B" stroke-width="2"/><rect x="473" y="214" width="14" height="14" fill="#F2B84B" stroke="#141922" transform="rotate(45 480 221)"/><line x1="570" y1="70" x2="570" y2="232" stroke="#F2B84B" stroke-width="2"/><rect x="563" y="214" width="14" height="14" fill="#F2B84B" stroke="#141922" transform="rotate(45 570 221)"/><line x1="640" y1="70" x2="640" y2="232" stroke="#F2B84B" stroke-width="2"/><rect x="633" y="214" width="14" height="14" fill="#F2B84B" stroke="#141922" transform="rotate(45 640 221)"/><text x="455" y="270" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">◆ milestone penyerahan informasi tertaut ke jadwal proyek</text></svg>
+<figcaption>Setiap task team menyusun TIDP. Manajer BIM penyedia utama menggabungkannya menjadi MIDP.</figcaption>
+</figure>
+<div class="tw"><table><thead><tr><th>Kontainer informasi</th><th>Pembuat</th><th>Tingkat informasi</th><th>Serah</th><th>Milestone</th></tr></thead><tbody><tr><td>Model arsitektur L1–L4</td><td>Tim arsitektur</td><td>Detail tinggi, data ruang</td><td>15 Feb</td><td>Desain teknis</td></tr><tr><td>Model struktur</td><td>Tim struktur</td><td>Detail tinggi, mutu beton</td><td>15 Feb</td><td>Desain teknis</td></tr><tr><td>Model MEP</td><td>Tim MEP</td><td>Jalur utama, data peralatan</td><td>22 Feb</td><td>Desain teknis</td></tr><tr><td>Laporan clash gabungan</td><td>Koordinator BIM</td><td>BCF dan ringkasan</td><td>01 Mar</td><td>Koordinasi</td></tr></tbody></table></div>
+<p>Tanggal di MIDP harus konsisten dengan jadwal induk proyek. Bila jadwal proyek bergeser, MIDP ikut diperbarui. Cara menautkan jadwal ke model dijelaskan di <a href="/belajar/jadwal-4d-dan-last-planner/">jadwal 4D dan Last Planner</a>.</p>
+
+<h2>Mobilisasi sebelum pemodelan</h2>
+<ol class="steps">
+<li><b>Uji CDE</b>Coba unggah, ubah status, dan cek hak akses setiap peran. Lihat <a href="/belajar/common-data-environment-cde/">common data environment</a>.</li>
+<li><b>Uji tukar IFC</b>Setiap disiplin mengekspor model kecil, lalu model digabung dan diperiksa posisinya.</li>
+<li><b>Sepakati titik koordinat</b>Tetapkan titik survei, titik dasar proyek, dan nama level yang sama untuk semua disiplin.</li>
+<li><b>Latih tim</b>Pastikan setiap anggota memahami penamaan, status CDE, dan cara melaporkan issue.</li>
+</ol>
+<figure>
+<svg viewBox="0 0 680 290" role="img" aria-label="Dua model gedung isometrik. Kiri: tiga model disiplin bergeser karena titik acuan berbeda. Kanan: ketiganya berimpit pada titik acuan bersama."><rect x="0" y="0" width="680" height="290" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker></defs><polygon points="81.4,126.6 157.6,170.6 157.6,165.1 81.4,121.1" fill="#6788c4" fill-opacity="0.85" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><polygon points="214.8,137.6 157.6,170.6 157.6,165.1 214.8,132.1" fill="#5570a3" fill-opacity="0.85" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><polygon points="138.6,88.1 214.8,132.1 157.6,165.1 81.4,121.1" fill="#7EA6F0" fill-opacity="0.85" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><polygon points="92.8,145.3 169.1,189.3 169.1,183.8 92.8,139.8" fill="#a4aab2" fill-opacity="0.85" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><polygon points="226.2,156.3 169.1,189.3 169.1,183.8 226.2,150.8" fill="#888d94" fill-opacity="0.85" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><polygon points="150.0,106.8 226.2,150.8 169.1,183.8 92.8,139.8" fill="#C9D0DA" fill-opacity="0.85" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><polygon points="104.3,164.0 180.5,208.0 180.5,202.5 104.3,158.5" fill="#b76426" fill-opacity="0.85" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><polygon points="237.6,175.0 180.5,208.0 180.5,202.5 237.6,169.5" fill="#98521f" fill-opacity="0.85" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><polygon points="161.4,125.5 237.6,169.5 180.5,202.5 104.3,158.5" fill="#E07A2F" fill-opacity="0.85" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><polygon points="147.1,121.7 150.0,123.3 150.0,68.3 147.1,66.7" fill="#9f3509" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><polygon points="152.9,121.7 150.0,123.3 150.0,68.3 152.9,66.7" fill="#832c08" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><polygon points="150.0,65.0 152.9,66.7 150.0,68.3 147.1,66.7" fill="#C2410C" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><text x="170" y="46" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="400" fill="#C2410C" text-anchor="middle">Sebelum: titik acuan berbeda</text><line x1="340" y1="30" x2="340" y2="280" stroke="#C4C9D1" stroke-dasharray="4 4"/><polygon points="432.8,153.0 509.1,197.0 509.1,191.5 432.8,147.5" fill="#a4aab2" fill-opacity="0.85" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><polygon points="566.2,164.0 509.1,197.0 509.1,191.5 566.2,158.5" fill="#888d94" fill-opacity="0.85" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><polygon points="490.0,114.5 566.2,158.5 509.1,191.5 432.8,147.5" fill="#C9D0DA" fill-opacity="0.85" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><polygon points="432.8,145.3 509.1,189.3 509.1,183.8 432.8,139.8" fill="#6788c4" fill-opacity="0.85" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><polygon points="566.2,156.3 509.1,189.3 509.1,183.8 566.2,150.8" fill="#5570a3" fill-opacity="0.85" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><polygon points="490.0,106.8 566.2,150.8 509.1,183.8 432.8,139.8" fill="#7EA6F0" fill-opacity="0.85" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><polygon points="432.8,137.6 509.1,181.6 509.1,176.1 432.8,132.1" fill="#b76426" fill-opacity="0.85" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><polygon points="566.2,148.6 509.1,181.6 509.1,176.1 566.2,143.1" fill="#98521f" fill-opacity="0.85" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><polygon points="490.0,99.1 566.2,143.1 509.1,176.1 432.8,132.1" fill="#E07A2F" fill-opacity="0.85" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><polygon points="487.1,121.7 490.0,123.3 490.0,68.3 487.1,66.7" fill="#116446" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><polygon points="492.9,121.7 490.0,123.3 490.0,68.3 492.9,66.7" fill="#0e523a" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><polygon points="490.0,65.0 492.9,66.7 490.0,68.3 487.1,66.7" fill="#157A56" stroke="#141922" stroke-width="1" stroke-linejoin="round"/><text x="510" y="46" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="400" fill="#157A56" text-anchor="middle">Sesudah: model berimpit</text></svg>
+<figcaption>Uji tukar IFC saat mobilisasi. Model yang bergeser (kiri) adalah tanda titik koordinat belum disepakati.</figcaption>
+</figure>
+
+<h2>Mengendalikan perubahan BEP</h2>
+<p>BEP bukan dokumen sekali jadi. Pemicu perubahan yang umum adalah lingkup proyek berubah, anggota tim berganti, perangkat lunak diganti, atau jadwal bergeser. Setiap perubahan dicatat di log perubahan.</p>
+<div class="tw"><table><thead><tr><th>Revisi</th><th>Tanggal</th><th>Bagian BEP</th><th>Alasan</th><th>Disetujui</th></tr></thead><tbody><tr><td>v1.0</td><td>03 Feb</td><td>Semua</td><td>Terbit setelah penunjukan</td><td>Pemberi tugas</td></tr><tr><td>v1.1</td><td>17 Mar</td><td>2.1 Tim dan peran</td><td>Konsultan MEP baru masuk</td><td>Pemberi tugas</td></tr><tr><td>v1.2</td><td>28 Apr</td><td>5.2 Perangkat</td><td>Ganti versi perangkat lunak</td><td>Pemberi tugas</td></tr></tbody></table></div>
+<ol class="steps">
+<li><b>Ajukan usulan</b>Tulis bagian yang berubah dan alasannya.</li>
+<li><b>Analisis dampak</b>Periksa pengaruhnya pada MIDP, task team lain, dan biaya.</li>
+<li><b>Minta persetujuan</b>Perubahan berlaku setelah disetujui pihak penunjuk.</li>
+<li><b>Terbitkan dan arsipkan</b>Umumkan revisi baru ke semua tim, lalu pindahkan versi lama ke arsip CDE.</li>
+</ol>
+
+<div class="note">Di <a href="/bim-academy/">BIM Academy</a>, artikel ini menjadi materi unit SKKNI BIM <a href="/bim-academy/#unit-011">menyusun dokumen paska penunjukan terkait penerapan BIM</a> (M.71BIM02.011.01) dan <a href="/bim-academy/#unit-021">melakukan perubahan BIM Execution Plan</a> (M.71BIM02.021.01), bagian dari <a href="/bim-academy/#jalur-koordinator">jalur koordinator BIM</a>, <a href="/bim-academy/#jalur-manajer-muda">jalur manajer BIM muda</a>, <a href="/bim-academy/#jalur-manajer-madya">jalur manajer BIM madya</a>.</div>
+
+<h2>Pertanyaan yang sering muncul</h2>
+<h3>Apa beda TIDP dan MIDP?</h3>
+<p>TIDP adalah rencana penyerahan informasi milik satu task team. MIDP adalah gabungan semua TIDP yang disusun penyedia utama dan dikaitkan dengan jadwal proyek, sehingga setiap tanggal serah bisa dipantau.</p>
+<h3>Kapan BEP perlu direvisi?</h3>
+<p>Saat ada perubahan yang memengaruhi cara informasi diproduksi atau diserahkan, misalnya lingkup berubah, anggota tim berganti, perangkat lunak diganti, atau jadwal bergeser. Setiap revisi dicatat di log perubahan dan disetujui pihak penunjuk.</p>
+<h3>Apa yang diuji saat mobilisasi?</h3>
+<p>CDE (unggah, status, hak akses), pertukaran IFC antar disiplin, kesepakatan titik koordinat dan nama level, serta pemahaman tim tentang prosedur kerja.</p>
+
+<section class="yt-videos" aria-label="Video tutorial">
+<h2>Video tutorial</h2>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/TrvbTf-K_FM" title="BEP Pasca Kontrak: MIDP &amp; Log Perubahan BEP | Seri BIM Manager #02" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>BEP Pasca Kontrak: MIDP &amp; Log Perubahan BEP | Seri BIM Manager #02 · <a href="https://www.youtube.com/watch?v=TrvbTf-K_FM" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+</section>
+
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul><li>ISO 19650-2:2018, <i>Part 2: Delivery phase of the assets</i>.</li><li><a href="https://www.ukbimframework.org/wp-content/uploads/2020/02/ISO_19650_Guidance_Part_2_Processes_for_Project_Delivery_ThirdEdition.pdf?">UK BIM Framework, <i>Information management according to BS EN ISO 19650, Guidance Part 2: Processes for project delivery</i></a>.</li><li>Keputusan Menteri Ketenagakerjaan Nomor 3 Tahun 2023 tentang SKKNI bidang Building Information Modelling. Ringkasan unit ada di <a href="/bim-academy/">BIM Academy</a>.</li></ul>
+</section>
+<div class="more"><a class="fill" href="/belajar/">Semua artikel</a><a href="/belajar/bep-pra-kontrak-dan-tabel-kepatuhan-eir/">Menyusun BEP pra kontrak dan tabel kepatuhan EIR saat tender</a><a href="/belajar/common-data-environment-cde/">Common data environment (CDE): satu sumber informasi proyek</a><a href="/belajar/jadwal-4d-dan-last-planner/">Jadwal 4D BIM dan Last Planner: dari time schedule MS Project ke model</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="https://litebim.octonaut.id/">LiteBIM</a>
+<a href="https://kolab.octonaut.id/">Kolab</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk keputusan perizinan, pakai dokumen resmi daerah Anda.</span></div>
+</footer>
+
+</div>
+</body>
+</html>

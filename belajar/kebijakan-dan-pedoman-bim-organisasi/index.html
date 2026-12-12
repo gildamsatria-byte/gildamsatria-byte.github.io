@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kebijakan BIM, pedoman pelaksanaan, penamaan file, dan template proyek · Octonaut</title>
+<meta name="description" content="Cara menyusun kebijakan BIM organisasi, isi pedoman pelaksanaan, pola penamaan file ISO 19650, dan template proyek (cetak kerja dasar) agar BIM berjalan di semua proyek.">
+<link rel="canonical" href="https://octonaut.id/belajar/kebijakan-dan-pedoman-bim-organisasi/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/kebijakan-dan-pedoman-bim-organisasi/">
+<meta property="og:title" content="Kebijakan BIM, pedoman pelaksanaan, penamaan file, dan template proyek">
+<meta property="og:description" content="Cara menyusun kebijakan BIM organisasi, isi pedoman pelaksanaan, pola penamaan file ISO 19650, dan template proyek (cetak kerja dasar) agar BIM berjalan di semua proyek.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Robot gurita Octonaut di studio arsitektur">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Kebijakan BIM dan pedoman pelaksanaan untuk organisasi", "description": "Cara menyusun kebijakan BIM organisasi, isi pedoman pelaksanaan, pola penamaan file ISO 19650, dan template proyek (cetak kerja dasar) agar BIM berjalan di semua proyek.", "inLanguage": "id-ID", "datePublished": "2026-12-12", "dateModified": "2026-12-12", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/favicon.svg"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/kebijakan-dan-pedoman-bim-organisasi/", "about": [{"@type": "Thing", "name": "Kebijakan BIM"}, {"@type": "Thing", "name": "Pedoman pelaksanaan BIM"}, {"@type": "Thing", "name": "Konvensi penamaan file"}], "isPartOf": {"@id": "https://octonaut.id/#website"}, "video": [{"@type": "VideoObject", "name": "Kebijakan, Pedoman & Audit Mutu BIM Organisasi | Seri BIM Manager #04", "embedUrl": "https://www.youtube.com/embed/Kh99qQAxkok", "url": "https://www.youtube.com/watch?v=Kh99qQAxkok", "thumbnailUrl": "https://i.ytimg.com/vi/Kh99qQAxkok/hqdefault.jpg", "description": "Kebijakan, Pedoman & Audit Mutu BIM Organisasi | Seri BIM Manager #04", "uploadDate": "2026-12-12"}, {"@type": "VideoObject", "name": "Simpan & Pakai Ulang Tipe/Family Kustom di LiteBIM | Tutorial LiteBIM #2.6", "embedUrl": "https://www.youtube.com/embed/hA9R88lG7z0", "url": "https://www.youtube.com/watch?v=hA9R88lG7z0", "thumbnailUrl": "https://i.ytimg.com/vi/hA9R88lG7z0/hqdefault.jpg", "description": "Simpan & Pakai Ulang Tipe/Family Kustom di LiteBIM | Tutorial LiteBIM #2.6", "uploadDate": "2026-12-12"}, {"@type": "VideoObject", "name": "Atur Title Block & Identitas Perusahaan di LiteBIM | Tutorial LiteBIM #10.1", "embedUrl": "https://www.youtube.com/embed/-hodDPX1Hqw", "url": "https://www.youtube.com/watch?v=-hodDPX1Hqw", "thumbnailUrl": "https://i.ytimg.com/vi/-hodDPX1Hqw/hqdefault.jpg", "description": "Atur Title Block & Identitas Perusahaan di LiteBIM | Tutorial LiteBIM #10.1", "uploadDate": "2026-12-12"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Belajar", "item": "https://octonaut.id/belajar/"}, {"@type": "ListItem", "position": 3, "name": "Kebijakan dan pedoman BIM organisasi", "item": "https://octonaut.id/belajar/kebijakan-dan-pedoman-bim-organisasi/"}]}, {"@type": "FAQPage", "@id": "https://octonaut.id/belajar/kebijakan-dan-pedoman-bim-organisasi/#faq", "mainEntity": [{"@type": "Question", "name": "Apa isi kebijakan BIM organisasi?", "acceptedAnswer": {"@type": "Answer", "text": "Kebijakan menjawab mengapa organisasi memakai BIM, proyek apa yang wajib, standar acuan yang dipakai, dan siapa penanggung jawabnya. Kebijakan juga memuat target bertahap yang terukur dan berlaku setelah disahkan pimpinan."}}, {"@type": "Question", "name": "Apa beda kebijakan dan pedoman pelaksanaan BIM?", "acceptedAnswer": {"@type": "Answer", "text": "Kebijakan menjawab pertanyaan mengapa dan apa: arah, cakupan, dan tanggung jawab. Pedoman pelaksanaan menjawab bagaimana: struktur folder, penamaan, satuan, titik acuan, tingkat informasi, format, dan prosedur mutu."}}, {"@type": "Question", "name": "Bagaimana pola penamaan file BIM yang umum?", "acceptedAnswer": {"@type": "Answer", "text": "Pola yang lazim dipakai bersama ISO 19650 terdiri dari kode proyek, pembuat, zona, level, tipe, peran, dan nomor urut, misalnya PRJ01-OCT-ZZ-L01-M3-A-0001. Daftar kode tiap bagian ditetapkan di pedoman organisasi."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><svg width="34" height="34" viewBox="0 0 36 36" fill="none" stroke="#1F5FD1" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="18" cy="13" r="9"/><path d="M10 20c-2 6-6 8-8 8M14 22c0 6-2 9-4 11M18 22v12M22 22c0 6 2 9 4 11M26 20c2 6 6 8 8 8"/><circle cx="15" cy="12" r="1.2" fill="#1F5FD1"/><circle cx="21" cy="12" r="1.2" fill="#1F5FD1"/></svg><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/#kolaborasi">Kolaborasi</a>
+<a href="/belajar/" aria-current="page">Belajar</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/belajar/">Belajar</a></div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">PANDUAN</span>
+<h1>Kebijakan BIM dan pedoman pelaksanaan untuk organisasi</h1>
+<p class="lede">Agar BIM berjalan di semua proyek, bukan hanya di proyek yang kebetulan dipegang orang yang paham, organisasi butuh kebijakan, pedoman, dan template yang dipakai bersama.</p>
+<div class="meta"><span>Diperbarui 12 Desember 2026</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+
+<p>Banyak organisasi memulai BIM dari satu proyek percontohan. Setelah proyek itu selesai, pengetahuannya sering hilang bersama orang yang mengerjakannya. Tiga dokumen membuat BIM bertahan: <strong>kebijakan</strong> yang memberi arah, <strong>pedoman pelaksanaan</strong> yang memberi aturan main, dan <strong>template</strong> yang membuat aturan itu mudah diikuti.</p>
+<figure>
+<svg viewBox="0 0 680 300" role="img" aria-label="Piramida empat lapis: kebijakan BIM di puncak, lalu pedoman pelaksanaan, pustaka standar dan template, dan proyek di dasar. Panah audit naik dari proyek ke pedoman."><rect x="0" y="0" width="680" height="300" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker></defs><polygon points="340,20 410,90 270,90" fill="#141922"/><text x="340" y="74" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="15" font-weight="700" fill="#fff" text-anchor="middle">Kebijakan</text><polygon points="270,96 410,96 470,156 210,156" fill="#1F5FD1"/><text x="340" y="132" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#fff" text-anchor="middle">Pedoman pelaksanaan</text><polygon points="210,162 470,162 530,222 150,222" fill="#E8EEF9" stroke="#1F5FD1"/><text x="340" y="198" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Pustaka standar &amp; template</text><polygon points="150,228 530,228 590,288 90,288" fill="#F7E6C2" stroke="#B7791F"/><text x="340" y="264" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Proyek: model, gambar, data</text><path d="M560 258 Q640 190 470 126" fill="none" stroke="#C2410C" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ah)"/><text x="612" y="168.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" font-weight="400" fill="#C2410C" text-anchor="middle">audit</text><text x="612" y="184.25" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" font-weight="400" fill="#C2410C" text-anchor="middle">mutu</text><text x="110" y="56.0" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">mengapa, wajib di</text><text x="110" y="72.25" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">mana, siapa</text><text x="110" y="126.0" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">aturan main</text><text x="110" y="142.25" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">yang sama</text></svg>
+<figcaption>Kebijakan memberi arah, pedoman memberi aturan, template membuat aturan mudah diikuti. Temuan audit di proyek kembali memperbaiki pedoman.</figcaption>
+</figure>
+
+<h2>Kebijakan BIM: satu halaman, empat pertanyaan</h2>
+<div class="tw"><table><thead><tr><th>Pertanyaan</th><th>Contoh jawaban</th></tr></thead><tbody><tr><td>Mengapa organisasi memakai BIM?</td><td>Mengurangi revisi dan benturan di lapangan, mempercepat perhitungan kuantitas.</td></tr><tr><td>Proyek apa yang wajib memakai BIM?</td><td>Semua proyek gedung di atas luas atau nilai tertentu, serta proyek yang diminta pemberi tugas.</td></tr><tr><td>Standar apa yang dipakai?</td><td>Seri ISO 19650, SKKNI BIM, dan ketentuan BIM dalam regulasi bangunan gedung.</td></tr><tr><td>Siapa penanggung jawabnya?</td><td>Manajer BIM organisasi, di bawah direktur teknik.</td></tr></tbody></table></div>
+<p>Tambahkan <strong>target bertahap yang terukur</strong>, misalnya seluruh proyek gedung baru memakai model federasi dan clash detection dalam dua tahun. Kebijakan berlaku setelah disahkan pimpinan dan disosialisasikan.</p>
+
+<h2>Isi pedoman pelaksanaan</h2>
+<ul>
+<li><strong>Struktur folder dan CDE</strong>: status WIP, Shared, Published, Archived. Lihat <a href="/belajar/common-data-environment-cde/">common data environment</a>.</li>
+<li><strong>Konvensi penamaan</strong> untuk file, model, level, dan tipe elemen.</li>
+<li><strong>Satuan dan titik acuan</strong>: milimeter atau meter, titik survei, titik dasar proyek, dan arah utara.</li>
+<li><strong>Tingkat informasi</strong> per tahap. Lihat <a href="/belajar/level-of-information-need/">level of information need</a>.</li>
+<li><strong>Format pertukaran</strong>: IFC untuk model, BCF untuk issue, PDF untuk gambar.</li>
+<li><strong>Prosedur pemeriksaan mutu</strong> sebelum informasi dibagikan. Lihat <a href="/belajar/penjaminan-mutu-informasi-bim/">penjaminan mutu informasi BIM</a>.</li>
+</ul>
+
+<h2>Pola penamaan file</h2>
+<figure>
+<svg viewBox="0 0 680 200" role="img" aria-label="Anatomi nama file PRJ01-OCT-ZZ-L01-M3-A-0001: proyek, pembuat, zona, level, tipe, peran, dan nomor urut."><rect x="0" y="0" width="680" height="200" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker></defs><rect x="22" y="50" width="97" height="50" rx="3" fill="#F7E6C2" stroke="#141922" stroke-width="1.5"/><text x="70.5" y="83.4" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="24" font-weight="500" fill="#141922" text-anchor="middle">PRJ01</text><text x="70.5" y="124" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" font-weight="400" fill="#1F5FD1" text-anchor="middle">Proyek</text><text x="128" y="84" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="24" font-weight="400" fill="#141922" text-anchor="middle">-</text><rect x="137" y="50" width="67" height="50" rx="3" fill="#FBFBFA" stroke="#141922" stroke-width="1.5"/><text x="170.5" y="83.4" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="24" font-weight="500" fill="#141922" text-anchor="middle">OCT</text><text x="170.5" y="124" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" font-weight="400" fill="#1F5FD1" text-anchor="middle">Pembuat</text><text x="213" y="84" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="24" font-weight="400" fill="#141922" text-anchor="middle">-</text><rect x="222" y="50" width="52" height="50" rx="3" fill="#F7E6C2" stroke="#141922" stroke-width="1.5"/><text x="248.0" y="83.4" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="24" font-weight="500" fill="#141922" text-anchor="middle">ZZ</text><text x="248.0" y="124" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" font-weight="400" fill="#1F5FD1" text-anchor="middle">Zona</text><text x="283" y="84" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="24" font-weight="400" fill="#141922" text-anchor="middle">-</text><rect x="292" y="50" width="67" height="50" rx="3" fill="#FBFBFA" stroke="#141922" stroke-width="1.5"/><text x="325.5" y="83.4" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="24" font-weight="500" fill="#141922" text-anchor="middle">L01</text><text x="325.5" y="124" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" font-weight="400" fill="#1F5FD1" text-anchor="middle">Level</text><text x="368" y="84" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="24" font-weight="400" fill="#141922" text-anchor="middle">-</text><rect x="377" y="50" width="52" height="50" rx="3" fill="#F7E6C2" stroke="#141922" stroke-width="1.5"/><text x="403.0" y="83.4" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="24" font-weight="500" fill="#141922" text-anchor="middle">M3</text><text x="403.0" y="124" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" font-weight="400" fill="#1F5FD1" text-anchor="middle">Tipe</text><text x="438" y="84" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="24" font-weight="400" fill="#141922" text-anchor="middle">-</text><rect x="447" y="50" width="37" height="50" rx="3" fill="#FBFBFA" stroke="#141922" stroke-width="1.5"/><text x="465.5" y="83.4" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="24" font-weight="500" fill="#141922" text-anchor="middle">A</text><text x="465.5" y="124" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" font-weight="400" fill="#1F5FD1" text-anchor="middle">Peran</text><text x="493" y="84" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="24" font-weight="400" fill="#141922" text-anchor="middle">-</text><rect x="502" y="50" width="82" height="50" rx="3" fill="#F7E6C2" stroke="#141922" stroke-width="1.5"/><text x="543.0" y="83.4" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="24" font-weight="500" fill="#141922" text-anchor="middle">0001</text><text x="543.0" y="124" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" font-weight="400" fill="#1F5FD1" text-anchor="middle">Nomor</text><text x="340" y="168.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="400" fill="#4A5261" text-anchor="middle">ZZ = semua zona · M3 = model 3D · A = arsitektur</text><text x="340" y="184.9" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="400" fill="#4A5261" text-anchor="middle">Contoh lain: PRJ01-OCT-ZZ-L01-DR-A-1001.pdf (gambar)</text></svg>
+<figcaption>Pola penamaan yang lazim dipakai bersama ISO 19650 (mengikuti National Annex Inggris). Kode tiap bagian ditetapkan di pedoman organisasi.</figcaption>
+</figure>
+<p>Dengan pola yang sama, file bisa diurutkan, disaring, dan ditemukan tanpa bertanya. Tetapkan daftar kode yang boleh dipakai di setiap bagian, misalnya kode peran A untuk arsitektur, S untuk struktur, dan M untuk mekanikal.</p>
+
+<h2>Template proyek (cetak kerja dasar)</h2>
+<p>Cetak kerja dasar adalah titik awal yang sama untuk semua anggota tim. Isinya biasanya:</p>
+<ul>
+<li>Satuan, titik acuan, grid, dan level dengan nama baku.</li>
+<li>Title block perusahaan dan susunan lembar gambar.</li>
+<li>Tipe dinding, pintu, jendela, dan elemen lain yang sudah dipakai ulang.</li>
+<li>Pengaturan tampilan: skala, ketebalan garis, dan arsir material.</li>
+</ul>
+<figure>
+<svg viewBox="0 0 680 360" role="img" aria-label="Template proyek isometrik: grid A sampai D dan 1 sampai 3, tiga level lantai dengan elevasi, dan title block perusahaan."><rect x="0" y="0" width="680" height="360" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker></defs><polygon points="126.1,210.0 282.0,300.0 282.0,299.2 126.1,209.2" fill="#bec3cc" fill-opacity="0.6" stroke="#1F5FD1" stroke-width="1" stroke-linejoin="round"/><polygon points="385.9,240.0 282.0,300.0 282.0,299.2 385.9,239.2" fill="#9da1a9" fill-opacity="0.6" stroke="#1F5FD1" stroke-width="1" stroke-linejoin="round"/><polygon points="230.0,149.2 385.9,239.2 282.0,299.2 126.1,209.2" fill="#E8EEF9" fill-opacity="0.6" stroke="#1F5FD1" stroke-width="1" stroke-linejoin="round"/><rect x="393.9" y="230.0" width="123.1" height="21" rx="2" fill="#FBFBFA" stroke="#1F5FD1" stroke-width="1"/><text x="455.44457268119896" y="244.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#1F5FD1" text-anchor="middle">LEVEL 01 · +0.00</text><polygon points="126.1,162.0 282.0,252.0 282.0,251.2 126.1,161.2" fill="#bec3cc" fill-opacity="0.6" stroke="#1F5FD1" stroke-width="1" stroke-linejoin="round"/><polygon points="385.9,192.0 282.0,252.0 282.0,251.2 385.9,191.2" fill="#9da1a9" fill-opacity="0.6" stroke="#1F5FD1" stroke-width="1" stroke-linejoin="round"/><polygon points="230.0,101.2 385.9,191.2 282.0,251.2 126.1,161.2" fill="#E8EEF9" fill-opacity="0.6" stroke="#1F5FD1" stroke-width="1" stroke-linejoin="round"/><rect x="393.9" y="182.0" width="123.1" height="21" rx="2" fill="#FBFBFA" stroke="#1F5FD1" stroke-width="1"/><text x="455.44457268119896" y="196.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#1F5FD1" text-anchor="middle">LEVEL 02 · +3.20</text><polygon points="126.1,114.0 282.0,204.0 282.0,203.2 126.1,113.2" fill="#bec3cc" fill-opacity="0.6" stroke="#1F5FD1" stroke-width="1" stroke-linejoin="round"/><polygon points="385.9,144.0 282.0,204.0 282.0,203.2 385.9,143.2" fill="#9da1a9" fill-opacity="0.6" stroke="#1F5FD1" stroke-width="1" stroke-linejoin="round"/><polygon points="230.0,53.2 385.9,143.2 282.0,203.2 126.1,113.2" fill="#E8EEF9" fill-opacity="0.6" stroke="#1F5FD1" stroke-width="1" stroke-linejoin="round"/><rect x="393.9" y="134.0" width="123.1" height="21" rx="2" fill="#FBFBFA" stroke="#1F5FD1" stroke-width="1"/><text x="455.44457268119896" y="148.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#1F5FD1" text-anchor="middle">LEVEL 03 · +6.40</text><line x1="249.5" y1="138.8" x2="106.6" y2="221.2" stroke="#C2410C" stroke-dasharray="6 3"/><text x="249.48557158514987" y="132.75" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="600" fill="#C2410C" text-anchor="middle">A</text><line x1="301.4" y1="168.8" x2="158.6" y2="251.2" stroke="#C2410C" stroke-dasharray="6 3"/><text x="301.4470958122162" y="162.75" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="600" fill="#C2410C" text-anchor="middle">B</text><line x1="353.4" y1="198.8" x2="210.5" y2="281.2" stroke="#C2410C" stroke-dasharray="6 3"/><text x="353.40862003928254" y="192.75" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="600" fill="#C2410C" text-anchor="middle">C</text><line x1="405.4" y1="228.8" x2="262.5" y2="311.2" stroke="#C2410C" stroke-dasharray="6 3"/><text x="405.3701442663488" y="222.75" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="600" fill="#C2410C" text-anchor="middle">D</text><line x1="210.5" y1="138.8" x2="405.4" y2="251.2" stroke="#C2410C" stroke-dasharray="6 3"/><text x="200.51442841485013" y="142.75" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="600" fill="#C2410C" text-anchor="middle">1</text><line x1="158.6" y1="168.8" x2="353.4" y2="281.2" stroke="#C2410C" stroke-dasharray="6 3"/><text x="148.55290418778378" y="172.75" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="600" fill="#C2410C" text-anchor="middle">2</text><line x1="106.6" y1="198.8" x2="301.4" y2="311.2" stroke="#C2410C" stroke-dasharray="6 3"/><text x="96.59137996071748" y="202.75" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="600" fill="#C2410C" text-anchor="middle">3</text><rect x="500" y="270" width="160" height="66" rx="3" fill="#FBFBFA" stroke="#141922" stroke-width="1.5"/><text x="580.0" y="300.475" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Title block</text><text x="580.0" y="323.85" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">logo · proyek · revisi</text></svg>
+<figcaption>Cetak kerja dasar: grid, level, titik acuan, dan title block sudah siap sebelum pemodelan dimulai, sehingga semua anggota tim memakai acuan yang sama.</figcaption>
+</figure>
+<div class="note">Kunci grid dan level di template agar tidak tergeser. Beri nomor versi pada template, dan umumkan setiap perubahannya ke tim.</div>
+
+<div class="note">Di <a href="/bim-academy/">BIM Academy</a>, artikel ini menjadi materi unit SKKNI BIM <a href="/bim-academy/#unit-002">merumuskan kebijakan penerapan BIM organisasi</a> (M.71BIM02.002.01) dan <a href="/bim-academy/#unit-003">menyusun petunjuk pelaksanaan BIM organisasi</a> (M.71BIM02.003.01) dan <a href="/bim-academy/#unit-017">menyusun cetak kerja dasar BIM</a> (M.71BIM02.017.01), bagian dari <a href="/bim-academy/#jalur-koordinator">jalur koordinator BIM</a>, <a href="/bim-academy/#jalur-manajer-madya">jalur manajer BIM madya</a>.</div>
+
+<h2>Pertanyaan yang sering muncul</h2>
+<h3>Apa isi kebijakan BIM organisasi?</h3>
+<p>Kebijakan menjawab mengapa organisasi memakai BIM, proyek apa yang wajib, standar acuan yang dipakai, dan siapa penanggung jawabnya. Kebijakan juga memuat target bertahap yang terukur dan berlaku setelah disahkan pimpinan.</p>
+<h3>Apa beda kebijakan dan pedoman pelaksanaan BIM?</h3>
+<p>Kebijakan menjawab pertanyaan mengapa dan apa: arah, cakupan, dan tanggung jawab. Pedoman pelaksanaan menjawab bagaimana: struktur folder, penamaan, satuan, titik acuan, tingkat informasi, format, dan prosedur mutu.</p>
+<h3>Bagaimana pola penamaan file BIM yang umum?</h3>
+<p>Pola yang lazim dipakai bersama ISO 19650 terdiri dari kode proyek, pembuat, zona, level, tipe, peran, dan nomor urut, misalnya PRJ01-OCT-ZZ-L01-M3-A-0001. Daftar kode tiap bagian ditetapkan di pedoman organisasi.</p>
+
+<section class="yt-videos" aria-label="Video tutorial">
+<h2>Video tutorial</h2>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/Kh99qQAxkok" title="Kebijakan, Pedoman &amp; Audit Mutu BIM Organisasi | Seri BIM Manager #04" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Kebijakan, Pedoman &amp; Audit Mutu BIM Organisasi | Seri BIM Manager #04 · <a href="https://www.youtube.com/watch?v=Kh99qQAxkok" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/hA9R88lG7z0" title="Simpan &amp; Pakai Ulang Tipe/Family Kustom di LiteBIM | Tutorial LiteBIM #2.6" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Simpan &amp; Pakai Ulang Tipe/Family Kustom di LiteBIM | Tutorial LiteBIM #2.6 · <a href="https://www.youtube.com/watch?v=hA9R88lG7z0" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/-hodDPX1Hqw" title="Atur Title Block &amp; Identitas Perusahaan di LiteBIM | Tutorial LiteBIM #10.1" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Atur Title Block &amp; Identitas Perusahaan di LiteBIM | Tutorial LiteBIM #10.1 · <a href="https://www.youtube.com/watch?v=-hodDPX1Hqw" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+</section>
+
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul><li>ISO 19650-1:2018, <i>Organization and digitization of information about buildings and civil engineering works, including BIM: Information management using BIM, Part 1: Concepts and principles</i>.</li><li>ISO 19650-2:2018, <i>Part 2: Delivery phase of the assets</i>.</li><li><a href="https://www.cdbb.cam.ac.uk/files/national_annex_guidance.pdf">UK BIM Framework, <i>National Annex Guidance</i>: konvensi identifikasi kontainer informasi</a>.</li><li>Keputusan Menteri Ketenagakerjaan Nomor 3 Tahun 2023 tentang SKKNI bidang Building Information Modelling. Ringkasan unit ada di <a href="/bim-academy/">BIM Academy</a>.</li></ul>
+</section>
+<div class="more"><a class="fill" href="/belajar/">Semua artikel</a><a href="/belajar/common-data-environment-cde/">Common data environment (CDE): satu sumber informasi proyek</a><a href="/belajar/penjaminan-mutu-informasi-bim/">Penjaminan mutu informasi BIM: dari cek model sampai audit organisasi</a><a href="/belajar/mulai-litebim/">Urutan kerja membuat model rumah dua lantai di LiteBIM</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="https://litebim.octonaut.id/">LiteBIM</a>
+<a href="https://kolab.octonaut.id/">Kolab</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk keputusan perizinan, pakai dokumen resmi daerah Anda.</span></div>
+</footer>
+
+</div>
+</body>
+</html>
