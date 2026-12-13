@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pengadaan proyek konstruksi: metode, jenis kontrak, evaluasi penawaran · Octonaut</title>
+<meta name="description" content="Unit 011 SKKNI Manajemen Proyek: merencanakan pengadaan (paket, metode, jenis kontrak), melaksanakan pemilihan dan evaluasi penawaran subkontraktor dan pemasok, serta menyusun dokumen kontrak.">
+<link rel="canonical" href="https://octonaut.id/belajar/pengadaan-proyek-konstruksi/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/pengadaan-proyek-konstruksi/">
+<meta property="og:title" content="Pengadaan proyek konstruksi: metode, jenis kontrak, evaluasi penawaran · Octonaut">
+<meta property="og:description" content="Unit 011 SKKNI Manajemen Proyek: merencanakan pengadaan (paket, metode, jenis kontrak), melaksanakan pemilihan dan evaluasi penawaran subkontraktor dan pemasok, serta menyusun dokumen kontrak.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Pengadaan proyek konstruksi: strategi, pemilihan penyedia, evaluasi penawaran, dan dokumen kontrak", "description": "Unit 011 SKKNI Manajemen Proyek: merencanakan pengadaan (paket, metode, jenis kontrak), melaksanakan pemilihan dan evaluasi penawaran subkontraktor dan pemasok, serta menyusun dokumen kontrak.", "inLanguage": "id-ID", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/"}, "mainEntityOfPage": "https://octonaut.id/belajar/pengadaan-proyek-konstruksi/", "image": "https://octonaut.id/og.jpg", "isPartOf": {"@type": "Course", "@id": "https://octonaut.id/project-manajemen/#course", "name": "Project manajemen: belajar manajemen proyek sesuai SKKNI"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Apa saja metode pemilihan penyedia di proyek pemerintah?", "acceptedAnswer": {"@type": "Answer", "text": "Perpres 16/2018 dan perubahannya mengatur antara lain tender, tender cepat, seleksi untuk jasa konsultansi, pengadaan langsung, penunjukan langsung, dan e-purchasing melalui katalog elektronik. Ketentuan rinci dan batas nilainya mengikuti peraturan yang berlaku."}}, {"@type": "Question", "name": "Apa beda kontrak lumsum dan harga satuan?", "acceptedAnswer": {"@type": "Answer", "text": "Pada kontrak lumsum, harga tetap untuk lingkup tetap sehingga risiko volume ada pada penyedia. Pada kontrak harga satuan, pembayaran berdasarkan volume yang benar-benar dikerjakan dikali harga satuan sehingga risiko volume ada pada pemilik."}}, {"@type": "Question", "name": "Bagaimana mengevaluasi penawaran subkontraktor?", "acceptedAnswer": {"@type": "Answer", "text": "Gunakan tabel perbandingan dengan kriteria yang sama untuk semua penyedia: administrasi, metode dan jadwal, pengalaman, dan harga. Periksa kewajaran harga dan catat alasan keputusan."}}, {"@type": "Question", "name": "Kapan pengadaan material harus dimulai?", "acceptedAnswer": {"@type": "Answer", "text": "Hitung mundur dari tanggal material dipakai: kurangi waktu pengiriman, produksi, persetujuan contoh, dan proses pemilihan pemasok. Untuk material pesanan khusus, proses ini bisa butuh beberapa bulan."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Project manajemen", "item": "https://octonaut.id/project-manajemen/"}, {"@type": "ListItem", "position": 3, "name": "Pengadaan proyek konstruksi: strategi, pemilihan penyedia, evaluasi penawaran, dan dokumen kontrak", "item": "https://octonaut.id/belajar/pengadaan-proyek-konstruksi/"}]}]}</script>
+<style>
+.unitbox{border:1.5px solid var(--ink);background:var(--paper);padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.unitbox .k{font-family:var(--mono);font-size:12.5px;color:var(--muted);text-transform:uppercase}
+.unitbox b{font-family:var(--display);font-size:22px;font-weight:600;line-height:1.15}
+.unitbox p{font-size:15.5px;color:var(--muted)}
+.octo{border:1.5px solid var(--ink);background:var(--paper);padding:18px 20px}
+.octo h2{margin-top:0}
+.octo ul{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-direction:column;gap:8px}
+.octo li{display:flex;gap:10px;align-items:baseline;font-size:16px;line-height:1.45}
+.octo .k{flex:none;width:72px;font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.series-nav a{border:1px solid var(--rule);background:var(--paper);padding:12px 14px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:2px}
+.series-nav a span{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav a b{font-weight:600;font-size:15.5px;line-height:1.35}
+.series-nav a.next{text-align:right}
+@media (max-width:760px){.series-nav{grid-template-columns:1fr}}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/belajar/" aria-current="page">Belajar</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/project-manajemen/">Project manajemen</a> / Artikel</div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">SKKNI MANAJEMEN PROYEK · UNIT 011</span>
+<h1>Pengadaan proyek konstruksi: strategi, pemilihan penyedia, evaluasi penawaran, dan dokumen kontrak</h1>
+<p class="lede">Hampir separuh nilai proyek biasanya mengalir ke pemasok dan subkontraktor. Cara memilih dan mengikat mereka menentukan biaya, mutu, dan ketepatan waktu. Artikel ini membahas unit 011 SKKNI Manajemen Proyek.</p>
+<div class="meta"><span>Diperbarui 13 Desember 2026</span><span>Unit SKKNI N.71MPK00.011.1</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+<div class="note"><strong>Ringkasnya:</strong> unit 011 punya tiga elemen: <strong>merencanakan</strong> pengadaan, <strong>melaksanakan</strong> pengadaan, dan <strong>menyusun dokumen kontrak</strong>. Rencanakan dari WBS dan jadwal: apa yang dibeli, dipaketkan bagaimana, dengan metode dan jenis kontrak apa, dan kapan harus selesai. Laksanakan dengan dokumen yang jelas, evaluasi yang adil dan tercatat, lalu tuangkan hasilnya dalam kontrak yang lengkap.</div>
+
+<p>Pengadaan di proyek terjadi di dua tingkat. Pemilik mengadakan perencana, pengawas atau MK, dan kontraktor utama. Kontraktor lalu mengadakan subkontraktor, pemasok material, dan sewa alat. Prinsipnya sama: kebutuhan jelas, persaingan sehat, keputusan tercatat, dan kontrak yang mengikat.</p>
+<figure>
+<svg viewBox="0 0 680 240" role="img" aria-label="Alur pengadaan proyek: identifikasi kebutuhan, strategi dan paket, dokumen dan perkiraan harga, pemilihan penyedia, evaluasi, kontrak, dan pengendalian."><rect x="0" y="0" width="680" height="240" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><rect x="10" y="60" width="86" height="76" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="53.0" y="89.14999999999999" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Kebutuhan</text><text x="53.0" y="106.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">dari WBS</text><text x="53.0" y="120.44999999999999" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">&amp; jadwal</text><path d="M96 98 L106 98" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="106" y="60" width="86" height="76" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="149.0" y="82.325" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Strategi</text><text x="149.0" y="99.97500000000001" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">buat/beli</text><text x="149.0" y="113.625" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">paket</text><text x="149.0" y="127.275" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">metode</text><path d="M192 98 L202 98" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="202" y="60" width="86" height="76" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="245.0" y="82.325" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Dokumen</text><text x="245.0" y="99.97500000000001" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">spesifikasi</text><text x="245.0" y="113.625" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">HPS</text><text x="245.0" y="127.275" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">syarat</text><path d="M288 98 L298 98" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="298" y="60" width="86" height="76" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.5"/><text x="341.0" y="89.14999999999999" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Pemilihan</text><text x="341.0" y="106.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">undang /</text><text x="341.0" y="120.44999999999999" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">umumkan</text><path d="M384 98 L394 98" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="394" y="60" width="86" height="76" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.5"/><text x="437.0" y="82.325" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Evaluasi</text><text x="437.0" y="99.97500000000001" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">administrasi</text><text x="437.0" y="113.625" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">teknis</text><text x="437.0" y="127.275" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">harga</text><path d="M480 98 L490 98" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="490" y="60" width="86" height="76" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.5"/><text x="533.0" y="89.14999999999999" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Kontrak</text><text x="533.0" y="106.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">tanda tangan</text><text x="533.0" y="120.44999999999999" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">jaminan</text><path d="M576 98 L586 98" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="586" y="60" width="86" height="76" rx="3" fill="#DCF1E3" stroke="#1E8E5A" stroke-width="1.5"/><text x="629.0" y="82.325" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Kendali</text><text x="629.0" y="99.97500000000001" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">kirim</text><text x="629.0" y="113.625" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">terima</text><text x="629.0" y="127.275" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">bayar</text><text x="150" y="44" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="700" fill="#1F5FD1" text-anchor="middle">MERENCANAKAN</text><text x="390" y="44" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="700" fill="#E07A2F" text-anchor="middle">MELAKSANAKAN</text><text x="674" y="44" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="700" fill="#1E8E5A" text-anchor="end">MENGENDALIKAN</text><text x="340" y="176" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">Proyek pemerintah: metode mengikuti Perpres 16/2018 dan perubahannya</text><text x="340" y="196" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">(antara lain tender, seleksi, pengadaan langsung, penunjukan langsung, e-purchasing katalog)</text><text x="340" y="222" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">Proyek swasta &amp; kontraktor: daftar rekanan, minta penawaran, bandingkan, negosiasi</text></svg>
+<figcaption>Tiga elemen unit 011 (merencanakan, melaksanakan, dan menyusun dokumen kontrak) dalam satu alur. Pengadaan yang dimulai terlambat adalah penyebab umum material dan subkontraktor datang terlambat.</figcaption></figure>
+
+<h2>Merencanakan pengadaan</h2>
+<ul>
+<li><strong>Buat atau beli.</strong> Dikerjakan tim sendiri atau disubkontrakkan? Pertimbangkan keahlian, kapasitas, risiko, dan biaya.</li>
+<li><strong>Paket pengadaan.</strong> Kelompokkan pekerjaan yang saling terkait agar antarmukanya sedikit, misalnya satu paket MEP alih-alih listrik dan plumbing terpisah, atau sebaliknya dipecah supaya lebih banyak penyedia bisa ikut.</li>
+<li><strong>Metode pemilihan.</strong> Untuk proyek APBN/APBD mengikuti Perpres 16/2018 yang diubah Perpres 12/2021 dan Perpres 46/2025. Untuk swasta, biasanya permintaan penawaran ke beberapa rekanan terdaftar.</li>
+<li><strong>Jenis kontrak.</strong> Tentukan siapa menanggung risiko volume dan harga.</li>
+<li><strong>Jadwal pengadaan.</strong> Hitung mundur dari tanggal dibutuhkan di lapangan: waktu penyusunan dokumen, pemilihan, persetujuan contoh, produksi, dan pengiriman.</li>
+</ul>
+<figure>
+<svg viewBox="0 0 680 230" role="img" aria-label="Spektrum jenis kontrak menurut pembagian risiko volume dan harga antara pemilik dan penyedia: biaya plus imbalan, harga satuan, gabungan, lumsum, terima jadi."><rect x="0" y="0" width="680" height="230" fill="#FBFBFA"/><defs><linearGradient id="g"><stop offset="0" stop-color="#1F5FD1"/><stop offset="1" stop-color="#E07A2F"/></linearGradient></defs><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><rect x="40" y="60" width="600" height="14" rx="7" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1"/><path d="M40 67 L640 67" fill="none" stroke="#1F5FD1" stroke-width="0"/><text x="40" y="46" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#1F5FD1" text-anchor="start">Risiko lebih banyak di PEMILIK</text><text x="640" y="46" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#E07A2F" text-anchor="end">Risiko lebih banyak di PENYEDIA</text><path d="M40 67 L640 67" fill="none" stroke="url(#g)" stroke-width="14"/><circle cx="70" cy="67" r="9" fill="#fff" stroke="#141922" stroke-width="1.5"/><rect x="8" y="96" width="124" height="76" rx="3" fill="#fff" stroke="#141922" stroke-width="1.5"/><text x="70.0" y="124.5" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Biaya plus imbalan</text><text x="70.0" y="142.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">biaya nyata + fee</text><text x="70.0" y="157.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">umum di swasta</text><path d="M70 76 L70 94" fill="none" stroke="#141922" stroke-width="1.2"/><circle cx="200" cy="67" r="9" fill="#fff" stroke="#141922" stroke-width="1.5"/><rect x="138" y="96" width="124" height="76" rx="3" fill="#fff" stroke="#141922" stroke-width="1.5"/><text x="200.0" y="124.5" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Harga satuan</text><text x="200.0" y="142.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">volume dibayar</text><text x="200.0" y="157.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">sesuai realisasi</text><path d="M200 76 L200 94" fill="none" stroke="#141922" stroke-width="1.2"/><circle cx="340" cy="67" r="9" fill="#fff" stroke="#141922" stroke-width="1.5"/><rect x="278" y="96" width="124" height="76" rx="3" fill="#fff" stroke="#141922" stroke-width="1.5"/><text x="340.0" y="124.5" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Gabungan</text><text x="340.0" y="142.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">sebagian lumsum,</text><text x="340.0" y="157.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">sebagian satuan</text><path d="M340 76 L340 94" fill="none" stroke="#141922" stroke-width="1.2"/><circle cx="480" cy="67" r="9" fill="#fff" stroke="#141922" stroke-width="1.5"/><rect x="418" y="96" width="124" height="76" rx="3" fill="#fff" stroke="#141922" stroke-width="1.5"/><text x="480.0" y="124.5" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Lumsum</text><text x="480.0" y="142.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">harga tetap untuk</text><text x="480.0" y="157.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">lingkup tetap</text><path d="M480 76 L480 94" fill="none" stroke="#141922" stroke-width="1.2"/><circle cx="610" cy="67" r="9" fill="#fff" stroke="#141922" stroke-width="1.5"/><rect x="548" y="96" width="124" height="76" rx="3" fill="#fff" stroke="#141922" stroke-width="1.5"/><text x="610.0" y="124.5" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Terima jadi</text><text x="610.0" y="142.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">desain &amp; bangun,</text><text x="610.0" y="157.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">bayar saat selesai</text><path d="M610 76 L610 94" fill="none" stroke="#141922" stroke-width="1.2"/><text x="340" y="208" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">Makin ke kanan, makin lengkap desain yang dibutuhkan sebelum kontrak dan makin besar cadangan risiko dalam harga</text></svg>
+<figcaption>Nama dan definisi resmi jenis kontrak untuk proyek pemerintah ada di Perpres 16/2018 dan perubahannya; kontrak swasta mengikuti kesepakatan para pihak.</figcaption></figure>
+
+<h2>Melaksanakan pengadaan</h2>
+<p>Dokumen permintaan penawaran minimal berisi lingkup dan spesifikasi, gambar, daftar kuantitas, jadwal yang diminta, syarat pembayaran dan jaminan, syarat K3 dan mutu, serta kriteria evaluasi. Evaluasi penawaran sebaiknya memakai tabel perbandingan yang sama untuk semua penyedia:</p>
+<div class="tw"><table>
+<thead><tr><th>Kriteria</th><th>Bobot</th><th class="n">Penyedia A</th><th class="n">Penyedia B</th><th class="n">Penyedia C</th></tr></thead>
+<tbody>
+<tr><td>Kelengkapan administrasi dan legalitas</td><td>gugur/lulus</td><td class="n">lulus</td><td class="n">lulus</td><td class="n">lulus</td></tr>
+<tr><td>Metode kerja dan jadwal</td><td>30%</td><td class="n">80</td><td class="n">70</td><td class="n">85</td></tr>
+<tr><td>Pengalaman sejenis dan tenaga ahli</td><td>20%</td><td class="n">75</td><td class="n">90</td><td class="n">70</td></tr>
+<tr><td>Harga (terendah = 100)</td><td>50%</td><td class="n">92</td><td class="n">100</td><td class="n">88</td></tr>
+<tr><td><strong>Nilai akhir</strong></td><td></td><td class="n"><strong>85,0</strong></td><td class="n"><strong>89,0</strong></td><td class="n"><strong>83,5</strong></td></tr>
+</tbody></table></div>
+<p>Contoh di atas memakai sistem nilai; untuk banyak paket kecil, cukup lulus teknis lalu harga terendah. Periksa juga kewajaran harga: penawaran yang jauh di bawah perkiraan sering berakhir dengan klaim, mutu turun, atau penyedia berhenti di tengah jalan. Simpan semua dokumen evaluasi dan alasan keputusan.</p>
+
+<h2>Menyusun dokumen kontrak</h2>
+<p>Kontrak kerja konstruksi biasanya terdiri dari surat perjanjian, syarat umum dan syarat khusus, spesifikasi, gambar, daftar kuantitas dan harga, jadwal, dan dokumen lain yang disepakati, termasuk urutan prioritas kalau ada pertentangan antar-dokumen. UU 2/2017 mengatur hal-hal yang paling sedikit harus dimuat dalam kontrak kerja konstruksi. Setelah kontrak berjalan, pengelolaannya dibahas di <a href="/belajar/manajemen-kontrak-konstruksi/">manajemen kontrak</a>.</p>
+
+<div class="unitbox"><span class="k">Unit SKKNI Manajemen Proyek · N.71MPK00.011.1</span><b>Mengelola Pengadaan Proyek</b><p>Materi ringkas, latihan, rujukan, dan video unit ini ada di <a href="/project-manajemen/#unit-011">modul Project manajemen</a>. Acuan: Kepmenaker No. 281 Tahun 2026.</p></div>
+<h2>Tanya jawab</h2>
+<h3>Apa saja metode pemilihan penyedia di proyek pemerintah?</h3>
+<p>Perpres 16/2018 dan perubahannya mengatur antara lain tender, tender cepat, seleksi untuk jasa konsultansi, pengadaan langsung, penunjukan langsung, dan e-purchasing melalui katalog elektronik. Ketentuan rinci dan batas nilainya mengikuti peraturan yang berlaku.</p>
+<h3>Apa beda kontrak lumsum dan harga satuan?</h3>
+<p>Pada kontrak lumsum, harga tetap untuk lingkup tetap sehingga risiko volume ada pada penyedia. Pada kontrak harga satuan, pembayaran berdasarkan volume yang benar-benar dikerjakan dikali harga satuan sehingga risiko volume ada pada pemilik.</p>
+<h3>Bagaimana mengevaluasi penawaran subkontraktor?</h3>
+<p>Gunakan tabel perbandingan dengan kriteria yang sama untuk semua penyedia: administrasi, metode dan jadwal, pengalaman, dan harga. Periksa kewajaran harga dan catat alasan keputusan.</p>
+<h3>Kapan pengadaan material harus dimulai?</h3>
+<p>Hitung mundur dari tanggal material dipakai: kurangi waktu pengiriman, produksi, persetujuan contoh, dan proses pemilihan pemasok. Untuk material pesanan khusus, proses ini bisa butuh beberapa bulan.</p>
+<section class="yt-videos" aria-label="Video tutorial">
+<h2>Video tutorial</h2>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/WZ7DCycqXf4" title="Hitung Kebutuhan Material &amp; Alat dari Jadwal (Kolab)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Hitung Kebutuhan Material &amp; Alat dari Jadwal (Kolab) · <a href="https://www.youtube.com/watch?v=WZ7DCycqXf4" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+</section>
+<aside class="octo"><h2>Konten Octonaut terkait</h2><ul><li><span class="k">Artikel</span><a href="/belajar/sumber-daya-proyek/">Sumber daya proyek: merencanakan tenaga, alat, dan material, perataan sumber daya, dan pemantauan</a></li><li><span class="k">Artikel</span><a href="/belajar/manajemen-kontrak-konstruksi/">Manajemen kontrak konstruksi: rencana, administrasi, perubahan, klaim, dan serah terima</a></li><li><span class="k">Artikel</span><a href="/belajar/peraturan-manajemen-proyek-konstruksi/">Peraturan perundang-undangan dalam manajemen proyek konstruksi: inventarisasi dan penerapannya</a></li><li><span class="k">Artikel</span><a href="/belajar/contoh-rab-rumah-2-lantai/">Contoh RAB rumah 2 lantai 8 × 12 m, dari volume sampai rekap</a></li><li><span class="k">Aplikasi</span><a href="https://gudang.octonaut.id/">Gudang</a></li><li><span class="k">Modul</span><a href="/project-manajemen/">Project manajemen: 15 unit SKKNI Manajemen Proyek</a></li></ul></aside>
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul>
+<li><a href="https://jdih.kemnaker.go.id/peraturan/detail/3106/keputusan-menteri-ketenagakerjaan-nomor-281-tahun-2026">Kepmenaker No. 281 Tahun 2026</a>, elemen kompetensi unit 011.</li>
+<li><a href="https://peraturan.bpk.go.id/details/73586/perpres-no-16-tahun-2018">Perpres No. 16 Tahun 2018</a> tentang Pengadaan Barang/Jasa Pemerintah, JDIH BPK.</li>
+<li><a href="https://peraturan.bpk.go.id/Details/318647/perpres-no-46-tahun-2025">Perpres No. 46 Tahun 2025</a>, perubahan kedua atas Perpres 16/2018, JDIH BPK.</li>
+<li>ISO 21502:2020, praktik pengadaan dalam manajemen proyek; ISO 20400:2017 <em>Sustainable procurement</em>.</li>
+<li>Tabel evaluasi adalah contoh Octonaut; bobot dan nilai adalah perumpamaan.</li>
+</ul>
+</section>
+<nav class="series-nav" aria-label="Seri artikel project manajemen">
+<a href="/belajar/sumber-daya-proyek/"><span>← Sebelumnya</span><b>Sumber daya proyek: merencanakan tenaga, alat, dan material, perataan sumber daya, dan pemantauan</b></a>
+<a class="next" href="/belajar/keuangan-proyek-dan-arus-kas/"><span>Berikutnya →</span><b>Keuangan proyek: arus kas, termin, uang muka, retensi, jaminan, dan evaluasi kinerja keuangan</b></a>
+</nav>
+<div class="more"><a class="fill" href="/project-manajemen/">Modul Project manajemen</a><a href="/belajar/">Semua artikel</a><a href="/bim-academy/">BIM Academy</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a href="https://kolab.octonaut.id/">Kolab</a>
+<a href="https://gudang.octonaut.id/">Gudang</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk kewajiban hukum dan kontrak, pakai dokumen resmi yang berlaku.</span></div>
+</footer>
+
+</div>
+</body>
+</html>

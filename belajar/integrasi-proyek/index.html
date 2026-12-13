@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Integrasi proyek konstruksi: rencana terpadu, kendali perubahan, penutupan · Octonaut</title>
+<meta name="description" content="Unit 015 SKKNI Manajemen Proyek: menyusun rencana integrasi proyek, melaksanakan integrasi lewat siklus kendali mingguan dan pengendalian perubahan terpadu, serta memantau, mengevaluasi, dan menutup proyek dengan pelajaran.">
+<link rel="canonical" href="https://octonaut.id/belajar/integrasi-proyek/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/integrasi-proyek/">
+<meta property="og:title" content="Integrasi proyek konstruksi: rencana terpadu, kendali perubahan, penutupan · Octonaut">
+<meta property="og:description" content="Unit 015 SKKNI Manajemen Proyek: menyusun rencana integrasi proyek, melaksanakan integrasi lewat siklus kendali mingguan dan pengendalian perubahan terpadu, serta memantau, mengevaluasi, dan menutup proyek dengan pelajaran.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Integrasi proyek: rencana terpadu, siklus kendali, pengendalian perubahan, dan penutupan proyek", "description": "Unit 015 SKKNI Manajemen Proyek: menyusun rencana integrasi proyek, melaksanakan integrasi lewat siklus kendali mingguan dan pengendalian perubahan terpadu, serta memantau, mengevaluasi, dan menutup proyek dengan pelajaran.", "inLanguage": "id-ID", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/"}, "mainEntityOfPage": "https://octonaut.id/belajar/integrasi-proyek/", "image": "https://octonaut.id/og.jpg", "isPartOf": {"@type": "Course", "@id": "https://octonaut.id/project-manajemen/#course", "name": "Project manajemen: belajar manajemen proyek sesuai SKKNI"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Apa itu integrasi proyek?", "acceptedAnswer": {"@type": "Answer", "text": "Kemampuan menyatukan semua bidang manajemen proyek (lingkup, jadwal, biaya, mutu, risiko, sumber daya, dan lainnya) menjadi satu rencana dan satu sistem kendali yang konsisten, serta mengambil keputusan dengan mempertimbangkan dampaknya ke semua bidang."}}, {"@type": "Question", "name": "Apa itu baseline proyek?", "acceptedAnswer": {"@type": "Answer", "text": "Versi rencana lingkup, jadwal, dan biaya yang disetujui dan dipakai sebagai pembanding realisasi. Baseline hanya diubah melalui proses pengendalian perubahan."}}, {"@type": "Question", "name": "Apa isi pengendalian perubahan terpadu?", "acceptedAnswer": {"@type": "Answer", "text": "Setiap permintaan perubahan dicatat, dianalisis dampaknya ke lingkup, jadwal, biaya, mutu, dan risiko, diputuskan pihak berwenang, lalu baseline dan dokumen diperbarui dan dikomunikasikan."}}, {"@type": "Question", "name": "Mengapa lessons learned penting?", "acceptedAnswer": {"@type": "Answer", "text": "Karena tanpa catatan pelajaran, kesalahan yang sama terulang di proyek berikutnya. Data harga, produktivitas, dan risiko dari proyek yang selesai membuat estimasi dan perencanaan berikutnya lebih akurat."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Project manajemen", "item": "https://octonaut.id/project-manajemen/"}, {"@type": "ListItem", "position": 3, "name": "Integrasi proyek: rencana terpadu, siklus kendali, pengendalian perubahan, dan penutupan proyek", "item": "https://octonaut.id/belajar/integrasi-proyek/"}]}]}</script>
+<style>
+.unitbox{border:1.5px solid var(--ink);background:var(--paper);padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.unitbox .k{font-family:var(--mono);font-size:12.5px;color:var(--muted);text-transform:uppercase}
+.unitbox b{font-family:var(--display);font-size:22px;font-weight:600;line-height:1.15}
+.unitbox p{font-size:15.5px;color:var(--muted)}
+.octo{border:1.5px solid var(--ink);background:var(--paper);padding:18px 20px}
+.octo h2{margin-top:0}
+.octo ul{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-direction:column;gap:8px}
+.octo li{display:flex;gap:10px;align-items:baseline;font-size:16px;line-height:1.45}
+.octo .k{flex:none;width:72px;font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.series-nav a{border:1px solid var(--rule);background:var(--paper);padding:12px 14px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:2px}
+.series-nav a span{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav a b{font-weight:600;font-size:15.5px;line-height:1.35}
+.series-nav a.next{text-align:right}
+@media (max-width:760px){.series-nav{grid-template-columns:1fr}}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/belajar/" aria-current="page">Belajar</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/project-manajemen/">Project manajemen</a> / Artikel</div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">SKKNI MANAJEMEN PROYEK · UNIT 015</span>
+<h1>Integrasi proyek: rencana terpadu, siklus kendali, pengendalian perubahan, dan penutupan proyek</h1>
+<p class="lede">Semua unit sebelumnya membahas satu bidang. Integrasi adalah kemampuan menyatukannya: memahami bahwa keputusan di satu bidang mengubah bidang lain, dan memastikan seluruh tim bekerja dari rencana yang sama. Artikel ini membahas unit terakhir SKKNI Manajemen Proyek.</p>
+<div class="meta"><span>Diperbarui 13 Desember 2026</span><span>Unit SKKNI N.71MPK00.015.1</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+<div class="note"><strong>Ringkasnya:</strong> unit 015 punya tiga elemen: <strong>menyusun rencana integrasi</strong>, <strong>melaksanakan integrasi</strong>, serta <strong>memantau dan mengevaluasi kinerjanya</strong>. Ikat semua rencana dengan satu WBS dan tiga baseline (lingkup, jadwal, biaya), jalankan siklus kendali yang rutin, kendalikan perubahan dengan analisis dampak menyeluruh, lalu tutup proyek dengan evaluasi dan pelajaran.</div>
+
+<p>Integrasi adalah pekerjaan khas manajer proyek. Ahli jadwal fokus pada jadwal, QS pada biaya, petugas K3 pada keselamatan. Manajer proyek yang melihat bahwa mempercepat pengecoran demi jadwal bisa menambah risiko keselamatan, menaikkan biaya lembur, dan memengaruhi mutu beton, lalu memutuskan dengan mempertimbangkan semuanya. PMBOK edisi 8 menyebutnya prinsip berpandangan menyeluruh dan menaruh pengaturannya di domain tata kelola.</p>
+
+<h2>Menyusun rencana integrasi proyek</h2>
+<p>Rencana integrasi biasanya dimulai dari dokumen pengesahan proyek (piagam atau surat penunjukan) yang menyatakan tujuan, batasan, dan wewenang manajer proyek. Dari sana disusun <strong>rencana manajemen proyek</strong> yang menggabungkan semua rencana bidang.</p>
+<figure>
+<svg viewBox="0 0 680 330" role="img" aria-label="Rencana manajemen proyek terpadu: tiga baseline lingkup, jadwal, dan biaya yang diikat oleh WBS, dikelilingi rencana mutu, risiko, sumber daya, pengadaan, komunikasi, keselamatan, dan lingkungan."><rect x="0" y="0" width="680" height="330" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><rect x="270" y="43" width="140" height="44" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="340" y="71" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Baseline lingkup</text><path d="M340 165 L340 65" fill="none" stroke="#1F5FD1" stroke-width="1.4"/><rect x="150" y="213" width="140" height="44" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="220" y="241" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Baseline jadwal</text><path d="M340 165 L220 235" fill="none" stroke="#1F5FD1" stroke-width="1.4"/><rect x="390" y="213" width="140" height="44" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="460" y="241" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Baseline biaya</text><path d="M340 165 L460 235" fill="none" stroke="#1F5FD1" stroke-width="1.4"/><path d="M340 87 L220 213 L460 213 Z" fill="none" stroke="#1F5FD1" stroke-width="1" stroke-dasharray="4 3"/><rect x="6" y="22" width="128" height="36" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="70" y="45" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Mutu (RMPK)</text><path d="M134 40 L250 115.0" fill="none" stroke="#DEE2E7" stroke-width="1"/><rect x="6" y="92" width="128" height="36" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="70" y="115" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Risiko</text><path d="M134 110 L250 143.0" fill="none" stroke="#DEE2E7" stroke-width="1"/><rect x="6" y="162" width="128" height="36" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="70" y="185" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Sumber daya</text><path d="M134 180 L250 171.0" fill="none" stroke="#DEE2E7" stroke-width="1"/><rect x="6" y="232" width="128" height="36" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="70" y="255" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Pengadaan</text><path d="M134 250 L250 199.0" fill="none" stroke="#DEE2E7" stroke-width="1"/><rect x="546" y="22" width="128" height="36" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="610" y="45" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Komunikasi</text><path d="M546 40 L430 115.0" fill="none" stroke="#DEE2E7" stroke-width="1"/><rect x="546" y="92" width="128" height="36" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="610" y="115" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Keselamatan (RKK)</text><path d="M546 110 L430 143.0" fill="none" stroke="#DEE2E7" stroke-width="1"/><rect x="546" y="162" width="128" height="36" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="610" y="185" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Lingkungan (RKPPL)</text><path d="M546 180 L430 171.0" fill="none" stroke="#DEE2E7" stroke-width="1"/><rect x="546" y="232" width="128" height="36" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="610" y="255" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Kontrak &amp; keuangan</text><path d="M546 250 L430 199.0" fill="none" stroke="#DEE2E7" stroke-width="1"/><circle cx="340" cy="165" r="44" fill="#141922" stroke="#141922" stroke-width="1.5"/><text x="340" y="171" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="22" font-weight="700" fill="#fff" text-anchor="middle">WBS</text><rect x="270" y="43" width="140" height="44" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="340" y="71" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Baseline lingkup</text><rect x="150" y="213" width="140" height="44" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="220" y="241" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Baseline jadwal</text><rect x="390" y="213" width="140" height="44" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="460" y="241" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Baseline biaya</text><text x="340" y="318" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">Satu kode WBS dipakai di semua rencana sehingga perubahan di satu bagian terlihat dampaknya di bagian lain</text></svg>
+<figcaption>Rencana integrasi bukan dokumen tambahan, tetapi cara mengikat semua rencana menjadi satu kesatuan yang konsisten.</figcaption></figure>
+<p>Hal yang perlu ditetapkan di rencana integrasi: struktur WBS dan kodenya, tiga baseline, siapa berwenang menyetujui apa, siklus pelaporan, prosedur perubahan, lokasi penyimpanan informasi (CDE), dan cara menutup proyek.</p>
+
+<h2>Melaksanakan integrasi: siklus kendali</h2>
+<p>Integrasi berjalan lewat ritme yang konsisten. Contoh siklus kendali mingguan:</p>
+<ol class="steps">
+<li><b>Kumpulkan data.</b> Progres per WBS, biaya aktual, temuan mutu dan K3, status pengadaan, risiko baru.</li>
+<li><b>Bandingkan dengan baseline.</b> Kurva S, SPI, CPI, PPC, dan register risiko.</li>
+<li><b>Analisis penyebab.</b> Mengapa terlambat atau boros, dan apakah penyebabnya akan berlanjut.</li>
+<li><b>Putuskan tindakan.</b> Rencana pemulihan, tindakan korektif, atau permintaan perubahan.</li>
+<li><b>Perbarui rencana tiga minggu ke depan.</b> Komitmen tim dan kendala yang harus dibereskan.</li>
+<li><b>Laporkan.</b> Ringkasan untuk pemilik dengan keputusan yang dibutuhkan.</li>
+</ol>
+<p>Di Kolab, siklus ini memakai satu sumber data: jadwal yang terhubung ke WBS dan model, progres dari opname, dan rencana mingguan Last Planner. Studi kasus siklus kendali gedung empat lantai ada di daftar video di bawah.</p>
+
+<h2>Pengendalian perubahan terpadu</h2>
+<figure>
+<svg viewBox="0 0 680 250" role="img" aria-label="Alur pengendalian perubahan terpadu: permintaan, pencatatan, analisis dampak, keputusan, pembaruan baseline, komunikasi, dan verifikasi."><rect x="0" y="0" width="680" height="250" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><rect x="10" y="40" width="100" height="86" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="60.0" y="74.0" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="15.5" font-weight="700" fill="#141922" text-anchor="middle">Permintaan</text><text x="60.0" y="91.65" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">dari</text><text x="60.0" y="105.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">siapa pun</text><path d="M110 83 L122 83" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="122" y="40" width="100" height="86" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="172.0" y="74.0" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="15.5" font-weight="700" fill="#141922" text-anchor="middle">Catat</text><text x="172.0" y="91.65" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">log</text><text x="172.0" y="105.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">perubahan</text><path d="M222 83 L234 83" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="234" y="40" width="100" height="86" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="284.0" y="74.0" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="15.5" font-weight="700" fill="#141922" text-anchor="middle">Analisis dampak</text><text x="284.0" y="91.65" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">lingkup, jadwal,</text><text x="284.0" y="105.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">biaya, mutu, risiko</text><path d="M334 83 L346 83" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="346" y="40" width="100" height="86" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.5"/><text x="396.0" y="74.0" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="15.5" font-weight="700" fill="#141922" text-anchor="middle">Putuskan</text><text x="396.0" y="91.65" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">pihak</text><text x="396.0" y="105.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">berwenang</text><path d="M446 83 L458 83" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="458" y="40" width="100" height="86" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="508.0" y="74.0" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="15.5" font-weight="700" fill="#141922" text-anchor="middle">Perbarui</text><text x="508.0" y="91.65" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">baseline</text><text x="508.0" y="105.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">&amp; dokumen</text><path d="M558 83 L570 83" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="570" y="40" width="100" height="86" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="620.0" y="74.0" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="15.5" font-weight="700" fill="#141922" text-anchor="middle">Komunikasikan</text><text x="620.0" y="91.65" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">semua yang</text><text x="620.0" y="105.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">terdampak</text><path d="M392 126 L392 176 L60 176 L60 128" fill="none" stroke="#C2412D" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#ah)"/><text x="230" y="194" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#C2412D" text-anchor="middle">ditolak / ditunda: catat alasannya</text><text x="560" y="160" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">Setiap perubahan disetujui</text><text x="560" y="178" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">→ satu nomor, satu versi</text><text x="560" y="196" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">baseline baru</text><text x="340" y="26" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#141922" text-anchor="middle">TIDAK ADA PERUBAHAN BASELINE TANPA KEPUTUSAN TERCATAT</text></svg>
+<figcaption>Analisis dampak selalu melihat semua bidang sekaligus. Perubahan kecil di lingkup bisa menggeser jalur kritis, menambah risiko, dan mengubah kebutuhan kas.</figcaption></figure>
+
+<h2>Memantau, mengevaluasi, dan menutup</h2>
+<p>Evaluasi kinerja integrasi melihat apakah rencana bidang tetap konsisten: apakah jadwal dan RAB memakai WBS yang sama, apakah perubahan yang disetujui sudah masuk ke semua dokumen, dan apakah keputusan dibuat tepat waktu. Di akhir proyek atau tahap:</p>
+<ul>
+<li>Pastikan semua lingkup diterima, kontrak dan pengadaan ditutup, dan dokumen as-built diserahkan.</li>
+<li>Bandingkan hasil akhir dengan baseline dan kriteria sukses.</li>
+<li>Kumpulkan <strong>pelajaran</strong> (<em>lessons learned</em>): apa yang berhasil, apa yang tidak, dan apa yang harus dilakukan berbeda. ISO 21513:2026 memberi panduan evaluasi pasca proyek.</li>
+<li>Arsipkan data harga, produktivitas, dan risiko untuk proyek berikutnya.</li>
+</ul>
+<p>Untuk proyek BIM, integrasi informasi model mengikuti seri ISO 19650, yang dibahas di <a href="/bim-academy/">BIM Academy</a>.</p>
+
+<div class="unitbox"><span class="k">Unit SKKNI Manajemen Proyek · N.71MPK00.015.1</span><b>Mengelola Integrasi Proyek</b><p>Materi ringkas, latihan, rujukan, dan video unit ini ada di <a href="/project-manajemen/#unit-015">modul Project manajemen</a>. Acuan: Kepmenaker No. 281 Tahun 2026.</p></div>
+<h2>Tanya jawab</h2>
+<h3>Apa itu integrasi proyek?</h3>
+<p>Kemampuan menyatukan semua bidang manajemen proyek (lingkup, jadwal, biaya, mutu, risiko, sumber daya, dan lainnya) menjadi satu rencana dan satu sistem kendali yang konsisten, serta mengambil keputusan dengan mempertimbangkan dampaknya ke semua bidang.</p>
+<h3>Apa itu baseline proyek?</h3>
+<p>Versi rencana lingkup, jadwal, dan biaya yang disetujui dan dipakai sebagai pembanding realisasi. Baseline hanya diubah melalui proses pengendalian perubahan.</p>
+<h3>Apa isi pengendalian perubahan terpadu?</h3>
+<p>Setiap permintaan perubahan dicatat, dianalisis dampaknya ke lingkup, jadwal, biaya, mutu, dan risiko, diputuskan pihak berwenang, lalu baseline dan dokumen diperbarui dan dikomunikasikan.</p>
+<h3>Mengapa lessons learned penting?</h3>
+<p>Karena tanpa catatan pelajaran, kesalahan yang sama terulang di proyek berikutnya. Data harga, produktivitas, dan risiko dari proyek yang selesai membuat estimasi dan perencanaan berikutnya lebih akurat.</p>
+<section class="yt-videos" aria-label="Video tutorial">
+<h2>Video tutorial</h2>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/Dj5ygResACs" title="Studi Kasus: Siklus Kendali Mingguan Gedung 4 Lantai" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Studi Kasus: Siklus Kendali Mingguan Gedung 4 Lantai · <a href="https://www.youtube.com/watch?v=Dj5ygResACs" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/jJ8iNyfWKKM" title="Kolab: Koordinasi Proyek BIM, Jadwal 4D &amp; Last Planner" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Kolab: Koordinasi Proyek BIM, Jadwal 4D &amp; Last Planner · <a href="https://www.youtube.com/watch?v=jJ8iNyfWKKM" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+</section>
+<aside class="octo"><h2>Konten Octonaut terkait</h2><ul><li><span class="k">Video</span><a href="https://www.youtube.com/watch?v=4n6A_Tz8IeQ" target="_blank" rel="noopener">Action Plan &amp; Target Recovery Jadwal Terlambat (Kolab)</a></li><li><span class="k">Video</span><a href="https://www.youtube.com/watch?v=mdCVUmSWOZI" target="_blank" rel="noopener">Hitung SPI &amp; Kurva S Proyek Otomatis</a></li><li><span class="k">Video</span><a href="https://www.youtube.com/watch?v=-oPjS8T-oGo" target="_blank" rel="noopener">Hubungkan Jadwal MS Project ke Model BIM lewat WBS</a></li><li><span class="k">Artikel</span><a href="/belajar/apa-itu-manajemen-proyek/">Apa itu manajemen proyek: pengertian menurut PMBOK, ISO 21502, PRINCE2, tujuan, dan kriteria sukses</a></li><li><span class="k">Artikel</span><a href="/belajar/ruang-lingkup-proyek-dan-wbs/">Ruang lingkup proyek dan WBS: persyaratan, definisi, verifikasi, dan kendali perubahan</a></li><li><span class="k">Artikel</span><a href="/belajar/manajemen-kontrak-konstruksi/">Manajemen kontrak konstruksi: rencana, administrasi, perubahan, klaim, dan serah terima</a></li><li><span class="k">Artikel</span><a href="/belajar/bep-midp-dan-log-perubahan/">BEP paska penunjukan, MIDP, dan log perubahan BEP</a></li><li><span class="k">Aplikasi</span><a href="https://kolab.octonaut.id/">Kolab</a></li><li><span class="k">Modul</span><a href="/project-manajemen/">Project manajemen: 15 unit SKKNI Manajemen Proyek</a></li></ul></aside>
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul>
+<li><a href="https://jdih.kemnaker.go.id/peraturan/detail/3106/keputusan-menteri-ketenagakerjaan-nomor-281-tahun-2026">Kepmenaker No. 281 Tahun 2026</a>, elemen kompetensi unit 015.</li>
+<li><a href="https://www.pmi.org/standards/pmbok">PMBOK® Guide – Eighth Edition</a>, PMI. Prinsip pandangan menyeluruh dan domain tata kelola.</li>
+<li><a href="https://www.iso.org/standard/74947.html">ISO 21502:2020</a>, praktik manajemen proyek terintegrasi.</li>
+<li><a href="https://committee.iso.org/sites/tc258/home/projects.html">ISO 21513:2026</a>, panduan evaluasi pasca proyek dan program, ISO/TC 258.</li>
+</ul>
+</section>
+<nav class="series-nav" aria-label="Seri artikel project manajemen">
+<a href="/belajar/pemangku-kepentingan-proyek/"><span>← Sebelumnya</span><b>Pemangku kepentingan proyek: identifikasi, matriks kekuasaan–kepentingan, rencana keterlibatan, dan komunikasi</b></a>
+<a class="next" href="/project-manajemen/"><span>Kembali ke modul →</span><b>Project manajemen: 15 unit SKKNI</b></a>
+</nav>
+<div class="more"><a class="fill" href="/project-manajemen/">Modul Project manajemen</a><a href="/belajar/">Semua artikel</a><a href="/bim-academy/">BIM Academy</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a href="https://kolab.octonaut.id/">Kolab</a>
+<a href="https://gudang.octonaut.id/">Gudang</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk kewajiban hukum dan kontrak, pakai dokumen resmi yang berlaku.</span></div>
+</footer>
+
+</div>
+</body>
+</html>

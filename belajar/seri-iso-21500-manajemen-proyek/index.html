@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ISO 21500 dan ISO 21502: standar internasional manajemen proyek · Octonaut</title>
+<meta name="description" content="Wawasan seri ISO 21500: ISO 21500:2021 konteks dan konsep, ISO 21502:2020 panduan manajemen proyek, standar program, portofolio, tata kelola, WBS, dan earned value, serta kaitannya dengan SKKNI.">
+<link rel="canonical" href="https://octonaut.id/belajar/seri-iso-21500-manajemen-proyek/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/seri-iso-21500-manajemen-proyek/">
+<meta property="og:title" content="ISO 21500 dan ISO 21502: standar internasional manajemen proyek · Octonaut">
+<meta property="og:description" content="Wawasan seri ISO 21500: ISO 21500:2021 konteks dan konsep, ISO 21502:2020 panduan manajemen proyek, standar program, portofolio, tata kelola, WBS, dan earned value, serta kaitannya dengan SKKNI.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Seri ISO 21500 untuk manajemen proyek: ISO 21500, ISO 21502, dan standar pendukungnya", "description": "Wawasan seri ISO 21500: ISO 21500:2021 konteks dan konsep, ISO 21502:2020 panduan manajemen proyek, standar program, portofolio, tata kelola, WBS, dan earned value, serta kaitannya dengan SKKNI.", "inLanguage": "id-ID", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/"}, "mainEntityOfPage": "https://octonaut.id/belajar/seri-iso-21500-manajemen-proyek/", "image": "https://octonaut.id/og.jpg", "isPartOf": {"@type": "Course", "@id": "https://octonaut.id/project-manajemen/#course", "name": "Project manajemen: belajar manajemen proyek sesuai SKKNI"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Apa itu ISO 21500?", "acceptedAnswer": {"@type": "Answer", "text": "ISO 21500 adalah seri standar internasional untuk manajemen proyek, program, dan portofolio. ISO 21500:2021 sendiri berisi konteks dan konsep, sedangkan panduan praktis manajemen proyek ada di ISO 21502:2020."}}, {"@type": "Question", "name": "Apakah ISO 21500:2012 masih berlaku?", "acceptedAnswer": {"@type": "Answer", "text": "Tidak. ISO 21500:2012 sudah diganti. Isinya kini dipecah menjadi ISO 21500:2021 (konteks dan konsep) dan ISO 21502:2020 (panduan manajemen proyek)."}}, {"@type": "Question", "name": "Apakah perusahaan bisa disertifikasi ISO 21500?", "acceptedAnswer": {"@type": "Answer", "text": "Tidak seperti ISO 9001, ISO 21500 dan ISO 21502 adalah standar panduan, bukan persyaratan, sehingga tidak dirancang untuk sertifikasi badan usaha. Komite ISO sedang menyiapkan standar persyaratan organisasi (ISO 21514)."}}, {"@type": "Question", "name": "Apa beda ISO 21502 dan PMBOK?", "acceptedAnswer": {"@type": "Answer", "text": "ISO 21502 adalah standar internasional hasil konsensus banyak negara yang ringkas dan menekankan tata kelola serta manfaat. PMBOK diterbitkan asosiasi profesi PMI, lebih rinci, dan menjadi dasar sertifikasi PMP."}}, {"@type": "Question", "name": "Standar ISO apa untuk WBS dan earned value?", "acceptedAnswer": {"@type": "Answer", "text": "ISO 21511:2018 untuk struktur rincian kerja (WBS), ISO 21508:2026 untuk earned value management, dan ISO 21512:2024 untuk panduan penerapan earned value."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Project manajemen", "item": "https://octonaut.id/project-manajemen/"}, {"@type": "ListItem", "position": 3, "name": "Seri ISO 21500 untuk manajemen proyek: ISO 21500, ISO 21502, dan standar pendukungnya", "item": "https://octonaut.id/belajar/seri-iso-21500-manajemen-proyek/"}]}]}</script>
+<style>
+.unitbox{border:1.5px solid var(--ink);background:var(--paper);padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.unitbox .k{font-family:var(--mono);font-size:12.5px;color:var(--muted);text-transform:uppercase}
+.unitbox b{font-family:var(--display);font-size:22px;font-weight:600;line-height:1.15}
+.unitbox p{font-size:15.5px;color:var(--muted)}
+.octo{border:1.5px solid var(--ink);background:var(--paper);padding:18px 20px}
+.octo h2{margin-top:0}
+.octo ul{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-direction:column;gap:8px}
+.octo li{display:flex;gap:10px;align-items:baseline;font-size:16px;line-height:1.45}
+.octo .k{flex:none;width:72px;font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.series-nav a{border:1px solid var(--rule);background:var(--paper);padding:12px 14px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:2px}
+.series-nav a span{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav a b{font-weight:600;font-size:15.5px;line-height:1.35}
+.series-nav a.next{text-align:right}
+@media (max-width:760px){.series-nav{grid-template-columns:1fr}}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/belajar/" aria-current="page">Belajar</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/project-manajemen/">Project manajemen</a> / Artikel</div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">SERI PROJECT MANAJEMEN · WAWASAN</span>
+<h1>Seri ISO 21500 untuk manajemen proyek: ISO 21500, ISO 21502, dan standar pendukungnya</h1>
+<p class="lede">Kalau PMBOK lahir dari asosiasi profesi, seri ISO 21500 lahir dari kesepakatan badan standar banyak negara. Artikel ini menjelaskan isi seri ini, standar mana yang relevan untuk proyek konstruksi, dan bagaimana memakainya bersama SKKNI.</p>
+<div class="meta"><span>Diperbarui 13 Desember 2026</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+<div class="note"><strong>Ringkasnya:</strong> seri ISO 21500 disusun komite ISO/TC 258. ISO 21500:2021 menjelaskan konteks dan konsep proyek, program, dan portofolio; ISO 21502:2020 adalah panduan praktis manajemen proyek yang menggantikan ISO 21500:2012. Standar pendukungnya antara lain ISO 21511 (WBS) dan ISO 21508 (earned value). Semuanya bersifat panduan, bukan persyaratan untuk sertifikasi badan usaha.</div>
+
+<p>Banyak orang mengenal ISO 9001 untuk mutu atau ISO 45001 untuk K3. Untuk manajemen proyek, ISO punya seri tersendiri: <strong>ISO 21500</strong>. Seri ini jarang dibahas dalam bahasa Indonesia, padahal berguna sebagai rujukan netral, terutama saat bekerja dengan pemilik atau mitra dari negara lain yang tidak memakai PMBOK.</p>
+
+<h2>Dari ISO 21500:2012 ke seri ISO 21500</h2>
+<p>ISO 21500 pertama terbit tahun 2012 dengan judul <em>Guidance on project management</em>. Isinya mirip PMBOK edisi 4 dan 5: kelompok proses dan kelompok subjek. Tahun 2020–2021 standar ini dipecah menjadi dua:</p>
+<ul>
+<li><strong>ISO 21500:2021</strong> <em>Context and concepts</em>, dokumen payung yang menjelaskan konteks organisasi dan konsep dasar proyek, program, dan portofolio, serta cara memakai standar lain dalam seri ini. Tebalnya hanya 12 halaman.</li>
+<li><strong>ISO 21502:2020</strong> <em>Guidance on project management</em>, panduan praktis yang menggantikan isi ISO 21500:2012. Standar ini berlaku untuk organisasi dan proyek apa pun, apa pun pendekatannya: prediktif, iteratif, adaptif, atau hibrida.</li>
+</ul>
+<figure>
+<svg viewBox="0 0 680 330" role="img" aria-label="Keluarga standar ISO 21500 dari ISO/TC 258: ISO 21500 sebagai payung, empat standar panduan, dan standar pendukung."><rect x="0" y="0" width="680" height="330" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><rect x="220" y="16" width="240" height="58" rx="3" fill="#141922" stroke="#141922" stroke-width="1.5"/><text x="340.0" y="42.875" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="20" font-weight="700" fill="#fff" text-anchor="middle">ISO 21500:2021</text><text x="340.0" y="63.125" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#DEE2E7" text-anchor="middle">Konteks dan konsep (payung)</text><rect x="14" y="116" width="152" height="60" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.5"/><text x="90.0" y="143.29999999999998" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle">ISO 21502:2020</text><text x="90.0" y="162.89999999999998" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">Panduan manajemen proyek</text><path d="M340 74 L340 94 L90 94 L90 114" fill="none" stroke="#141922" stroke-width="1.4" marker-end="url(#ah)"/><rect x="180" y="116" width="152" height="60" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="256.0" y="143.29999999999998" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle">ISO 21503:2022</text><text x="256.0" y="162.89999999999998" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">Manajemen program</text><path d="M340 74 L340 94 L256 94 L256 114" fill="none" stroke="#141922" stroke-width="1.4" marker-end="url(#ah)"/><rect x="346" y="116" width="152" height="60" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="422.0" y="143.29999999999998" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle">ISO 21504:2022</text><text x="422.0" y="162.89999999999998" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">Manajemen portofolio</text><path d="M340 74 L340 94 L422 94 L422 114" fill="none" stroke="#141922" stroke-width="1.4" marker-end="url(#ah)"/><rect x="512" y="116" width="152" height="60" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="588.0" y="143.29999999999998" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle">ISO 21505:2017</text><text x="588.0" y="162.89999999999998" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">Tata kelola</text><path d="M340 74 L340 94 L588 94 L588 114" fill="none" stroke="#141922" stroke-width="1.4" marker-end="url(#ah)"/><text x="340" y="214" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="700" fill="#4A5261" text-anchor="middle">STANDAR PENDUKUNG</text><rect x="14" y="226" width="123" height="56" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.5"/><text x="75.5" y="250.7" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="15" font-weight="700" fill="#141922" text-anchor="middle">ISO 21506:2024</text><text x="75.5" y="270.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">Kosakata</text><rect x="147" y="226" width="123" height="56" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.5"/><text x="208.5" y="250.7" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="15" font-weight="700" fill="#141922" text-anchor="middle">ISO 21508:2026</text><text x="208.5" y="270.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">Earned value</text><rect x="280" y="226" width="123" height="56" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.5"/><text x="341.5" y="250.7" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="15" font-weight="700" fill="#141922" text-anchor="middle">ISO 21511:2018</text><text x="341.5" y="270.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">WBS</text><rect x="413" y="226" width="123" height="56" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.5"/><text x="474.5" y="250.7" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="15" font-weight="700" fill="#141922" text-anchor="middle">ISO 21512:2024</text><text x="474.5" y="270.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">Penerapan EVM</text><rect x="546" y="226" width="123" height="56" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.5"/><text x="607.5" y="250.7" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="15" font-weight="700" fill="#141922" text-anchor="middle">ISO 21513:2026</text><text x="607.5" y="270.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">Evaluasi pasca proyek</text><text x="340" y="312" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">Semua disusun komite teknis ISO/TC 258 · Project, programme and portfolio management</text></svg>
+<figcaption>ISO 21500 adalah payung yang menjelaskan konsep; panduan praktisnya ada di ISO 21502 (proyek), 21503 (program), 21504 (portofolio), dan 21505 (tata kelola). Tahun sesuai daftar komite ISO/TC 258 per Desember 2026.</figcaption></figure>
+
+<h2>Konsep utama ISO 21500: proyek melayani manfaat</h2>
+<p>ISO 21500 menempatkan proyek dalam rantai yang lebih panjang. Organisasi punya strategi; strategi diwujudkan lewat portofolio dan program; program dan proyek menghasilkan <strong>keluaran</strong> (output); keluaran yang dipakai menimbulkan <strong>hasil</strong> (outcome); hasil itu memberi <strong>manfaat</strong> (benefit) bagi organisasi. Cara pandang ini mengingatkan bahwa bangunan selesai belum tentu berarti proyek berhasil.</p>
+<figure>
+<svg viewBox="0 0 680 230" role="img" aria-label="Hubungan strategi organisasi, portofolio, program, proyek, keluaran, hasil, dan manfaat menurut konsep ISO 21500."><rect x="0" y="0" width="680" height="230" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><rect x="12" y="50" width="100" height="86" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.5"/><text x="62" y="84" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle">Strategi</text><text x="62" y="120" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">organisasi</text><path d="M112 93 L124 93" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="124" y="50" width="100" height="86" rx="3" fill="#E8EEF9" stroke="#141922" stroke-width="1.5"/><text x="174" y="84" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle">Portofolio</text><text x="174" y="120" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">pilih &amp; prioritaskan</text><path d="M224 93 L236 93" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="236" y="50" width="100" height="86" rx="3" fill="#E8EEF9" stroke="#141922" stroke-width="1.5"/><text x="286" y="75" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle">Program /</text><text x="286" y="93" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle">proyek</text><text x="286" y="120" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">kerjakan</text><path d="M336 93 L348 93" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="348" y="50" width="100" height="86" rx="3" fill="#FBE3D0" stroke="#141922" stroke-width="1.5"/><text x="398" y="84" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle">Keluaran</text><text x="398" y="120" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">gedung jadi</text><path d="M448 93 L460 93" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="460" y="50" width="100" height="86" rx="3" fill="#FBE3D0" stroke="#141922" stroke-width="1.5"/><text x="510" y="84" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle">Hasil</text><text x="510" y="120" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">gedung dipakai</text><path d="M560 93 L572 93" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="572" y="50" width="100" height="86" rx="3" fill="#DCF1E3" stroke="#141922" stroke-width="1.5"/><text x="622" y="84" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle">Manfaat</text><text x="622" y="120" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">nilai bagi pemilik</text><path d="M612 150 Q612 200 340 200 Q62 200 62 150" fill="none" stroke="#E07A2F" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#aho)"/><text x="340" y="222" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">Manfaat yang tercapai menjadi masukan untuk strategi berikutnya</text><text x="340" y="32" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="700" fill="#141922" text-anchor="middle">PROYEK BUKAN TUJUAN AKHIR, TETAPI ALAT MENCAPAI MANFAAT</text></svg>
+<figcaption>Contoh: strategi yayasan menambah daya tampung siswa → portofolio memilih proyek sekolah baru → proyek menyerahkan gedung (keluaran) → gedung dipakai (hasil) → lebih banyak siswa terlayani (manfaat).</figcaption></figure>
+<p>Tiga istilah lain yang perlu dikenal:</p>
+<ul>
+<li><strong>Proyek</strong>: usaha sementara untuk mencapai satu atau lebih tujuan yang ditetapkan.</li>
+<li><strong>Program</strong>: kumpulan proyek dan kegiatan terkait yang dikelola terkoordinasi untuk manfaat yang tidak bisa dicapai jika dikelola sendiri-sendiri, misalnya program pembangunan 20 puskesmas.</li>
+<li><strong>Portofolio</strong>: kumpulan proyek dan program yang dipilih dan diprioritaskan organisasi sesuai strategi dan dana yang ada.</li>
+</ul>
+
+<h2>Isi ISO 21502:2020</h2>
+<p>ISO 21502 tebalnya 52 halaman dan tersusun dalam empat bagian besar. Klausul 4 membahas konsep (konteks, tata kelola, siklus hidup, organisasi dan peran, kompetensi). Klausul 5 membahas prasyarat sebelum organisasi memformalkan manajemen proyek. Klausul 6 berisi praktik terintegrasi dari pra-proyek sampai pasca proyek. Klausul 7 berisi praktik manajemen per bidang, dari perencanaan dan manfaat sampai pengadaan dan pelajaran.</p>
+<figure>
+<svg viewBox="0 0 680 320" role="img" aria-label="Susunan ISO 21502:2020: konsep, prasyarat, praktik terintegrasi dari pra-proyek sampai pasca proyek, dan praktik manajemen per bidang."><rect x="0" y="0" width="680" height="320" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><rect x="14" y="14" width="200" height="64" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.5"/><text x="114.0" y="36.449999999999996" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="middle">Klausul 4</text><text x="114.0" y="55.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">Konsep: konteks, tata kelola,</text><text x="114.0" y="70.35" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">siklus hidup, peran, kompetensi</text><rect x="14" y="90" width="200" height="64" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.5"/><text x="114.0" y="112.45" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="middle">Klausul 5</text><text x="114.0" y="131.4" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">Prasyarat sebelum</text><text x="114.0" y="146.35" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">manajemen proyek diformalkan</text><text x="440" y="30" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Klausul 6 · Praktik terintegrasi</text><rect x="232" y="42" width="68" height="56" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="266" y="63.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#141922" text-anchor="middle">Pra-</text><text x="266" y="77.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#141922" text-anchor="middle">proyek</text><path d="M300 70 L306 70" fill="none" stroke="#1F5FD1" stroke-width="1.2" marker-end="url(#ahb)"/><rect x="306" y="42" width="68" height="56" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="340" y="70.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#141922" text-anchor="middle">Memulai</text><path d="M374 70 L380 70" fill="none" stroke="#1F5FD1" stroke-width="1.2" marker-end="url(#ahb)"/><rect x="380" y="42" width="68" height="56" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="414" y="63.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#141922" text-anchor="middle">Awasi &amp;</text><text x="414" y="77.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#141922" text-anchor="middle">arahkan</text><path d="M448 70 L454 70" fill="none" stroke="#1F5FD1" stroke-width="1.2" marker-end="url(#ahb)"/><rect x="454" y="42" width="68" height="56" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="488" y="63.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#141922" text-anchor="middle">Kendali &amp;</text><text x="488" y="77.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#141922" text-anchor="middle">hantar</text><path d="M522 70 L528 70" fill="none" stroke="#1F5FD1" stroke-width="1.2" marker-end="url(#ahb)"/><rect x="528" y="42" width="68" height="56" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="562" y="70.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#141922" text-anchor="middle">Menutup</text><path d="M596 70 L602 70" fill="none" stroke="#1F5FD1" stroke-width="1.2" marker-end="url(#ahb)"/><rect x="602" y="42" width="68" height="56" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="636" y="63.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#141922" text-anchor="middle">Pasca</text><text x="636" y="77.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#141922" text-anchor="middle">proyek</text><text x="340" y="182" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Klausul 7 · Praktik manajemen per bidang (antara lain)</text><rect x="14" y="196" width="93.4" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="60.7" y="215" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Perencanaan</text><rect x="115.4" y="196" width="63.800000000000004" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="147.3" y="215" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Manfaat</text><rect x="187.20000000000002" y="196" width="63.800000000000004" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="219.10000000000002" y="215" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Lingkup</text><rect x="259.0" y="196" width="93.4" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="305.7" y="215" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Sumber daya</text><rect x="360.4" y="196" width="56.400000000000006" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="388.59999999999997" y="215" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Jadwal</text><rect x="424.79999999999995" y="196" width="49.0" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="449.29999999999995" y="215" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Biaya</text><rect x="481.79999999999995" y="196" width="56.400000000000006" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="509.99999999999994" y="215" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Risiko</text><rect x="546.1999999999999" y="196" width="34.2" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="563.3" y="215" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Isu</text><rect x="14" y="232" width="174.8" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="101.4" y="251" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Pengendalian perubahan</text><rect x="196.8" y="232" width="41.6" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="217.60000000000002" y="251" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Mutu</text><rect x="246.4" y="232" width="160.0" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="326.4" y="251" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Pemangku kepentingan</text><rect x="414.4" y="232" width="86.0" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="457.4" y="251" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Komunikasi</text><rect x="508.4" y="232" width="78.60000000000001" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="547.6999999999999" y="251" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Pelaporan</text><rect x="14" y="268" width="152.6" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="90.3" y="287" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Informasi &amp; dokumen</text><rect x="174.6" y="268" width="78.60000000000001" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="213.9" y="287" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Pengadaan</text><rect x="261.2" y="268" width="78.60000000000001" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="300.5" y="287" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle">Pelajaran</text></svg>
+<figcaption>Ringkasan susunan bab ISO 21502:2020 dengan istilah Indonesia kami. Praktik di klausul 7 dipakai sesuai kebutuhan proyek, bukan berurutan.</figcaption></figure>
+<p>Beberapa hal yang menonjol dibanding PMBOK edisi 6:</p>
+<ul>
+<li><strong>Peran organisasi sponsor diatur jelas</strong>: sponsor proyek, dewan proyek, penjaminan proyek, manajer proyek, kantor proyek, dan pemimpin paket kerja.</li>
+<li><strong>Pra-proyek dan pasca proyek</strong> masuk cakupan, termasuk pembenaran awal proyek dan evaluasi manfaat setelah serah terima.</li>
+<li><strong>Manajemen manfaat dan perubahan organisasi</strong> menjadi praktik tersendiri, bukan tambahan.</li>
+</ul>
+
+<h2>Standar pendukung yang berguna untuk konstruksi</h2>
+<div class="tw"><table>
+<thead><tr><th>Standar</th><th>Isi</th><th>Dipakai untuk</th></tr></thead>
+<tbody>
+<tr><td>ISO 21505:2017</td><td>Panduan tata kelola proyek, program, dan portofolio</td><td>Menentukan siapa memutuskan apa, dan bagaimana proyek dilaporkan ke pemilik</td></tr>
+<tr><td>ISO 21511:2018</td><td>Struktur rincian kerja (WBS) untuk proyek dan program</td><td>Menyusun WBS yang konsisten untuk RAB, jadwal, dan pelaporan (sedang direvisi)</td></tr>
+<tr><td>ISO 21508:2026</td><td>Earned value management, edisi kedua</td><td>Mengukur kinerja jadwal dan biaya dengan PV, EV, AC, SPI, CPI</td></tr>
+<tr><td>ISO 21512:2024</td><td>Panduan penerapan earned value</td><td>Langkah menerapkan EVM di organisasi</td></tr>
+<tr><td>ISO 21506:2024</td><td>Kosakata</td><td>Menyamakan istilah dalam kontrak dan laporan</td></tr>
+<tr><td>ISO 21513:2026</td><td>Evaluasi pasca proyek dan pasca program</td><td>Menilai manfaat dan pelajaran setelah serah terima</td></tr>
+</tbody></table></div>
+<p>Komite ISO/TC 258 juga sedang menyiapkan standar baru, antara lain persyaratan organisasi (ISO 21514), kerangka kompetensi profesional (ISO 21515), dan estimasi biaya (ISO 21516), serta revisi ISO 21500 dan ISO 21502.</p>
+
+<h2>ISO 21500, PMBOK, dan SKKNI: kapan memakai yang mana</h2>
+<div class="tw"><table>
+<thead><tr><th></th><th>Seri ISO 21500</th><th>PMBOK Guide</th><th>SKKNI Manajemen Proyek</th></tr></thead>
+<tbody>
+<tr><td>Penyusun</td><td>Badan standar banyak negara (ISO)</td><td>Asosiasi profesi (PMI)</td><td>Kementerian Ketenagakerjaan bersama komite standar</td></tr>
+<tr><td>Sifat</td><td>Panduan, ringkas</td><td>Panduan, rinci</td><td>Standar kompetensi kerja</td></tr>
+<tr><td>Dipakai untuk</td><td>Kerangka organisasi, tata kelola, kontrak internasional</td><td>Istilah, alat, teknik, sertifikasi PMP</td><td>Pelatihan dan uji kompetensi tenaga kerja konstruksi</td></tr>
+<tr><td>Sertifikasi</td><td>Tidak untuk sertifikasi badan usaha</td><td>Sertifikasi perorangan PMP, CAPM</td><td>Sertifikat kompetensi lewat LSP berlisensi BNSP</td></tr>
+</tbody></table></div>
+<p>Saran kami: kuasai SKKNI dan peraturan sebagai dasar kerja di Indonesia, lalu pakai ISO 21502 untuk menata tata kelola dan peran, dan <a href="/belajar/mengenal-pmbok/">PMBOK</a> untuk alat dan teknik yang lebih rinci.</p>
+
+<h2>Tanya jawab</h2>
+<h3>Apa itu ISO 21500?</h3>
+<p>ISO 21500 adalah seri standar internasional untuk manajemen proyek, program, dan portofolio. ISO 21500:2021 sendiri berisi konteks dan konsep, sedangkan panduan praktis manajemen proyek ada di ISO 21502:2020.</p>
+<h3>Apakah ISO 21500:2012 masih berlaku?</h3>
+<p>Tidak. ISO 21500:2012 sudah diganti. Isinya kini dipecah menjadi ISO 21500:2021 (konteks dan konsep) dan ISO 21502:2020 (panduan manajemen proyek).</p>
+<h3>Apakah perusahaan bisa disertifikasi ISO 21500?</h3>
+<p>Tidak seperti ISO 9001, ISO 21500 dan ISO 21502 adalah standar panduan, bukan persyaratan, sehingga tidak dirancang untuk sertifikasi badan usaha. Komite ISO sedang menyiapkan standar persyaratan organisasi (ISO 21514).</p>
+<h3>Apa beda ISO 21502 dan PMBOK?</h3>
+<p>ISO 21502 adalah standar internasional hasil konsensus banyak negara yang ringkas dan menekankan tata kelola serta manfaat. PMBOK diterbitkan asosiasi profesi PMI, lebih rinci, dan menjadi dasar sertifikasi PMP.</p>
+<h3>Standar ISO apa untuk WBS dan earned value?</h3>
+<p>ISO 21511:2018 untuk struktur rincian kerja (WBS), ISO 21508:2026 untuk earned value management, dan ISO 21512:2024 untuk panduan penerapan earned value.</p>
+<section class="yt-videos" aria-label="Video tutorial">
+<h2>Video tutorial</h2>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/-oPjS8T-oGo" title="Hubungkan Jadwal MS Project ke Model BIM lewat WBS" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Hubungkan Jadwal MS Project ke Model BIM lewat WBS · <a href="https://www.youtube.com/watch?v=-oPjS8T-oGo" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/RpZ3YQtP3_c" title="Biaya Rencana vs Realisasi &amp; CPI per WBS (Kolab)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Biaya Rencana vs Realisasi &amp; CPI per WBS (Kolab) · <a href="https://www.youtube.com/watch?v=RpZ3YQtP3_c" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+</section>
+<aside class="octo"><h2>Konten Octonaut terkait</h2><ul><li><span class="k">Artikel</span><a href="/belajar/apa-itu-manajemen-proyek/">Apa itu manajemen proyek: pengertian menurut PMBOK, ISO 21502, PRINCE2, tujuan, dan kriteria sukses</a></li><li><span class="k">Artikel</span><a href="/belajar/mengenal-pmbok/">Mengenal PMBOK Guide: edisi 6, 7, dan 8, prinsip, domain, dan kaitannya dengan SKKNI</a></li><li><span class="k">Artikel</span><a href="/belajar/ruang-lingkup-proyek-dan-wbs/">Ruang lingkup proyek dan WBS: persyaratan, definisi, verifikasi, dan kendali perubahan</a></li><li><span class="k">Artikel</span><a href="/belajar/kurva-s-dan-progres-proyek/">Kurva S proyek: pengertian, cara membuat, dan contoh perhitungan</a></li><li><span class="k">Aplikasi</span><a href="https://kolab.octonaut.id/">Kolab</a></li><li><span class="k">Modul</span><a href="/project-manajemen/">Project manajemen: 15 unit SKKNI Manajemen Proyek</a></li></ul></aside>
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul>
+<li><a href="https://www.iso.org/standard/75704.html">ISO 21500:2021 Context and concepts</a>, ISO. Ruang lingkup, tebal 12 halaman, dan rujukan ke ISO 21502–21505.</li>
+<li><a href="https://www.iso.org/standard/74947.html">ISO 21502:2020 Guidance on project management</a>, ISO. Ruang lingkup dan tebal 52 halaman.</li>
+<li><a href="https://committee.iso.org/sites/tc258/home/projects.html">Published standards and ISO deliverables</a>, ISO/TC 258. Daftar standar terbit dan yang sedang disusun.</li>
+<li><a href="https://www.iso.org/news/ref2645.html">Improving project management</a>, ISO News (2021). Peluncuran ISO 21500:2021 dan ISO 21502:2020.</li>
+<li><a href="https://www.din.de/de/mitwirken/normenausschuesse/nqsz/veroeffentlichungen/wdc-beuth:din21:334145134/toc-3233385/download">Daftar isi ISO 21502:2020</a>, DIN. Susunan klausul 4 sampai 7.</li>
+<li><a href="https://www.boutique.afnor.org/en-gb/standard/iso-215002021/project-programme-and-portfolio-management-context-and-concepts/xs137196/241081">ISO 21500:2021</a>, AFNOR. ISO 21500:2012 sebagai standar yang digantikan.</li>
+</ul>
+</section>
+<nav class="series-nav" aria-label="Seri artikel project manajemen">
+<a href="/belajar/mengenal-pmbok/"><span>← Sebelumnya</span><b>Mengenal PMBOK Guide: edisi 6, 7, dan 8, prinsip, domain, dan kaitannya dengan SKKNI</b></a>
+<a class="next" href="/belajar/peraturan-manajemen-proyek-konstruksi/"><span>Berikutnya →</span><b>Peraturan perundang-undangan dalam manajemen proyek konstruksi: inventarisasi dan penerapannya</b></a>
+</nav>
+<div class="more"><a class="fill" href="/project-manajemen/">Modul Project manajemen</a><a href="/belajar/">Semua artikel</a><a href="/bim-academy/">BIM Academy</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a href="https://kolab.octonaut.id/">Kolab</a>
+<a href="https://gudang.octonaut.id/">Gudang</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk kewajiban hukum dan kontrak, pakai dokumen resmi yang berlaku.</span></div>
+</footer>
+
+</div>
+</body>
+</html>

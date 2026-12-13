@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Biaya proyek konstruksi: estimasi RAB, earned value SPI CPI, evaluasi · Octonaut</title>
+<meta name="description" content="Unit 006 SKKNI Manajemen Proyek: tingkat estimasi biaya, struktur RAB dan AHSP, cadangan risiko, pengendalian biaya dengan earned value (PV, EV, AC, SPI, CPI, EAC), dan evaluasi biaya di akhir proyek.">
+<link rel="canonical" href="https://octonaut.id/belajar/biaya-proyek-estimasi-dan-pengendalian/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/biaya-proyek-estimasi-dan-pengendalian/">
+<meta property="og:title" content="Biaya proyek konstruksi: estimasi RAB, earned value SPI CPI, evaluasi · Octonaut">
+<meta property="og:description" content="Unit 006 SKKNI Manajemen Proyek: tingkat estimasi biaya, struktur RAB dan AHSP, cadangan risiko, pengendalian biaya dengan earned value (PV, EV, AC, SPI, CPI, EAC), dan evaluasi biaya di akhir proyek.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Biaya proyek: estimasi, pengendalian dengan earned value, dan evaluasi biaya", "description": "Unit 006 SKKNI Manajemen Proyek: tingkat estimasi biaya, struktur RAB dan AHSP, cadangan risiko, pengendalian biaya dengan earned value (PV, EV, AC, SPI, CPI, EAC), dan evaluasi biaya di akhir proyek.", "inLanguage": "id-ID", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/"}, "mainEntityOfPage": "https://octonaut.id/belajar/biaya-proyek-estimasi-dan-pengendalian/", "image": "https://octonaut.id/og.jpg", "isPartOf": {"@type": "Course", "@id": "https://octonaut.id/project-manajemen/#course", "name": "Project manajemen: belajar manajemen proyek sesuai SKKNI"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Apa itu earned value?", "acceptedAnswer": {"@type": "Answer", "text": "Nilai anggaran dari pekerjaan yang benar-benar sudah selesai. EV dibandingkan dengan nilai rencana (PV) untuk menilai jadwal dan dengan biaya aktual (AC) untuk menilai efisiensi biaya."}}, {"@type": "Question", "name": "Bagaimana rumus CPI dan SPI?", "acceptedAnswer": {"@type": "Answer", "text": "CPI = EV ÷ AC dan SPI = EV ÷ PV. Nilai di bawah 1 berarti boros (CPI) atau terlambat (SPI)."}}, {"@type": "Question", "name": "Apa beda contingency dan cadangan manajemen?", "acceptedAnswer": {"@type": "Answer", "text": "Contingency adalah cadangan untuk risiko yang sudah diidentifikasi dan menjadi bagian baseline biaya. Cadangan manajemen untuk hal yang tidak terduga dan dipegang pemilik atau manajemen, di luar baseline."}}, {"@type": "Question", "name": "Pedoman AHSP yang berlaku sekarang apa?", "acceptedAnswer": {"@type": "Answer", "text": "Untuk bidang pekerjaan umum, pedoman perkiraan biaya adalah Permen PUPR No. 8 Tahun 2023 yang menggantikan Permen PUPR No. 1 Tahun 2022, beserta surat edaran Dirjen Bina Konstruksi tentang tata cara penyusunannya."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Project manajemen", "item": "https://octonaut.id/project-manajemen/"}, {"@type": "ListItem", "position": 3, "name": "Biaya proyek: estimasi, pengendalian dengan earned value, dan evaluasi biaya", "item": "https://octonaut.id/belajar/biaya-proyek-estimasi-dan-pengendalian/"}]}]}</script>
+<style>
+.unitbox{border:1.5px solid var(--ink);background:var(--paper);padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.unitbox .k{font-family:var(--mono);font-size:12.5px;color:var(--muted);text-transform:uppercase}
+.unitbox b{font-family:var(--display);font-size:22px;font-weight:600;line-height:1.15}
+.unitbox p{font-size:15.5px;color:var(--muted)}
+.octo{border:1.5px solid var(--ink);background:var(--paper);padding:18px 20px}
+.octo h2{margin-top:0}
+.octo ul{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-direction:column;gap:8px}
+.octo li{display:flex;gap:10px;align-items:baseline;font-size:16px;line-height:1.45}
+.octo .k{flex:none;width:72px;font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.series-nav a{border:1px solid var(--rule);background:var(--paper);padding:12px 14px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:2px}
+.series-nav a span{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav a b{font-weight:600;font-size:15.5px;line-height:1.35}
+.series-nav a.next{text-align:right}
+@media (max-width:760px){.series-nav{grid-template-columns:1fr}}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/belajar/" aria-current="page">Belajar</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/project-manajemen/">Project manajemen</a> / Artikel</div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">SKKNI MANAJEMEN PROYEK · UNIT 006</span>
+<h1>Biaya proyek: estimasi, pengendalian dengan earned value, dan evaluasi biaya</h1>
+<p class="lede">Anggaran proyek jarang habis karena satu keputusan besar. Biasanya ia bocor sedikit demi sedikit tanpa ada yang menyadari sampai terlambat. Artikel ini membahas unit 006 SKKNI Manajemen Proyek: menyusun estimasi, mengendalikan, dan mengevaluasi biaya.</p>
+<div class="meta"><span>Diperbarui 13 Desember 2026</span><span>Unit SKKNI N.71MPK00.006.1</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+<div class="note"><strong>Ringkasnya:</strong> unit 006 punya tiga elemen: <strong>menyusun estimasi</strong>, <strong>mengendalikan</strong>, dan <strong>mengevaluasi</strong> biaya proyek. Estimasi makin akurat seiring desain makin rinci; RAB disusun dari volume × harga satuan (AHSP) ditambah biaya SMKK, overhead, dan keuntungan. Kendalikan dengan earned value: bandingkan nilai rencana (PV), nilai hasil kerja (EV), dan biaya aktual (AC) per WBS setiap periode.</div>
+
+<h2>Menyusun estimasi biaya</h2>
+<p>Estimasi bukan satu angka yang dibuat sekali. Ia berkembang dari perkiraan kasar per meter persegi saat studi kelayakan sampai RAB rinci saat desain selesai.</p>
+<figure>
+<svg viewBox="0 0 680 270" role="img" aria-label="Tingkat estimasi biaya dari perkiraan kasar per meter persegi sampai biaya kontrak; makin rinci data desain, makin sempit rentang ketidakpastian."><rect x="0" y="0" width="680" height="270" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><rect x="12" y="60.0" width="122" height="150" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.5"/><text x="73" y="128" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Perkiraan kasar</text><text x="73" y="146" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">harga per m²</text><text x="73" y="236" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="600" fill="#1F5FD1" text-anchor="middle">studi kelayakan</text><path d="M134 135 L146 135" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="146" y="72.0" width="122" height="126" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.5"/><text x="207" y="128" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Estimasi konsep</text><text x="207" y="146" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">per elemen bangunan</text><text x="207" y="236" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="600" fill="#1F5FD1" text-anchor="middle">desain awal</text><path d="M268 135 L280 135" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="280" y="84.0" width="122" height="102" rx="3" fill="#E8EEF9" stroke="#141922" stroke-width="1.5"/><text x="341" y="128" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">RAB rinci</text><text x="341" y="146" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">volume × AHSP</text><text x="341" y="236" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="600" fill="#1F5FD1" text-anchor="middle">desain detail</text><path d="M402 135 L414 135" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="414" y="96.0" width="122" height="78" rx="3" fill="#E8EEF9" stroke="#141922" stroke-width="1.5"/><text x="475" y="128" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">HPS / penawaran</text><text x="475" y="146" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">+ SMKK, overhead</text><text x="475" y="236" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="600" fill="#1F5FD1" text-anchor="middle">tender</text><path d="M536 135 L548 135" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="548" y="108.0" width="122" height="54" rx="3" fill="#FBE3D0" stroke="#141922" stroke-width="1.5"/><text x="609" y="128" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Nilai kontrak</text><text x="609" y="146" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">baseline biaya</text><text x="609" y="236" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="600" fill="#1F5FD1" text-anchor="middle">pelaksanaan</text><text x="340" y="22" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#141922" text-anchor="middle">RENTANG KETIDAKPASTIAN MENYEMPIT SEIRING DATA DESAIN BERTAMBAH</text><text x="340" y="262" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">Tinggi kotak menggambarkan lebar rentang perkiraan, bukan nilai biayanya</text></svg>
+<figcaption>Pola ini mirip klasifikasi estimasi AACE International (kelas 5 sampai kelas 1). Jangan memakai perkiraan per m² untuk menandatangani kontrak harga tetap.</figcaption></figure>
+<p>Struktur RAB proyek konstruksi pada umumnya:</p>
+<ul>
+<li><strong>Biaya langsung</strong>: volume pekerjaan × harga satuan. Harga satuan disusun dari analisis harga satuan pekerjaan (AHSP): koefisien bahan, upah, dan alat dikalikan harga dasar setempat. Untuk proyek bidang PU, pedomannya Permen PUPR No. 8 Tahun 2023 dan surat edaran turunannya.</li>
+<li><strong>Biaya penerapan SMKK</strong>: dihitung dari kebutuhan pengendalian keselamatan, bukan persentase asal-asalan.</li>
+<li><strong>Biaya tidak langsung dan keuntungan</strong>: overhead lapangan dan kantor, jaminan, asuransi, serta keuntungan.</li>
+<li><strong>Pajak</strong>: PPN sesuai ketentuan yang berlaku.</li>
+<li><strong>Cadangan</strong>: cadangan risiko (<em>contingency</em>) untuk risiko yang sudah diidentifikasi, terpisah dari cadangan manajemen untuk hal yang tidak terduga.</li>
+</ul>
+<p>Volume paling cepat dan konsisten diambil dari model BIM. Contohnya ada di <a href="/belajar/cara-menghitung-rab-rumah/">cara menghitung RAB rumah dari model</a> dan <a href="/belajar/contoh-rab-rumah-2-lantai/">contoh RAB rumah 2 lantai</a>.</p>
+
+<h2>Mengendalikan biaya dengan earned value</h2>
+<p>Membandingkan anggaran dengan pengeluaran saja menyesatkan. Pengeluaran yang lebih kecil dari anggaran bisa berarti hemat, tetapi bisa juga berarti pekerjaan tertinggal. <strong>Earned value management (EVM)</strong> memecahkan masalah ini dengan tiga angka:</p>
+<ul>
+<li><strong>PV (planned value)</strong>: nilai pekerjaan yang direncanakan selesai sampai hari ini.</li>
+<li><strong>EV (earned value)</strong>: nilai anggaran dari pekerjaan yang benar-benar selesai, yaitu progres fisik × anggaran.</li>
+<li><strong>AC (actual cost)</strong>: biaya yang benar-benar dikeluarkan untuk pekerjaan itu.</li>
+</ul>
+<figure>
+<svg viewBox="0 0 680 340" role="img" aria-label="Grafik earned value minggu ke-6 dari proyek 12 minggu dengan anggaran Rp400 juta: PV 160, EV 140, AC 150 juta rupiah."><rect x="0" y="0" width="680" height="340" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><path d="M70 280.0 L490 280.0" fill="none" stroke="#DEE2E7" stroke-width="0.8"/><text x="64" y="284.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="end">0</text><path d="M70 217.5 L490 217.5" fill="none" stroke="#DEE2E7" stroke-width="0.8"/><text x="64" y="221.5" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="end">100</text><path d="M70 155.0 L490 155.0" fill="none" stroke="#DEE2E7" stroke-width="0.8"/><text x="64" y="159.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="end">200</text><path d="M70 92.5 L490 92.5" fill="none" stroke="#DEE2E7" stroke-width="0.8"/><text x="64" y="96.5" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="end">300</text><path d="M70 30.0 L490 30.0" fill="none" stroke="#DEE2E7" stroke-width="0.8"/><text x="64" y="34.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="end">400</text><text x="70.0" y="296" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">0</text><text x="140.0" y="296" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">2</text><text x="210.0" y="296" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">4</text><text x="280.0" y="296" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">6</text><text x="350.0" y="296" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">8</text><text x="420.0" y="296" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">10</text><text x="490.0" y="296" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">12</text><path d="M70 30 L70 280 L490 280" fill="none" stroke="#141922" stroke-width="1.4"/><text x="280.0" y="314" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">minggu ke-</text><text x="70" y="20" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="start">Rp juta (kumulatif)</text><path d="M70.0 280.0 L105.0 273.8 L140.0 264.4 L175.0 251.9 L210.0 236.2 L245.0 211.2 L280.0 180.0 L315.0 145.6 L350.0 114.4 L385.0 86.2 L420.0 61.2 L455.0 42.5 L490.0 30.0" fill="none" stroke="#1F5FD1" stroke-width="2.4"/><path d="M70.0 280.0 L105.0 275.0 L140.0 267.5 L175.0 256.2 L210.0 241.2 L245.0 218.8 L280.0 192.5" fill="none" stroke="#1E8E5A" stroke-width="2.6"/><path d="M70.0 280.0 L105.0 274.4 L140.0 266.2 L175.0 254.4 L210.0 238.1 L245.0 214.4 L280.0 186.2" fill="none" stroke="#C2412D" stroke-width="2.4" stroke-dasharray="6 4"/><path d="M280.0 30 L280.0 280" fill="none" stroke="#4A5261" stroke-width="1" stroke-dasharray="3 3"/><text x="280.0" y="20" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="600" fill="#141922" text-anchor="middle">hari ini</text><circle cx="280.0" cy="180.0" r="4" fill="#1F5FD1" stroke="#1F5FD1" stroke-width="1.5"/><circle cx="280.0" cy="186.25" r="4" fill="#C2412D" stroke="#C2412D" stroke-width="1.5"/><circle cx="280.0" cy="192.5" r="4" fill="#1E8E5A" stroke="#1E8E5A" stroke-width="1.5"/><path d="M510 44 L532 44" fill="none" stroke="#1F5FD1" stroke-width="3"/><text x="540" y="48" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#141922" text-anchor="start">PV 160</text><text x="602" y="48" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="start">nilai rencana</text><path d="M510 70 L532 70" fill="none" stroke="#1E8E5A" stroke-width="3"/><text x="540" y="74" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#141922" text-anchor="start">EV 140</text><text x="602" y="74" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="start">nilai hasil kerja</text><path d="M510 96 L532 96" fill="none" stroke="#C2412D" stroke-width="3" stroke-dasharray="6 4"/><text x="540" y="100" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13" font-weight="700" fill="#141922" text-anchor="start">AC 150</text><text x="602" y="100" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="start">biaya aktual</text><text x="510" y="140" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#141922" text-anchor="start">SV = EV − PV</text><text x="668" y="140" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#C2412D" text-anchor="end">−20</text><text x="510" y="166" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#141922" text-anchor="start">CV = EV − AC</text><text x="668" y="166" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#C2412D" text-anchor="end">−10</text><text x="510" y="192" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#141922" text-anchor="start">SPI = EV ÷ PV</text><text x="668" y="192" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#141922" text-anchor="end">0,875</text><text x="510" y="218" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#141922" text-anchor="start">CPI = EV ÷ AC</text><text x="668" y="218" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#141922" text-anchor="end">0,933</text><text x="510" y="244" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#141922" text-anchor="start">EAC = BAC÷CPI</text><text x="668" y="244" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12.5" font-weight="700" fill="#C2412D" text-anchor="end">428,6</text><text x="510" y="286" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="700" fill="#C2412D" text-anchor="start">Lambat dan boros:</text><text x="510" y="302" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#141922" text-anchor="start">biaya akhir diperkirakan</text><text x="510" y="318" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#141922" text-anchor="start">naik ±Rp28,6 juta</text></svg>
+<figcaption>Angka perumpamaan. BAC (anggaran total) Rp400 juta. EAC = BAC ÷ CPI berasumsi efisiensi biaya sejauh ini berlanjut sampai akhir proyek.</figcaption></figure>
+<p>Lakukan perhitungan ini per WBS, bukan hanya total proyek, supaya terlihat pekerjaan mana yang boros. Standar internasionalnya adalah ISO 21508 (edisi 2026) dan panduan penerapannya ISO 21512:2024. Penjelasan langkah demi langkah ada di artikel <a href="/belajar/kurva-s-dan-progres-proyek/">kurva S proyek</a>.</p>
+<p>Tindakan pengendalian yang umum: tinjau ulang metode kerja pada paket yang CPI-nya rendah, negosiasi ulang harga material, kurangi pekerjaan ulang dengan inspeksi lebih awal, dan pastikan setiap pekerjaan tambah sudah punya perintah perubahan sebelum dikerjakan.</p>
+
+<h2>Mengevaluasi biaya</h2>
+<p>Di akhir tahap dan akhir proyek, bandingkan biaya akhir dengan baseline per WBS. Catat penyebab selisih: perubahan lingkup, kenaikan harga, produktivitas, atau risiko yang terjadi. Data ini menjadi harga satuan dan koefisien yang lebih realistis untuk penawaran berikutnya, dan menjadi bahan pelajaran proyek.</p>
+
+<div class="unitbox"><span class="k">Unit SKKNI Manajemen Proyek · N.71MPK00.006.1</span><b>Mengelola Biaya Proyek</b><p>Materi ringkas, latihan, rujukan, dan video unit ini ada di <a href="/project-manajemen/#unit-006">modul Project manajemen</a>. Acuan: Kepmenaker No. 281 Tahun 2026.</p></div>
+<h2>Tanya jawab</h2>
+<h3>Apa itu earned value?</h3>
+<p>Nilai anggaran dari pekerjaan yang benar-benar sudah selesai. EV dibandingkan dengan nilai rencana (PV) untuk menilai jadwal dan dengan biaya aktual (AC) untuk menilai efisiensi biaya.</p>
+<h3>Bagaimana rumus CPI dan SPI?</h3>
+<p>CPI = EV ÷ AC dan SPI = EV ÷ PV. Nilai di bawah 1 berarti boros (CPI) atau terlambat (SPI).</p>
+<h3>Apa beda contingency dan cadangan manajemen?</h3>
+<p>Contingency adalah cadangan untuk risiko yang sudah diidentifikasi dan menjadi bagian baseline biaya. Cadangan manajemen untuk hal yang tidak terduga dan dipegang pemilik atau manajemen, di luar baseline.</p>
+<h3>Pedoman AHSP yang berlaku sekarang apa?</h3>
+<p>Untuk bidang pekerjaan umum, pedoman perkiraan biaya adalah Permen PUPR No. 8 Tahun 2023 yang menggantikan Permen PUPR No. 1 Tahun 2022, beserta surat edaran Dirjen Bina Konstruksi tentang tata cara penyusunannya.</p>
+<section class="yt-videos" aria-label="Video tutorial">
+<h2>Video tutorial</h2>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/RpZ3YQtP3_c" title="Biaya Rencana vs Realisasi &amp; CPI per WBS (Kolab)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Biaya Rencana vs Realisasi &amp; CPI per WBS (Kolab) · <a href="https://www.youtube.com/watch?v=RpZ3YQtP3_c" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/EHMbz3tND3c" title="Rincian Biaya dari Denah: Volume × Harga Satuan" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Rincian Biaya dari Denah: Volume × Harga Satuan · <a href="https://www.youtube.com/watch?v=EHMbz3tND3c" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+</section>
+<aside class="octo"><h2>Konten Octonaut terkait</h2><ul><li><span class="k">Video</span><a href="https://www.youtube.com/watch?v=uAukB6i-DSs" target="_blank" rel="noopener">RAB Lengkap: Item Manual, Overhead &amp; PPN (Civil)</a></li><li><span class="k">Video</span><a href="https://www.youtube.com/watch?v=FnpXko6nTp4" target="_blank" rel="noopener">RAB Otomatis &amp; Indeks Kemahalan (IKK) di LiteBIM</a></li><li><span class="k">Video</span><a href="https://www.youtube.com/watch?v=q45R8jBgGGA" target="_blank" rel="noopener">Impor HSPK/SSH &amp; Unduh RAB Excel/PDF di LiteBIM</a></li><li><span class="k">Video</span><a href="https://www.youtube.com/watch?v=mdCVUmSWOZI" target="_blank" rel="noopener">Hitung SPI &amp; Kurva S Proyek Otomatis</a></li><li><span class="k">Artikel</span><a href="/belajar/cara-menghitung-rab-rumah/">Cara menghitung RAB rumah dari model BIM</a></li><li><span class="k">Artikel</span><a href="/belajar/contoh-rab-rumah-2-lantai/">Contoh RAB rumah 2 lantai 8 × 12 m, dari volume sampai rekap</a></li><li><span class="k">Artikel</span><a href="/belajar/harga-bangun-rumah-per-m2/">Harga bangun rumah per m² 2026: kisaran dan cara menghitung</a></li><li><span class="k">Artikel</span><a href="/belajar/kurva-s-dan-progres-proyek/">Kurva S proyek: pengertian, cara membuat, dan contoh perhitungan</a></li><li><span class="k">Artikel</span><a href="/belajar/keuangan-proyek-dan-arus-kas/">Keuangan proyek: arus kas, termin, uang muka, retensi, jaminan, dan evaluasi kinerja keuangan</a></li><li><span class="k">Aplikasi</span><a href="/kalkulator/">Kalkulator RAB</a></li><li><span class="k">Aplikasi</span><a href="https://litebim.octonaut.id/">LiteBIM</a></li><li><span class="k">Modul</span><a href="/project-manajemen/">Project manajemen: 15 unit SKKNI Manajemen Proyek</a></li></ul></aside>
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul>
+<li><a href="https://jdih.kemnaker.go.id/peraturan/detail/3106/keputusan-menteri-ketenagakerjaan-nomor-281-tahun-2026">Kepmenaker No. 281 Tahun 2026</a>, elemen kompetensi unit 006.</li>
+<li><a href="https://peraturan.bpk.go.id/Details/216825/permen-pupr-no-1-tahun-2022">Permen PUPR No. 1 Tahun 2022</a>, JDIH BPK, dicabut dengan Permen PUPR No. 8 Tahun 2023 tentang Pedoman Penyusunan Perkiraan Biaya Pekerjaan Konstruksi.</li>
+<li><a href="https://committee.iso.org/sites/tc258/home/projects.html">ISO 21508:2026 dan ISO 21512:2024</a>, ISO/TC 258.</li>
+<li><a href="https://www2.cdc.gov/cdcup/library/practices_guides/cdc_up_earned_value_practices_guide.pdf">CDC Unified Process Practices Guide: Earned Value Management</a>. Rumus SV, CV, SPI, CPI.</li>
+<li>AACE International, Recommended Practice 18R-97 <em>Cost Estimate Classification System</em>. Kelas estimasi 5 sampai 1.</li>
+</ul>
+</section>
+<nav class="series-nav" aria-label="Seri artikel project manajemen">
+<a href="/belajar/jadwal-proyek-dan-jalur-kritis/"><span>← Sebelumnya</span><b>Jadwal proyek dan jalur kritis (CPM): merencanakan, memantau, dan mengendalikan jadwal</b></a>
+<a class="next" href="/belajar/mutu-proyek-konstruksi/"><span>Berikutnya →</span><b>Mutu proyek konstruksi: rencana mutu, inspeksi dan pengujian, NCR, dan evaluasi</b></a>
+</nav>
+<div class="more"><a class="fill" href="/project-manajemen/">Modul Project manajemen</a><a href="/belajar/">Semua artikel</a><a href="/bim-academy/">BIM Academy</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a href="https://kolab.octonaut.id/">Kolab</a>
+<a href="https://gudang.octonaut.id/">Gudang</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk kewajiban hukum dan kontrak, pakai dokumen resmi yang berlaku.</span></div>
+</footer>
+
+</div>
+</body>
+</html>

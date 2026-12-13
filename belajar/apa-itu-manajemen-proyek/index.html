@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apa itu manajemen proyek: pengertian, tujuan, dan kriteria sukses · Octonaut</title>
+<meta name="description" content="Pengertian proyek dan manajemen proyek menurut PMBOK, ISO 21502, PRINCE2, dan APM; tujuan manajemen proyek konstruksi dan cara mengukur keberhasilannya.">
+<link rel="canonical" href="https://octonaut.id/belajar/apa-itu-manajemen-proyek/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/apa-itu-manajemen-proyek/">
+<meta property="og:title" content="Apa itu manajemen proyek: pengertian, tujuan, dan kriteria sukses · Octonaut">
+<meta property="og:description" content="Pengertian proyek dan manajemen proyek menurut PMBOK, ISO 21502, PRINCE2, dan APM; tujuan manajemen proyek konstruksi dan cara mengukur keberhasilannya.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Apa itu manajemen proyek: pengertian menurut PMBOK, ISO 21502, PRINCE2, tujuan, dan kriteria sukses", "description": "Pengertian proyek dan manajemen proyek menurut PMBOK, ISO 21502, PRINCE2, dan APM; tujuan manajemen proyek konstruksi dan cara mengukur keberhasilannya.", "inLanguage": "id-ID", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/"}, "mainEntityOfPage": "https://octonaut.id/belajar/apa-itu-manajemen-proyek/", "image": "https://octonaut.id/og.jpg", "isPartOf": {"@type": "Course", "@id": "https://octonaut.id/project-manajemen/#course", "name": "Project manajemen: belajar manajemen proyek sesuai SKKNI"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Apa pengertian manajemen proyek secara singkat?", "acceptedAnswer": {"@type": "Answer", "text": "Manajemen proyek adalah penerapan pengetahuan, keterampilan, alat, dan teknik untuk mencapai tujuan proyek dalam batas waktu, biaya, lingkup, dan mutu yang disepakati."}}, {"@type": "Question", "name": "Apa beda proyek dan operasi?", "acceptedAnswer": {"@type": "Answer", "text": "Proyek bersifat sementara dan menghasilkan sesuatu yang unik, misalnya membangun gedung. Operasi berulang terus untuk menjalankan atau merawat yang sudah ada, misalnya pemeliharaan gedung."}}, {"@type": "Question", "name": "Apa tujuan utama manajemen proyek?", "acceptedAnswer": {"@type": "Answer", "text": "Menyerahkan hasil sesuai lingkup dan mutu, dalam waktu dan biaya yang disepakati, memberi manfaat bagi pemilik, dilakukan dengan aman dan berkelanjutan, serta dapat dipertanggungjawabkan."}}, {"@type": "Question", "name": "Apa itu segitiga besi proyek?", "acceptedAnswer": {"@type": "Answer", "text": "Segitiga besi adalah tiga batasan klasik proyek: waktu, biaya, dan lingkup atau mutu. Mengubah satu sisi biasanya memengaruhi sisi lain. Rujukan modern menambah manfaat, risiko, dan keberlanjutan."}}, {"@type": "Question", "name": "Standar manajemen proyek apa yang dipakai di Indonesia?", "acceptedAnswer": {"@type": "Answer", "text": "Untuk kompetensi tenaga kerja konstruksi, acuan nasionalnya adalah SKKNI Bidang Manajemen Proyek (Kepmenaker No. 281 Tahun 2026). Sebagai wawasan, praktisi juga memakai PMBOK Guide, seri ISO 21500, dan PRINCE2."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Project manajemen", "item": "https://octonaut.id/project-manajemen/"}, {"@type": "ListItem", "position": 3, "name": "Apa itu manajemen proyek: pengertian menurut PMBOK, ISO 21502, PRINCE2, tujuan, dan kriteria sukses", "item": "https://octonaut.id/belajar/apa-itu-manajemen-proyek/"}]}]}</script>
+<style>
+.unitbox{border:1.5px solid var(--ink);background:var(--paper);padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.unitbox .k{font-family:var(--mono);font-size:12.5px;color:var(--muted);text-transform:uppercase}
+.unitbox b{font-family:var(--display);font-size:22px;font-weight:600;line-height:1.15}
+.unitbox p{font-size:15.5px;color:var(--muted)}
+.octo{border:1.5px solid var(--ink);background:var(--paper);padding:18px 20px}
+.octo h2{margin-top:0}
+.octo ul{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-direction:column;gap:8px}
+.octo li{display:flex;gap:10px;align-items:baseline;font-size:16px;line-height:1.45}
+.octo .k{flex:none;width:72px;font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.series-nav a{border:1px solid var(--rule);background:var(--paper);padding:12px 14px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:2px}
+.series-nav a span{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav a b{font-weight:600;font-size:15.5px;line-height:1.35}
+.series-nav a.next{text-align:right}
+@media (max-width:760px){.series-nav{grid-template-columns:1fr}}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/belajar/" aria-current="page">Belajar</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/project-manajemen/">Project manajemen</a> / Artikel</div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">SERI PROJECT MANAJEMEN · PENGANTAR</span>
+<h1>Apa itu manajemen proyek: pengertian menurut PMBOK, ISO 21502, PRINCE2, tujuan, dan kriteria sukses</h1>
+<p class="lede">Apa yang membuat sebuah pekerjaan disebut proyek, apa yang sebenarnya dikelola dalam manajemen proyek, dan bagaimana tahu sebuah proyek berhasil. Dirangkum dari PMBOK, ISO 21502, PRINCE2, APM, dan SKKNI Manajemen Proyek, dengan contoh proyek konstruksi.</p>
+<div class="meta"><span>Diperbarui 13 Desember 2026</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+<div class="note"><strong>Ringkasnya:</strong> manajemen proyek adalah penerapan pengetahuan, keterampilan, alat, dan teknik untuk mencapai tujuan proyek dalam batas waktu, biaya, lingkup, dan mutu yang disepakati. Tujuan akhirnya bukan sekadar bangunan selesai, tetapi bangunan yang memberi manfaat kepada pemiliknya, dibangun dengan aman, dan dapat dipertanggungjawabkan.</div>
+
+<p>Membangun rumah dua lantai, merenovasi kantor, atau membangun gedung sekolah empat lantai sama-sama disebut proyek. Ukurannya berbeda, tetapi pertanyaannya sama: kapan selesai, berapa biayanya, apakah hasilnya sesuai, dan siapa yang mengambil keputusan kalau ada masalah. Manajemen proyek adalah cara terstruktur untuk menjawab pertanyaan itu sejak awal, bukan setelah masalah muncul.</p>
+
+<h2>Apa itu proyek</h2>
+<p>Semua rujukan utama sepakat pada dua ciri: proyek bersifat <strong>sementara</strong> (ada awal dan akhir) dan <strong>unik</strong> (hasilnya belum pernah ada persis sama). PMI, penyusun PMBOK, mendefinisikan proyek sebagai usaha sementara untuk menghasilkan produk, layanan, atau hasil yang unik. ISO 21502 menekankan bahwa proyek dijalankan untuk mencapai satu atau lebih tujuan yang sudah ditetapkan. PRINCE2 melihat proyek sebagai organisasi sementara yang dibentuk untuk menyerahkan produk sesuai <em>business case</em> yang disepakati.</p>
+<p>Dari ciri itu muncul ciri turunan yang terasa di lapangan: tim proyek dibentuk dari berbagai pihak (pemilik, perencana, pengawas, kontraktor, pemasok) yang belum tentu pernah bekerja bersama, sumber daya terbatas, dan ketidakpastian tinggi karena pekerjaan belum pernah dilakukan persis sama di lokasi itu.</p>
+<figure>
+<svg viewBox="0 0 680 300" role="img" aria-label="Perbandingan proyek dan operasi rutin: proyek punya awal dan akhir serta menghasilkan sesuatu yang baru; operasi berulang terus untuk menjalankan yang sudah ada."><rect x="0" y="0" width="680" height="300" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><text x="24" y="40" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="start">PROYEK</text><text x="24" y="60" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#4A5261" text-anchor="start">sementara · unik · menghasilkan perubahan</text><rect x="24" y="76" width="632" height="64" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="87.0" y="114" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Inisiasi</text><path d="M144 108 L156 108" fill="none" stroke="#1F5FD1" stroke-width="1.6" marker-end="url(#ah)"/><text x="215.0" y="114" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Perencanaan</text><path d="M274 108 L286 108" fill="none" stroke="#1F5FD1" stroke-width="1.6" marker-end="url(#ah)"/><text x="345.0" y="114" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Pelaksanaan</text><path d="M404 108 L416 108" fill="none" stroke="#1F5FD1" stroke-width="1.6" marker-end="url(#ah)"/><text x="475.0" y="114" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Serah terima</text><path d="M534 108 L546 108" fill="none" stroke="#1F5FD1" stroke-width="1.6" marker-end="url(#ah)"/><text x="598.0" y="114" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Selesai</text><path d="M24 70 L24 150" fill="none" stroke="#1F5FD1" stroke-width="2.5"/><path d="M656 70 L656 150" fill="none" stroke="#1F5FD1" stroke-width="2.5"/><text x="24" y="166" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#1F5FD1" text-anchor="start">mulai</text><text x="656" y="166" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#1F5FD1" text-anchor="end">akhir</text><text x="24" y="206" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="start">OPERASI</text><text x="24" y="226" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#4A5261" text-anchor="start">berulang · berkelanjutan · menjaga yang sudah ada</text><rect x="24" y="240" width="110" height="34" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.2"/><text x="79" y="262" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#141922" text-anchor="middle">Operasikan</text><path d="M134 257 L152 257" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="152" y="240" width="110" height="34" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.2"/><text x="207" y="262" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#141922" text-anchor="middle">Rawat</text><path d="M262 257 L280 257" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="280" y="240" width="110" height="34" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.2"/><text x="335" y="262" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#141922" text-anchor="middle">Perbaiki</text><path d="M390 257 L408 257" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="408" y="240" width="110" height="34" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.2"/><text x="463" y="262" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#141922" text-anchor="middle">Operasikan</text><path d="M518 257 L536 257" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="536" y="240" width="110" height="34" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.2"/><text x="591" y="262" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#141922" text-anchor="middle">Rawat</text><path d="M630 274 L630 288 L50 288 L50 276" fill="none" stroke="#4A5261" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#ah)"/></svg>
+<figcaption>Proyek punya titik mulai dan selesai dan menghasilkan sesuatu yang belum ada. Operasi rutin, misalnya merawat gedung yang sudah jadi, berulang tanpa titik akhir.</figcaption></figure>
+
+<h2>Pengertian manajemen proyek menurut beberapa rujukan</h2>
+<p>Kata-katanya berbeda, tetapi isinya saling melengkapi. Tabel berikut merangkum definisi dalam bahasa kami; untuk bunyi resminya, lihat dokumen aslinya di bagian sumber.</p>
+<div class="tw"><table>
+<thead><tr><th>Rujukan</th><th>Manajemen proyek adalah…</th><th>Penekanan</th></tr></thead>
+<tbody>
+<tr><td><strong>PMBOK Guide</strong> (PMI, Amerika Serikat)</td><td>Penerapan pengetahuan, keterampilan, alat, dan teknik pada kegiatan proyek untuk memenuhi persyaratan proyek.</td><td>Persyaratan dan nilai bagi pemangku kepentingan</td></tr>
+<tr><td><strong>ISO 21502:2020</strong> (standar internasional)</td><td>Penerapan metode, alat, teknik, dan kompetensi pada proyek, termasuk pengarahan dan pengawasan oleh organisasi sponsor.</td><td>Tata kelola, manfaat, berlaku untuk semua jenis proyek</td></tr>
+<tr><td><strong>PRINCE2 7</strong> (PeopleCert/Axelos, Inggris)</td><td>Perencanaan, pendelegasian, pemantauan, dan pengendalian semua aspek proyek, serta memotivasi orang yang terlibat, agar tujuan tercapai dalam target kinerja.</td><td>Business case, peran jelas, toleransi</td></tr>
+<tr><td><strong>APM Body of Knowledge</strong> (Association for Project Management, Inggris)</td><td>Penerapan proses, metode, keterampilan, pengetahuan, dan pengalaman untuk mencapai tujuan proyek tertentu.</td><td>Kriteria penerimaan dan batas yang disepakati</td></tr>
+<tr><td><strong>SKKNI Manajemen Proyek</strong> (Kepmenaker 281/2026)</td><td>Tujuan utamanya: manajemen proyek konstruksi yang adaptif, aman, terintegrasi, efektif, efisien, bermutu, dan akuntabel sesuai peraturan.</td><td>Konteks konstruksi Indonesia, keselamatan, peraturan</td></tr>
+</tbody></table></div>
+<p>Benang merahnya: manajemen proyek adalah <strong>kerja menyengaja</strong> (merencanakan, mengatur orang, memantau, mengoreksi) supaya tujuan proyek tercapai dalam batasan yang disepakati. Proyek tanpa manajemen tetap bisa selesai, tetapi hasilnya bergantung pada keberuntungan.</p>
+
+<h2>Apa tujuan manajemen proyek</h2>
+<p>Tujuan manajemen proyek bisa diringkas menjadi lima, dan kelimanya muncul dalam rujukan di atas:</p>
+<ol class="steps">
+<li><b>Hasil sesuai lingkup dan mutu.</b> Bangunan yang diserahkan sesuai gambar, spesifikasi, dan fungsi yang diminta pemilik.</li>
+<li><b>Dalam waktu dan biaya yang disepakati.</b> Jadwal dan anggaran menjadi garis dasar (<em>baseline</em>) yang dipantau, bukan sekadar perkiraan awal.</li>
+<li><b>Memberi manfaat bagi pemilik.</b> Rumah layak huni, ruko yang bisa disewakan, sekolah yang bisa dipakai belajar. Ini alasan proyek dibiayai.</li>
+<li><b>Aman dan berkelanjutan.</b> Tidak ada kecelakaan kerja, dampak lingkungan dikendalikan, dan bangunan bisa dirawat dengan wajar.</li>
+<li><b>Akuntabel.</b> Setiap keputusan, perubahan, dan pembayaran tercatat dan bisa dipertanggungjawabkan kepada pemilik, auditor, atau pemberi dana.</li>
+</ol>
+<figure>
+<svg viewBox="0 0 680 330" role="img" aria-label="Segitiga besi waktu, biaya, dan lingkup atau mutu berkembang menjadi tujuh target kinerja PRINCE2 7: manfaat, biaya, waktu, mutu, lingkup, risiko, dan keberlanjutan."><rect x="0" y="0" width="680" height="330" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><path d="M150 60 L262 250 L38 250 Z" fill="#E8EEF9" stroke="#141922" stroke-width="2"/><text x="150" y="52" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="15" font-weight="700" fill="#141922" text-anchor="middle">LINGKUP &amp; MUTU</text><text x="36" y="272" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="15" font-weight="700" fill="#141922" text-anchor="start">WAKTU</text><text x="264" y="272" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="15" font-weight="700" fill="#141922" text-anchor="end">BIAYA</text><text x="150" y="190.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#4A5261" text-anchor="middle">Segitiga besi</text><text x="150" y="208.2" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="400" fill="#4A5261" text-anchor="middle">(iron triangle)</text><text x="150" y="304" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#4A5261" text-anchor="middle">Ukuran klasik keberhasilan proyek</text><path d="M290 160 L350 160" fill="none" stroke="#141922" stroke-width="2" marker-end="url(#ah)"/><text x="500" y="40" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="middle">7 target kinerja PRINCE2 7</text><rect x="370" y="60" width="125" height="44" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.5"/><text x="432" y="88" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Manfaat</text><rect x="505" y="60" width="125" height="44" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="567" y="88" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Biaya</text><rect x="370" y="118" width="125" height="44" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="432" y="146" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Waktu</text><rect x="505" y="118" width="125" height="44" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="567" y="146" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Mutu</text><rect x="370" y="176" width="125" height="44" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="432" y="204" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Lingkup</text><rect x="505" y="176" width="125" height="44" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.5"/><text x="567" y="204" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Risiko</text><rect x="437" y="234" width="125" height="44" rx="3" fill="#DCF1E3" stroke="#1E8E5A" stroke-width="1.5"/><text x="499" y="262" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Keberlanjutan</text><text x="500" y="312" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13" font-weight="400" fill="#4A5261" text-anchor="middle">Manfaat dan keberlanjutan ikut diukur</text></svg>
+<figcaption>Waktu, biaya, dan lingkup/mutu tetap penting, tetapi rujukan modern menambah manfaat bagi pemilik, risiko, dan keberlanjutan. Warna biru: tiga sisi segitiga klasik.</figcaption></figure>
+<p>Dulu keberhasilan proyek diukur dengan <strong>segitiga besi</strong>: waktu, biaya, dan lingkup atau mutu. Ukuran ini masih dipakai, tetapi tidak cukup. PRINCE2 edisi 7 (2023) mengelola tujuh aspek kinerja: manfaat, biaya, waktu, mutu, lingkup, risiko, dan keberlanjutan. PMBOK edisi 8 (2025) juga menempatkan nilai, mutu, dan keberlanjutan sebagai prinsip.</p>
+
+<h2>Kriteria keberhasilan proyek</h2>
+<p>Ada dua hal yang sering tertukar. <strong>Kriteria sukses</strong> adalah ukuran yang dipakai untuk menilai, misalnya selesai 24 minggu dan biaya tidak melebihi Rp1,2 miliar. <strong>Faktor sukses</strong> adalah kondisi yang membuat kriteria itu tercapai, misalnya pemilik cepat memberi keputusan, gambar lengkap sebelum tender, atau pelaksana berpengalaman.</p>
+<p>Peneliti manajemen proyek juga membedakan <strong>keberhasilan manajemen proyek</strong> (proses berjalan baik: tepat waktu, biaya, mutu) dari <strong>keberhasilan produk</strong> (hasilnya bermanfaat bagi pemilik). Keduanya bisa berbeda. Proyek bisa selesai tepat waktu tetapi gedungnya sepi karena lokasinya salah; sebaliknya, proyek terlambat bisa menghasilkan bangunan yang sangat berguna.</p>
+<figure>
+<svg viewBox="0 0 680 370" role="img" aria-label="Lima tingkat keberhasilan proyek menurut Bannerman: proses, manajemen proyek, produk, bisnis, strategis, dari selama proyek sampai bertahun-tahun setelah bangunan dipakai."><rect x="0" y="0" width="680" height="370" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><rect x="40" y="266" width="200" height="40" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="52" y="292" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="start">1  Proses</text><text x="254" y="292" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#4A5261" text-anchor="start">Prosedur dijalankan dengan benar</text><rect x="80" y="220" width="200" height="40" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="92" y="246" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="start">2  Manajemen proyek</text><text x="294" y="246" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#4A5261" text-anchor="start">Tepat waktu, biaya, lingkup, mutu</text><rect x="120" y="174" width="200" height="40" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.5"/><text x="132" y="200" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="start">3  Produk</text><text x="334" y="200" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#4A5261" text-anchor="start">Bangunan berfungsi dan dipakai</text><rect x="160" y="128" width="200" height="40" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.5"/><text x="172" y="154" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="start">4  Bisnis</text><text x="374" y="154" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#4A5261" text-anchor="start">Pemilik mendapat manfaat finansial</text><rect x="200" y="82" width="200" height="40" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.5"/><text x="212" y="108" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="start">5  Strategis</text><text x="414" y="108" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#4A5261" text-anchor="start">Mendukung tujuan jangka panjang</text><path d="M30 326 L660 326" fill="none" stroke="#141922" stroke-width="1.5" marker-end="url(#ah)"/><text x="40" y="348" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#4A5261" text-anchor="start">selama proyek</text><text x="330" y="348" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">serah terima</text><text x="655" y="348" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="400" fill="#4A5261" text-anchor="end">bertahun-tahun setelahnya</text><rect x="14" y="14" width="206" height="26" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.2"/><text x="117" y="32" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#1F5FD1" text-anchor="middle">Keberhasilan manajemen proyek</text><rect x="228" y="14" width="206" height="26" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.2"/><text x="331" y="32" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#E07A2F" text-anchor="middle">Keberhasilan produk</text></svg>
+<figcaption>Makin tinggi tingkatnya, makin lama baru bisa dinilai. Proyek bisa sukses di tingkat 2 (tepat waktu dan biaya) tetapi gagal di tingkat 3 kalau bangunannya tidak dipakai, dan sebaliknya. Disusun dari Bannerman (2008) dan Baccarini (1999).</figcaption></figure>
+<p>Contoh kriteria sukses untuk proyek rumah dua lantai atau gedung kecil:</p>
+<div class="tw"><table>
+<thead><tr><th>Aspek</th><th>Contoh kriteria</th><th>Cara mengukur</th></tr></thead>
+<tbody>
+<tr><td>Waktu</td><td>Serah terima pertama paling lambat minggu ke-24</td><td>Kurva S, SPI ≥ 0,95 setiap bulan</td></tr>
+<tr><td>Biaya</td><td>Biaya akhir ≤ nilai kontrak + 5% cadangan</td><td>CPI, laporan biaya per WBS</td></tr>
+<tr><td>Mutu</td><td>Tidak ada cacat mayor saat serah terima</td><td>Daftar periksa inspeksi, hasil uji beton</td></tr>
+<tr><td>Keselamatan</td><td>Nihil kecelakaan dengan hari kerja hilang</td><td>Laporan K3 mingguan</td></tr>
+<tr><td>Pemangku kepentingan</td><td>Tidak ada keluhan tetangga yang tidak ditindaklanjuti</td><td>Register keluhan dan tindak lanjutnya</td></tr>
+<tr><td>Manfaat</td><td>Bangunan dihuni atau dipakai sesuai fungsi dalam 3 bulan</td><td>Evaluasi pasca huni</td></tr>
+</tbody></table></div>
+
+<h2>Bagaimana manajemen proyek dijalankan</h2>
+<p>Secara garis besar, pekerjaan manajemen proyek mengikuti siklus inisiasi, perencanaan, pelaksanaan, pemantauan dan pengendalian, serta penutupan. Pada proyek konstruksi, siklus ini bertemu tahap khas: perencanaan teknis, pengadaan atau tender, pelaksanaan fisik, serah terima pertama, masa pemeliharaan, dan serah terima akhir.</p>
+<figure>
+<svg viewBox="0 0 680 250" role="img" aria-label="Siklus manajemen proyek: inisiasi, perencanaan, pelaksanaan, penutupan, dengan pemantauan dan pengendalian yang berjalan sepanjang perencanaan dan pelaksanaan."><rect x="0" y="0" width="680" height="250" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><rect x="20" y="40" width="146" height="74" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.5"/><text x="93.0" y="67.1" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="19" font-weight="700" fill="#141922" text-anchor="middle">Inisiasi</text><text x="93.0" y="86.69999999999999" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">tujuan</text><text x="93.0" y="102.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">sponsor</text><path d="M166 77 L186 77" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="186" y="40" width="146" height="74" rx="3" fill="#E8EEF9" stroke="#141922" stroke-width="1.5"/><text x="259.0" y="67.1" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="19" font-weight="700" fill="#141922" text-anchor="middle">Perencanaan</text><text x="259.0" y="86.69999999999999" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">lingkup</text><text x="259.0" y="102.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">jadwal</text><path d="M332 77 L352 77" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="352" y="40" width="146" height="74" rx="3" fill="#E8EEF9" stroke="#141922" stroke-width="1.5"/><text x="425.0" y="67.1" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="19" font-weight="700" fill="#141922" text-anchor="middle">Pelaksanaan</text><text x="425.0" y="86.69999999999999" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">membangun</text><text x="425.0" y="102.3" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">mengadakan</text><path d="M498 77 L518 77" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="518" y="40" width="146" height="74" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.5"/><text x="591.0" y="74.9" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="19" font-weight="700" fill="#141922" text-anchor="middle">Penutupan</text><text x="591.0" y="94.5" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">serah terima, evaluasi</text><rect x="186" y="150" width="312" height="56" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.5"/><text x="342" y="174" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="middle">Pemantauan &amp; pengendalian</text><text x="342" y="194" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">bandingkan realisasi dengan rencana, koreksi</text><path d="M260 150 L260 118" fill="none" stroke="#E07A2F" stroke-width="1.6" marker-end="url(#aho)"/><path d="M424 118 L424 150" fill="none" stroke="#E07A2F" stroke-width="1.6" marker-end="url(#aho)"/><text x="342" y="236" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">Umpan balik: hasil pemantauan bisa mengubah rencana</text></svg>
+<figcaption>Lima kelompok proses ini lazim dipakai PMBOK edisi 6 dan ISO 21502. Pemantauan dan pengendalian tidak menunggu akhir proyek: ia berjalan terus selama perencanaan dan pelaksanaan.</figcaption></figure>
+<p>Di setiap tahap, manajer proyek mengurus bidang yang sama: lingkup, jadwal, biaya, mutu, risiko, sumber daya, pengadaan, kontrak, keuangan, pemangku kepentingan, keselamatan, dan lingkungan. Bidang-bidang inilah yang menjadi 15 unit kompetensi SKKNI Manajemen Proyek dan dibahas satu per satu dalam <a href="/project-manajemen/">modul Project manajemen</a>.</p>
+
+<h2>Manajemen proyek, manajemen konstruksi, dan BIM</h2>
+<p>Di Indonesia, istilah <strong>manajemen konstruksi (MK)</strong> sering dipakai untuk konsultan yang membantu pemilik mengelola proyek. Manajemen proyek adalah disiplinnya; MK adalah salah satu peran yang menjalankannya, sama seperti manajer proyek di pihak kontraktor. <a href="/bim-academy/">BIM</a> adalah cara mengelola informasi bangunan dalam model digital; ia membantu manajemen proyek, misalnya menghitung volume, menyusun jadwal 4D, dan mendeteksi benturan, tetapi tidak menggantikan keputusan manajemen.</p>
+
+<h2>Tanya jawab</h2>
+<h3>Apa pengertian manajemen proyek secara singkat?</h3>
+<p>Manajemen proyek adalah penerapan pengetahuan, keterampilan, alat, dan teknik untuk mencapai tujuan proyek dalam batas waktu, biaya, lingkup, dan mutu yang disepakati.</p>
+<h3>Apa beda proyek dan operasi?</h3>
+<p>Proyek bersifat sementara dan menghasilkan sesuatu yang unik, misalnya membangun gedung. Operasi berulang terus untuk menjalankan atau merawat yang sudah ada, misalnya pemeliharaan gedung.</p>
+<h3>Apa tujuan utama manajemen proyek?</h3>
+<p>Menyerahkan hasil sesuai lingkup dan mutu, dalam waktu dan biaya yang disepakati, memberi manfaat bagi pemilik, dilakukan dengan aman dan berkelanjutan, serta dapat dipertanggungjawabkan.</p>
+<h3>Apa itu segitiga besi proyek?</h3>
+<p>Segitiga besi adalah tiga batasan klasik proyek: waktu, biaya, dan lingkup atau mutu. Mengubah satu sisi biasanya memengaruhi sisi lain. Rujukan modern menambah manfaat, risiko, dan keberlanjutan.</p>
+<h3>Standar manajemen proyek apa yang dipakai di Indonesia?</h3>
+<p>Untuk kompetensi tenaga kerja konstruksi, acuan nasionalnya adalah SKKNI Bidang Manajemen Proyek (Kepmenaker No. 281 Tahun 2026). Sebagai wawasan, praktisi juga memakai PMBOK Guide, seri ISO 21500, dan PRINCE2.</p>
+<section class="yt-videos" aria-label="Video tutorial">
+<h2>Video tutorial</h2>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/jJ8iNyfWKKM" title="Kolab: Koordinasi Proyek BIM, Jadwal 4D &amp; Last Planner" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Kolab: Koordinasi Proyek BIM, Jadwal 4D &amp; Last Planner · <a href="https://www.youtube.com/watch?v=jJ8iNyfWKKM" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/Dj5ygResACs" title="Studi Kasus: Siklus Kendali Mingguan Gedung 4 Lantai" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Studi Kasus: Siklus Kendali Mingguan Gedung 4 Lantai · <a href="https://www.youtube.com/watch?v=Dj5ygResACs" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+</section>
+<aside class="octo"><h2>Konten Octonaut terkait</h2><ul><li><span class="k">Artikel</span><a href="/belajar/kurva-s-dan-progres-proyek/">Kurva S proyek: pengertian, cara membuat, dan contoh perhitungan</a></li><li><span class="k">Artikel</span><a href="/belajar/jadwal-4d-dan-last-planner/">Jadwal 4D BIM dan Last Planner: dari time schedule MS Project ke model</a></li><li><span class="k">Artikel</span><a href="/belajar/harga-bangun-rumah-per-m2/">Harga bangun rumah per m² 2026: kisaran dan cara menghitung</a></li><li><span class="k">Aplikasi</span><a href="https://kolab.octonaut.id/">Kolab</a></li><li><span class="k">Aplikasi</span><a href="/kalkulator/">Kalkulator RAB</a></li><li><span class="k">Modul</span><a href="/project-manajemen/">Project manajemen: 15 unit SKKNI Manajemen Proyek</a></li></ul></aside>
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul>
+<li><a href="https://pmi.org/about/what-is-a-project">What is a project?</a>, Project Management Institute. Definisi proyek.</li>
+<li><a href="https://www.pmi.org/standards/pmbok">PMBOK® Guide – Eighth Edition</a>, PMI (November 2025). Enam prinsip dan tujuh domain kinerja.</li>
+<li><a href="https://www.iso.org/standard/74947.html">ISO 21502:2020 Guidance on project management</a>, ISO. Ruang lingkup standar; definisi proyek dikutip dari <a href="https://blog.ansi.org/iso-21502-2020-project-management-guidance/">ANSI Blog</a>.</li>
+<li><a href="https://www.peoplecert.org/news-and-announcements/2023/Prince2-7-new-chapter">PRINCE2 7: a new chapter in a well-told story</a>, PeopleCert (2023). Keberlanjutan sebagai target kinerja ketujuh.</li>
+<li><a href="https://www.apm.org.uk/resources/what-is-project-management/">What is project management?</a>, Association for Project Management. Definisi APM Body of Knowledge edisi 8.</li>
+<li><a href="https://jdih.kemnaker.go.id/peraturan/detail/3106/keputusan-menteri-ketenagakerjaan-nomor-281-tahun-2026">Keputusan Menteri Ketenagakerjaan Nomor 281 Tahun 2026</a> tentang SKKNI Bidang Manajemen Proyek, JDIH Kemnaker.</li>
+<li><a href="https://www.pmi.org/learning/library/project-success-logical-framework-5309">Baccarini, D. (1999), The logical framework method for defining project success</a>, Project Management Journal.</li>
+<li><a href="https://www.pmi.org/learning/library/defining-project-success-multilevel-framework-7096">Bannerman, P. L. (2008), Defining project success: a multilevel framework</a>, PMI Research Conference.</li>
+</ul>
+</section>
+<nav class="series-nav" aria-label="Seri artikel project manajemen">
+<a href="/project-manajemen/"><span>← Modul</span><b>Project manajemen: 15 unit SKKNI</b></a>
+<a class="next" href="/belajar/mengenal-pmbok/"><span>Berikutnya →</span><b>Mengenal PMBOK Guide: edisi 6, 7, dan 8, prinsip, domain, dan kaitannya dengan SKKNI</b></a>
+</nav>
+<div class="more"><a class="fill" href="/project-manajemen/">Modul Project manajemen</a><a href="/belajar/">Semua artikel</a><a href="/bim-academy/">BIM Academy</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a href="https://kolab.octonaut.id/">Kolab</a>
+<a href="https://gudang.octonaut.id/">Gudang</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk kewajiban hukum dan kontrak, pakai dokumen resmi yang berlaku.</span></div>
+</footer>
+
+</div>
+</body>
+</html>

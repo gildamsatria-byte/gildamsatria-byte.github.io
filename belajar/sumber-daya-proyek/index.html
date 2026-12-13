@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sumber daya proyek konstruksi: tenaga kerja, alat, material, histogram · Octonaut</title>
+<meta name="description" content="Unit 010 SKKNI Manajemen Proyek: merencanakan kebutuhan tenaga kerja, alat, dan material dari jadwal, perataan sumber daya dengan histogram, pengadaan dan alokasi, gudang, serta pemantauan produktivitas.">
+<link rel="canonical" href="https://octonaut.id/belajar/sumber-daya-proyek/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/sumber-daya-proyek/">
+<meta property="og:title" content="Sumber daya proyek konstruksi: tenaga kerja, alat, material, histogram · Octonaut">
+<meta property="og:description" content="Unit 010 SKKNI Manajemen Proyek: merencanakan kebutuhan tenaga kerja, alat, dan material dari jadwal, perataan sumber daya dengan histogram, pengadaan dan alokasi, gudang, serta pemantauan produktivitas.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Sumber daya proyek: merencanakan tenaga, alat, dan material, perataan sumber daya, dan pemantauan", "description": "Unit 010 SKKNI Manajemen Proyek: merencanakan kebutuhan tenaga kerja, alat, dan material dari jadwal, perataan sumber daya dengan histogram, pengadaan dan alokasi, gudang, serta pemantauan produktivitas.", "inLanguage": "id-ID", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/"}, "mainEntityOfPage": "https://octonaut.id/belajar/sumber-daya-proyek/", "image": "https://octonaut.id/og.jpg", "isPartOf": {"@type": "Course", "@id": "https://octonaut.id/project-manajemen/#course", "name": "Project manajemen: belajar manajemen proyek sesuai SKKNI"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Apa itu histogram sumber daya?", "acceptedAnswer": {"@type": "Answer", "text": "Grafik batang yang menunjukkan jumlah kebutuhan suatu sumber daya, misalnya tukang, per periode waktu. Dari histogram terlihat kapan kebutuhan memuncak."}}, {"@type": "Question", "name": "Apa beda resource leveling dan resource smoothing?", "acceptedAnswer": {"@type": "Answer", "text": "Leveling menggeser kegiatan agar kebutuhan tidak melebihi batas tersedia, dan bisa memperpanjang proyek. Smoothing hanya memakai float yang ada sehingga tanggal selesai proyek tidak berubah."}}, {"@type": "Question", "name": "Bagaimana menghitung kapan material harus dipesan?", "acceptedAnswer": {"@type": "Answer", "text": "Tanggal pesan = tanggal material dipakai − waktu tunggu pemasok (produksi dan pengiriman) − cadangan untuk pemeriksaan dan penyimpanan."}}, {"@type": "Question", "name": "Bagaimana memantau pemakaian material?", "acceptedAnswer": {"@type": "Answer", "text": "Catat material masuk dan keluar per WBS atau area, lakukan opname berkala, lalu bandingkan pemakaian aktual dengan kebutuhan teoretis dari volume dan koefisien."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Project manajemen", "item": "https://octonaut.id/project-manajemen/"}, {"@type": "ListItem", "position": 3, "name": "Sumber daya proyek: merencanakan tenaga, alat, dan material, perataan sumber daya, dan pemantauan", "item": "https://octonaut.id/belajar/sumber-daya-proyek/"}]}]}</script>
+<style>
+.unitbox{border:1.5px solid var(--ink);background:var(--paper);padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.unitbox .k{font-family:var(--mono);font-size:12.5px;color:var(--muted);text-transform:uppercase}
+.unitbox b{font-family:var(--display);font-size:22px;font-weight:600;line-height:1.15}
+.unitbox p{font-size:15.5px;color:var(--muted)}
+.octo{border:1.5px solid var(--ink);background:var(--paper);padding:18px 20px}
+.octo h2{margin-top:0}
+.octo ul{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-direction:column;gap:8px}
+.octo li{display:flex;gap:10px;align-items:baseline;font-size:16px;line-height:1.45}
+.octo .k{flex:none;width:72px;font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.series-nav a{border:1px solid var(--rule);background:var(--paper);padding:12px 14px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:2px}
+.series-nav a span{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav a b{font-weight:600;font-size:15.5px;line-height:1.35}
+.series-nav a.next{text-align:right}
+@media (max-width:760px){.series-nav{grid-template-columns:1fr}}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/belajar/" aria-current="page">Belajar</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/project-manajemen/">Project manajemen</a> / Artikel</div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">SKKNI MANAJEMEN PROYEK · UNIT 010</span>
+<h1>Sumber daya proyek: merencanakan tenaga, alat, dan material, perataan sumber daya, dan pemantauan</h1>
+<p class="lede">Jadwal yang bagus tidak berguna kalau tukang, alat, dan material tidak ada di tempat yang tepat pada waktu yang tepat. Artikel ini membahas unit 010 SKKNI Manajemen Proyek: merencanakan, mengadakan dan mengalokasikan, serta memantau sumber daya.</p>
+<div class="meta"><span>Diperbarui 13 Desember 2026</span><span>Unit SKKNI N.71MPK00.010.1</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+<div class="note"><strong>Ringkasnya:</strong> unit 010 punya tiga elemen: <strong>merencanakan kebutuhan</strong>, <strong>mengadakan dan mengalokasikan</strong>, serta <strong>memantau dan mengevaluasi</strong> sumber daya. Hitung kebutuhan tenaga, alat, dan material dari jadwal dan volume, ratakan puncak kebutuhan dengan memanfaatkan float, pesan material dengan memperhitungkan waktu tunggu, lalu pantau produktivitas dan stok setiap minggu.</div>
+
+<h2>Merencanakan kebutuhan</h2>
+<p>Sumber daya proyek konstruksi terdiri dari <strong>tenaga kerja</strong> (mandor, tukang, pekerja, tenaga ahli), <strong>alat</strong> (tower crane, concrete pump, molen, perancah, bekisting), dan <strong>material</strong>. Kebutuhannya dihitung dari dua sumber:</p>
+<ul>
+<li><strong>Volume dan koefisien</strong>: misalnya koefisien AHSP memberi jumlah tukang dan pekerja per satuan pekerjaan. Volume × koefisien = kebutuhan total.</li>
+<li><strong>Jadwal</strong>: kebutuhan total dibagi durasi kegiatan memberi kebutuhan per minggu, sehingga terlihat kapan puncaknya.</li>
+</ul>
+<p>Jumlahkan kebutuhan semua kegiatan per minggu menjadi <strong>histogram sumber daya</strong>. Histogram yang naik turun tajam berarti tukang didatangkan dan dipulangkan berkali-kali, yang mahal dan sulit diatur.</p>
+<figure>
+<svg viewBox="0 0 680 300" role="img" aria-label="Histogram kebutuhan tukang per minggu sebelum dan sesudah perataan sumber daya; total jam orang sama tetapi puncak turun dari 16 menjadi 11 orang."><rect x="0" y="0" width="680" height="300" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><text x="180.0" y="24" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Sebelum perataan</text><path d="M40 240.0 L320 240.0" fill="none" stroke="#DEE2E7" stroke-width="0.8"/><text x="34" y="244.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="end">0</text><path d="M40 190.0 L320 190.0" fill="none" stroke="#DEE2E7" stroke-width="0.8"/><text x="34" y="194.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="end">4</text><path d="M40 140.0 L320 140.0" fill="none" stroke="#DEE2E7" stroke-width="0.8"/><text x="34" y="144.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="end">8</text><path d="M40 90.0 L320 90.0" fill="none" stroke="#DEE2E7" stroke-width="0.8"/><text x="34" y="94.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="end">12</text><path d="M40 40.0 L320 40.0" fill="none" stroke="#DEE2E7" stroke-width="0.8"/><text x="34" y="44.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="end">16</text><rect x="42.0" y="190.0" width="19.333333333333332" height="50.0" rx="1" fill="#E07A2F" stroke="#E07A2F" stroke-width="1"/><text x="51.666666666666664" y="255" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">1</text><rect x="65.33333333333333" y="165.0" width="19.333333333333332" height="75.0" rx="1" fill="#E07A2F" stroke="#E07A2F" stroke-width="1"/><rect x="88.66666666666666" y="140.0" width="19.333333333333332" height="100.0" rx="1" fill="#E07A2F" stroke="#E07A2F" stroke-width="1"/><text x="98.33333333333333" y="255" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">3</text><rect x="112.0" y="65.0" width="19.333333333333332" height="175.0" rx="1" fill="#E07A2F" stroke="#E07A2F" stroke-width="1"/><rect x="135.33333333333331" y="40.0" width="19.333333333333332" height="200.0" rx="1" fill="#E07A2F" stroke="#E07A2F" stroke-width="1"/><text x="144.99999999999997" y="255" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">5</text><rect x="158.66666666666666" y="115.0" width="19.333333333333332" height="125.0" rx="1" fill="#E07A2F" stroke="#E07A2F" stroke-width="1"/><rect x="182.0" y="165.0" width="19.333333333333332" height="75.0" rx="1" fill="#E07A2F" stroke="#E07A2F" stroke-width="1"/><text x="191.66666666666666" y="255" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">7</text><rect x="205.33333333333331" y="90.0" width="19.333333333333332" height="150.0" rx="1" fill="#E07A2F" stroke="#E07A2F" stroke-width="1"/><rect x="228.66666666666666" y="65.0" width="19.333333333333332" height="175.0" rx="1" fill="#E07A2F" stroke="#E07A2F" stroke-width="1"/><text x="238.33333333333331" y="255" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">9</text><rect x="252.0" y="140.0" width="19.333333333333332" height="100.0" rx="1" fill="#E07A2F" stroke="#E07A2F" stroke-width="1"/><rect x="275.3333333333333" y="177.5" width="19.333333333333332" height="62.5" rx="1" fill="#E07A2F" stroke="#E07A2F" stroke-width="1"/><text x="285.0" y="255" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">11</text><rect x="298.66666666666663" y="202.5" width="19.333333333333332" height="37.5" rx="1" fill="#E07A2F" stroke="#E07A2F" stroke-width="1"/><path d="M40 102.5 L320 102.5" fill="none" stroke="#C2412D" stroke-width="1.4" stroke-dasharray="5 4"/><text x="180.0" y="276" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">puncak 16 orang · total 106 orang-minggu</text><text x="510.0" y="24" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Sesudah perataan</text><path d="M370 240.0 L650 240.0" fill="none" stroke="#DEE2E7" stroke-width="0.8"/><text x="364" y="244.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="end">0</text><path d="M370 190.0 L650 190.0" fill="none" stroke="#DEE2E7" stroke-width="0.8"/><text x="364" y="194.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="end">4</text><path d="M370 140.0 L650 140.0" fill="none" stroke="#DEE2E7" stroke-width="0.8"/><text x="364" y="144.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="end">8</text><path d="M370 90.0 L650 90.0" fill="none" stroke="#DEE2E7" stroke-width="0.8"/><text x="364" y="94.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="end">12</text><path d="M370 40.0 L650 40.0" fill="none" stroke="#DEE2E7" stroke-width="0.8"/><text x="364" y="44.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="end">16</text><rect x="372.0" y="190.0" width="19.333333333333332" height="50.0" rx="1" fill="#1F5FD1" stroke="#1F5FD1" stroke-width="1"/><text x="381.6666666666667" y="255" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">1</text><rect x="395.3333333333333" y="152.5" width="19.333333333333332" height="87.5" rx="1" fill="#1F5FD1" stroke="#1F5FD1" stroke-width="1"/><rect x="418.6666666666667" y="127.5" width="19.333333333333332" height="112.5" rx="1" fill="#1F5FD1" stroke="#1F5FD1" stroke-width="1"/><text x="428.33333333333337" y="255" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">3</text><rect x="442.0" y="102.5" width="19.333333333333332" height="137.5" rx="1" fill="#1F5FD1" stroke="#1F5FD1" stroke-width="1"/><rect x="465.3333333333333" y="102.5" width="19.333333333333332" height="137.5" rx="1" fill="#1F5FD1" stroke="#1F5FD1" stroke-width="1"/><text x="475.0" y="255" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">5</text><rect x="488.66666666666663" y="102.5" width="19.333333333333332" height="137.5" rx="1" fill="#1F5FD1" stroke="#1F5FD1" stroke-width="1"/><rect x="512.0" y="102.5" width="19.333333333333332" height="137.5" rx="1" fill="#1F5FD1" stroke="#1F5FD1" stroke-width="1"/><text x="521.6666666666666" y="255" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">7</text><rect x="535.3333333333333" y="102.5" width="19.333333333333332" height="137.5" rx="1" fill="#1F5FD1" stroke="#1F5FD1" stroke-width="1"/><rect x="558.6666666666666" y="102.5" width="19.333333333333332" height="137.5" rx="1" fill="#1F5FD1" stroke="#1F5FD1" stroke-width="1"/><text x="568.3333333333333" y="255" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">9</text><rect x="582.0" y="115.0" width="19.333333333333332" height="125.0" rx="1" fill="#1F5FD1" stroke="#1F5FD1" stroke-width="1"/><rect x="605.3333333333333" y="152.5" width="19.333333333333332" height="87.5" rx="1" fill="#1F5FD1" stroke="#1F5FD1" stroke-width="1"/><text x="614.9999999999999" y="255" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">11</text><rect x="628.6666666666666" y="202.5" width="19.333333333333332" height="37.5" rx="1" fill="#1F5FD1" stroke="#1F5FD1" stroke-width="1"/><path d="M370 102.5 L650 102.5" fill="none" stroke="#C2412D" stroke-width="1.4" stroke-dasharray="5 4"/><text x="510.0" y="276" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">puncak 11 orang · total 106 orang-minggu</text><text x="675" y="98.5" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="600" fill="#C2412D" text-anchor="end">batas 11</text></svg>
+<figcaption>Perataan memanfaatkan float kegiatan non-kritis untuk menggeser pekerjaan sehingga kebutuhan tukang lebih stabil. Proyek tidak lebih lama karena kegiatan kritis tidak digeser.</figcaption></figure>
+<p>Ada dua teknik penyesuaian: <strong>perataan</strong> (<em>resource leveling</em>) yang menggeser kegiatan sampai kebutuhan tidak melampaui batas tersedia, kadang memperpanjang proyek; dan <strong>penghalusan</strong> (<em>resource smoothing</em>) yang hanya memakai float sehingga tanggal selesai tidak berubah. Contoh di atas adalah penghalusan. Untuk pekerjaan berulang per lantai, metode line of balance membantu menjaga regu bergerak tanpa menunggu.</p>
+
+<h2>Mengadakan dan mengalokasikan</h2>
+<p>Tentukan cara memperoleh setiap sumber daya: tenaga sendiri atau subkontraktor, alat beli atau sewa, material dari pemasok mana. Keputusan ini dibahas di <a href="/belajar/pengadaan-proyek-konstruksi/">pengadaan proyek</a>. Untuk material, yang paling sering dilupakan adalah <strong>waktu tunggu</strong> (<em>lead time</em>): baja ringan atau kusen aluminium pesanan bisa butuh beberapa minggu, sehingga tanggal pesan = tanggal dipakai − waktu tunggu − cadangan.</p>
+<figure>
+<svg viewBox="0 0 680 210" role="img" aria-label="Alur material dari jadwal ke kebutuhan, pemesanan dengan waktu tunggu, penerimaan gudang, pemakaian, dan opname stok."><rect x="0" y="0" width="680" height="210" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><rect x="10" y="50" width="86" height="70" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="53.0" y="76.15" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Jadwal</text><text x="53.0" y="93.80000000000001" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">kapan</text><text x="53.0" y="107.45" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">dipakai</text><path d="M96 85 L106 85" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="106" y="50" width="86" height="70" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="149.0" y="76.15" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Kebutuhan</text><text x="149.0" y="93.80000000000001" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">volume ×</text><text x="149.0" y="107.45" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">koefisien</text><path d="M192 85 L202 85" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="202" y="50" width="86" height="70" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="245.0" y="76.15" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Pesan</text><text x="245.0" y="93.80000000000001" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">− waktu</text><text x="245.0" y="107.45" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">tunggu</text><path d="M288 85 L298 85" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="298" y="50" width="86" height="70" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.5"/><text x="341.0" y="76.15" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Terima</text><text x="341.0" y="93.80000000000001" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">cek mutu</text><text x="341.0" y="107.45" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">&amp; jumlah</text><path d="M384 85 L394 85" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="394" y="50" width="86" height="70" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.5"/><text x="437.0" y="76.15" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Simpan</text><text x="437.0" y="93.80000000000001" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">stok</text><text x="437.0" y="107.45" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">per rak</text><path d="M480 85 L490 85" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="490" y="50" width="86" height="70" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.5"/><text x="533.0" y="76.15" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Keluarkan</text><text x="533.0" y="93.80000000000001" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">ke WBS</text><text x="533.0" y="107.45" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">/ area</text><path d="M576 85 L586 85" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="586" y="50" width="86" height="70" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.5"/><text x="629.0" y="76.15" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Opname</text><text x="629.0" y="93.80000000000001" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">stok vs</text><text x="629.0" y="107.45" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">catatan</text><text x="150" y="36" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="700" fill="#1F5FD1" text-anchor="middle">PERENCANAAN</text><text x="490" y="36" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="700" fill="#E07A2F" text-anchor="middle">GUDANG &amp; LAPANGAN</text><path d="M630 120 L630 160 L56 160 L56 122" fill="none" stroke="#4A5261" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#ah)"/><text x="340" y="182" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">Selisih opname dan pemakaian aktual memperbarui rencana kebutuhan berikutnya</text></svg>
+<figcaption>Material yang datang terlambat menghentikan pekerjaan; material yang datang terlalu cepat memakan ruang, modal, dan berisiko rusak.</figcaption></figure>
+<p>Alokasi di lapangan juga soal ruang: area simpan material, jalur angkut, dan jangkauan crane. Perencanaannya dibahas di <a href="/belajar/tata-letak-proyek-dan-gudang/">tata letak lokasi proyek dan gudang</a>.</p>
+
+<h2>Memantau dan mengevaluasi</h2>
+<ul>
+<li><strong>Produktivitas</strong>: bandingkan volume selesai per orang-hari dengan rencana. Produktivitas rendah bisa karena menunggu material, gambar belum jelas, atau area kerja bentrok.</li>
+<li><strong>Utilisasi alat</strong>: jam kerja alat dibanding jam sewa. Alat sewa yang menganggur adalah biaya tanpa hasil.</li>
+<li><strong>Stok material</strong>: opname berkala, bandingkan pemakaian dengan kebutuhan teoretis per WBS untuk mendeteksi pemborosan atau kehilangan.</li>
+<li><strong>Kinerja tim</strong>: kehadiran, keterampilan, dan kebutuhan pelatihan. Tenaga kerja konstruksi pada jabatan tertentu wajib bersertifikat kompetensi.</li>
+</ul>
+
+<div class="unitbox"><span class="k">Unit SKKNI Manajemen Proyek · N.71MPK00.010.1</span><b>Mengelola Sumber Daya Proyek</b><p>Materi ringkas, latihan, rujukan, dan video unit ini ada di <a href="/project-manajemen/#unit-010">modul Project manajemen</a>. Acuan: Kepmenaker No. 281 Tahun 2026.</p></div>
+<h2>Tanya jawab</h2>
+<h3>Apa itu histogram sumber daya?</h3>
+<p>Grafik batang yang menunjukkan jumlah kebutuhan suatu sumber daya, misalnya tukang, per periode waktu. Dari histogram terlihat kapan kebutuhan memuncak.</p>
+<h3>Apa beda resource leveling dan resource smoothing?</h3>
+<p>Leveling menggeser kegiatan agar kebutuhan tidak melebihi batas tersedia, dan bisa memperpanjang proyek. Smoothing hanya memakai float yang ada sehingga tanggal selesai proyek tidak berubah.</p>
+<h3>Bagaimana menghitung kapan material harus dipesan?</h3>
+<p>Tanggal pesan = tanggal material dipakai − waktu tunggu pemasok (produksi dan pengiriman) − cadangan untuk pemeriksaan dan penyimpanan.</p>
+<h3>Bagaimana memantau pemakaian material?</h3>
+<p>Catat material masuk dan keluar per WBS atau area, lakukan opname berkala, lalu bandingkan pemakaian aktual dengan kebutuhan teoretis dari volume dan koefisien.</p>
+<section class="yt-videos" aria-label="Video tutorial">
+<h2>Video tutorial</h2>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/WZ7DCycqXf4" title="Hitung Kebutuhan Material &amp; Alat dari Jadwal (Kolab)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Hitung Kebutuhan Material &amp; Alat dari Jadwal (Kolab) · <a href="https://www.youtube.com/watch?v=WZ7DCycqXf4" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/DNqWEkVtvZI" title="Line of Balance untuk Pekerjaan Berulang per Lantai" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Line of Balance untuk Pekerjaan Berulang per Lantai · <a href="https://www.youtube.com/watch?v=DNqWEkVtvZI" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+</section>
+<aside class="octo"><h2>Konten Octonaut terkait</h2><ul><li><span class="k">Video</span><a href="https://www.youtube.com/watch?v=l8hzPFInjBQ" target="_blank" rel="noopener">Opnam Volume Pekerjaan oleh Supervisor (Kolab)</a></li><li><span class="k">Artikel</span><a href="/belajar/tata-letak-proyek-dan-gudang/">Merencanakan tata letak lokasi proyek dan stok material gudang</a></li><li><span class="k">Artikel</span><a href="/belajar/jadwal-proyek-dan-jalur-kritis/">Jadwal proyek dan jalur kritis (CPM): merencanakan, memantau, dan mengendalikan jadwal</a></li><li><span class="k">Artikel</span><a href="/belajar/pengadaan-proyek-konstruksi/">Pengadaan proyek konstruksi: strategi, pemilihan penyedia, evaluasi penawaran, dan dokumen kontrak</a></li><li><span class="k">Aplikasi</span><a href="https://gudang.octonaut.id/">Gudang</a></li><li><span class="k">Aplikasi</span><a href="https://kolab.octonaut.id/">Kolab</a></li><li><span class="k">Modul</span><a href="/project-manajemen/">Project manajemen: 15 unit SKKNI Manajemen Proyek</a></li></ul></aside>
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul>
+<li><a href="https://jdih.kemnaker.go.id/peraturan/detail/3106/keputusan-menteri-ketenagakerjaan-nomor-281-tahun-2026">Kepmenaker No. 281 Tahun 2026</a>, elemen kompetensi unit 010.</li>
+<li><a href="https://www.pmi.org/standards/pmbok">PMBOK® Guide – Eighth Edition</a>, PMI. Domain sumber daya.</li>
+<li>Project Management Institute (2019), <em>Practice Standard for Scheduling</em>, edisi 3. Resource leveling dan smoothing.</li>
+<li>Contoh histogram disusun Octonaut; angkanya perumpamaan.</li>
+</ul>
+</section>
+<nav class="series-nav" aria-label="Seri artikel project manajemen">
+<a href="/belajar/manajemen-lingkungan-proyek/"><span>← Sebelumnya</span><b>Manajemen lingkungan proyek: dokumen lingkungan, RKPPL, dampak di lokasi, dan limbah konstruksi</b></a>
+<a class="next" href="/belajar/pengadaan-proyek-konstruksi/"><span>Berikutnya →</span><b>Pengadaan proyek konstruksi: strategi, pemilihan penyedia, evaluasi penawaran, dan dokumen kontrak</b></a>
+</nav>
+<div class="more"><a class="fill" href="/project-manajemen/">Modul Project manajemen</a><a href="/belajar/">Semua artikel</a><a href="/bim-academy/">BIM Academy</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a href="https://kolab.octonaut.id/">Kolab</a>
+<a href="https://gudang.octonaut.id/">Gudang</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk kewajiban hukum dan kontrak, pakai dokumen resmi yang berlaku.</span></div>
+</footer>
+
+</div>
+</body>
+</html>

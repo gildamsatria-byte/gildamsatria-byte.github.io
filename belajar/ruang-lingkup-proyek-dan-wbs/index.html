@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ruang lingkup proyek dan WBS: contoh rumah 2 lantai, verifikasi, perubahan · Octonaut</title>
+<meta name="description" content="Cara mengelola ruang lingkup proyek konstruksi sesuai SKKNI unit 004: mengumpulkan persyaratan, menulis pernyataan lingkup, menyusun WBS dengan aturan 100%, verifikasi lewat opname, dan mengendalikan perubahan.">
+<link rel="canonical" href="https://octonaut.id/belajar/ruang-lingkup-proyek-dan-wbs/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/ruang-lingkup-proyek-dan-wbs/">
+<meta property="og:title" content="Ruang lingkup proyek dan WBS: contoh rumah 2 lantai, verifikasi, perubahan · Octonaut">
+<meta property="og:description" content="Cara mengelola ruang lingkup proyek konstruksi sesuai SKKNI unit 004: mengumpulkan persyaratan, menulis pernyataan lingkup, menyusun WBS dengan aturan 100%, verifikasi lewat opname, dan mengendalikan perubahan.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Ruang lingkup proyek dan WBS: persyaratan, definisi, verifikasi, dan kendali perubahan", "description": "Cara mengelola ruang lingkup proyek konstruksi sesuai SKKNI unit 004: mengumpulkan persyaratan, menulis pernyataan lingkup, menyusun WBS dengan aturan 100%, verifikasi lewat opname, dan mengendalikan perubahan.", "inLanguage": "id-ID", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/"}, "mainEntityOfPage": "https://octonaut.id/belajar/ruang-lingkup-proyek-dan-wbs/", "image": "https://octonaut.id/og.jpg", "isPartOf": {"@type": "Course", "@id": "https://octonaut.id/project-manajemen/#course", "name": "Project manajemen: belajar manajemen proyek sesuai SKKNI"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Apa itu WBS dalam proyek?", "acceptedAnswer": {"@type": "Answer", "text": "Work breakdown structure adalah pemecahan seluruh lingkup proyek secara bertingkat menjadi bagian yang makin kecil sampai paket kerja yang bisa diberi biaya, durasi, dan penanggung jawab."}}, {"@type": "Question", "name": "Apa itu aturan 100% pada WBS?", "acceptedAnswer": {"@type": "Answer", "text": "Jumlah semua elemen anak harus sama dengan 100% lingkup elemen induknya. Tidak ada pekerjaan yang terlewat dan tidak ada pekerjaan di luar lingkup."}}, {"@type": "Question", "name": "Apa beda verifikasi lingkup dan kendali mutu?", "acceptedAnswer": {"@type": "Answer", "text": "Kendali mutu memeriksa apakah pekerjaan memenuhi spesifikasi. Verifikasi lingkup adalah penerimaan formal pekerjaan oleh pemilik atau wakilnya, misalnya lewat opname dan berita acara."}}, {"@type": "Question", "name": "Apa itu scope creep?", "acceptedAnswer": {"@type": "Answer", "text": "Penambahan pekerjaan sedikit demi sedikit tanpa melalui proses perubahan resmi, sehingga biaya dan waktunya tidak diperhitungkan dan sering tidak dibayar."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Project manajemen", "item": "https://octonaut.id/project-manajemen/"}, {"@type": "ListItem", "position": 3, "name": "Ruang lingkup proyek dan WBS: persyaratan, definisi, verifikasi, dan kendali perubahan", "item": "https://octonaut.id/belajar/ruang-lingkup-proyek-dan-wbs/"}]}]}</script>
+<style>
+.unitbox{border:1.5px solid var(--ink);background:var(--paper);padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.unitbox .k{font-family:var(--mono);font-size:12.5px;color:var(--muted);text-transform:uppercase}
+.unitbox b{font-family:var(--display);font-size:22px;font-weight:600;line-height:1.15}
+.unitbox p{font-size:15.5px;color:var(--muted)}
+.octo{border:1.5px solid var(--ink);background:var(--paper);padding:18px 20px}
+.octo h2{margin-top:0}
+.octo ul{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-direction:column;gap:8px}
+.octo li{display:flex;gap:10px;align-items:baseline;font-size:16px;line-height:1.45}
+.octo .k{flex:none;width:72px;font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.series-nav a{border:1px solid var(--rule);background:var(--paper);padding:12px 14px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:2px}
+.series-nav a span{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav a b{font-weight:600;font-size:15.5px;line-height:1.35}
+.series-nav a.next{text-align:right}
+@media (max-width:760px){.series-nav{grid-template-columns:1fr}}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/belajar/" aria-current="page">Belajar</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/project-manajemen/">Project manajemen</a> / Artikel</div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">SKKNI MANAJEMEN PROYEK · UNIT 004</span>
+<h1>Ruang lingkup proyek dan WBS: persyaratan, definisi, verifikasi, dan kendali perubahan</h1>
+<p class="lede">Hampir semua sengketa proyek berawal dari pertanyaan sederhana: apakah pekerjaan ini termasuk kontrak atau tidak? Ruang lingkup yang jelas menjawabnya sebelum menjadi masalah. Artikel ini membahas unit 004 SKKNI Manajemen Proyek.</p>
+<div class="meta"><span>Diperbarui 13 Desember 2026</span><span>Unit SKKNI N.71MPK00.004.1</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+<div class="note"><strong>Ringkasnya:</strong> kelola ruang lingkup dalam empat langkah sesuai elemen unit 004: <strong>kumpulkan persyaratan</strong>, <strong>definisikan lingkup</strong> (termasuk dan tidak termasuk), <strong>verifikasi</strong> hasil pekerjaan dengan opname dan berita acara, lalu <strong>pantau dan kendalikan</strong> perubahan. Alat utamanya adalah WBS: pemecahan pekerjaan sampai paket kerja yang bisa diberi biaya, durasi, dan penanggung jawab.</div>
+
+<p>Ruang lingkup adalah semua pekerjaan yang harus dilakukan, dan hanya pekerjaan itu, untuk menghasilkan bangunan sesuai kontrak. Dua jenis lingkup perlu dibedakan: <strong>lingkup produk</strong> (fitur bangunan: luas, jumlah kamar, spesifikasi material) dan <strong>lingkup proyek</strong> (pekerjaan untuk menghasilkannya: persiapan, pengujian, dokumentasi, pembersihan).</p>
+
+<h2>Mengumpulkan persyaratan</h2>
+<p>Persyaratan datang dari banyak sumber: kebutuhan pemilik, gambar dan spesifikasi perencana, peraturan (PBG, SNI, SMKK), dan syarat kontrak. Cara mengumpulkannya antara lain wawancara pemilik, rapat dengan perencana, tinjauan gambar, dan kunjungan lapangan. Catat setiap persyaratan dalam daftar yang bisa ditelusuri: dari mana asalnya, siapa yang menyetujui, dan bagaimana nanti diverifikasi.</p>
+
+<h2>Mendefinisikan lingkup dan menyusun WBS</h2>
+<p><strong>Pernyataan lingkup</strong> menjelaskan apa yang termasuk, apa yang <em>tidak</em> termasuk, asumsi, dan batasan. Bagian "tidak termasuk" sering paling berguna, misalnya: penyambungan daya PLN, perabot lepas, atau pagar keliling tidak termasuk kontrak.</p>
+<p>Lalu pecah lingkup menjadi <strong>WBS</strong> (<em>work breakdown structure</em>). Tiap tingkat lebih rinci dari tingkat di atasnya, sampai <strong>paket kerja</strong> yang cukup kecil untuk diberi biaya, durasi, dan penanggung jawab.</p>
+<figure>
+<svg viewBox="0 0 680 330" role="img" aria-label="Contoh WBS rumah dua lantai: proyek dipecah menjadi persiapan, struktur, arsitektur, MEP, dan penyelesaian, lalu ke paket kerja."><rect x="0" y="0" width="680" height="330" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><rect x="250" y="12" width="180" height="46" rx="3" fill="#141922" stroke="#141922" stroke-width="1.5"/><text x="340.0" y="40.4" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#fff" text-anchor="middle">1 Rumah 2 lantai</text><path d="M340 58 L340 76 L70 76 L70 90" fill="none" stroke="#141922" stroke-width="1.3"/><rect x="10" y="90" width="122" height="40" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="71.0" y="114.65" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="15.5" font-weight="700" fill="#141922" text-anchor="middle">1.1 Persiapan</text><path d="M22 130 L22 160 L30 160" fill="none" stroke="#DEE2E7" stroke-width="1.2"/><rect x="30" y="146" width="104" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.1"/><text x="82" y="165" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#141922" text-anchor="middle">1.1.1 Pembersihan</text><path d="M22 130 L22 194 L30 194" fill="none" stroke="#DEE2E7" stroke-width="1.2"/><rect x="30" y="180" width="104" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.1"/><text x="82" y="199" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#141922" text-anchor="middle">1.1.2 Bowplank</text><path d="M22 130 L22 228 L30 228" fill="none" stroke="#DEE2E7" stroke-width="1.2"/><rect x="30" y="214" width="104" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.1"/><text x="82" y="233" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#141922" text-anchor="middle">1.1.3 Direksi keet</text><path d="M340 58 L340 76 L204 76 L204 90" fill="none" stroke="#141922" stroke-width="1.3"/><rect x="144" y="90" width="122" height="40" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="205.0" y="114.65" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="15.5" font-weight="700" fill="#141922" text-anchor="middle">1.2 Struktur</text><path d="M156 130 L156 160 L164 160" fill="none" stroke="#DEE2E7" stroke-width="1.2"/><rect x="164" y="146" width="104" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.1"/><text x="216" y="165" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#141922" text-anchor="middle">1.2.1 Pondasi</text><path d="M156 130 L156 194 L164 194" fill="none" stroke="#DEE2E7" stroke-width="1.2"/><rect x="164" y="180" width="104" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.1"/><text x="216" y="199" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#141922" text-anchor="middle">1.2.2 Struktur lt 1</text><path d="M156 130 L156 228 L164 228" fill="none" stroke="#DEE2E7" stroke-width="1.2"/><rect x="164" y="214" width="104" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.1"/><text x="216" y="233" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#141922" text-anchor="middle">1.2.3 Struktur lt 2</text><path d="M156 130 L156 262 L164 262" fill="none" stroke="#DEE2E7" stroke-width="1.2"/><rect x="164" y="248" width="104" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.1"/><text x="216" y="267" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#141922" text-anchor="middle">1.2.4 Rangka atap</text><path d="M340 58 L340 76 L338 76 L338 90" fill="none" stroke="#141922" stroke-width="1.3"/><rect x="278" y="90" width="122" height="40" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="339.0" y="114.65" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="15.5" font-weight="700" fill="#141922" text-anchor="middle">1.3 Arsitektur</text><path d="M290 130 L290 160 L298 160" fill="none" stroke="#DEE2E7" stroke-width="1.2"/><rect x="298" y="146" width="104" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.1"/><text x="350" y="165" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#141922" text-anchor="middle">1.3.1 Dinding</text><path d="M290 130 L290 194 L298 194" fill="none" stroke="#DEE2E7" stroke-width="1.2"/><rect x="298" y="180" width="104" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.1"/><text x="350" y="199" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#141922" text-anchor="middle">1.3.2 Lantai</text><path d="M290 130 L290 228 L298 228" fill="none" stroke="#DEE2E7" stroke-width="1.2"/><rect x="298" y="214" width="104" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.1"/><text x="350" y="233" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#141922" text-anchor="middle">1.3.3 Plafon</text><path d="M290 130 L290 262 L298 262" fill="none" stroke="#DEE2E7" stroke-width="1.2"/><rect x="298" y="248" width="104" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.1"/><text x="350" y="267" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#141922" text-anchor="middle">1.3.4 Kusen &amp; pintu</text><path d="M290 130 L290 296 L298 296" fill="none" stroke="#DEE2E7" stroke-width="1.2"/><rect x="298" y="282" width="104" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.1"/><text x="350" y="301" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#141922" text-anchor="middle">1.3.5 Cat</text><path d="M340 58 L340 76 L472 76 L472 90" fill="none" stroke="#141922" stroke-width="1.3"/><rect x="412" y="90" width="122" height="40" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="473.0" y="114.65" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="15.5" font-weight="700" fill="#141922" text-anchor="middle">1.4 MEP</text><path d="M424 130 L424 160 L432 160" fill="none" stroke="#DEE2E7" stroke-width="1.2"/><rect x="432" y="146" width="104" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.1"/><text x="484" y="165" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#141922" text-anchor="middle">1.4.1 Listrik</text><path d="M424 130 L424 194 L432 194" fill="none" stroke="#DEE2E7" stroke-width="1.2"/><rect x="432" y="180" width="104" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.1"/><text x="484" y="199" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#141922" text-anchor="middle">1.4.2 Air bersih</text><path d="M424 130 L424 228 L432 228" fill="none" stroke="#DEE2E7" stroke-width="1.2"/><rect x="432" y="214" width="104" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.1"/><text x="484" y="233" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#141922" text-anchor="middle">1.4.3 Air kotor</text><path d="M340 58 L340 76 L606 76 L606 90" fill="none" stroke="#141922" stroke-width="1.3"/><rect x="546" y="90" width="122" height="40" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="607.0" y="114.65" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="15.5" font-weight="700" fill="#141922" text-anchor="middle">1.5 Penyelesaian</text><path d="M558 130 L558 160 L566 160" fill="none" stroke="#DEE2E7" stroke-width="1.2"/><rect x="566" y="146" width="104" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.1"/><text x="618" y="165" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#141922" text-anchor="middle">1.5.1 Pembersihan</text><path d="M558 130 L558 194 L566 194" fill="none" stroke="#DEE2E7" stroke-width="1.2"/><rect x="566" y="180" width="104" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.1"/><text x="618" y="199" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#141922" text-anchor="middle">1.5.2 Uji fungsi</text><path d="M558 130 L558 228 L566 228" fill="none" stroke="#DEE2E7" stroke-width="1.2"/><rect x="566" y="214" width="104" height="28" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.1"/><text x="618" y="233" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="500" fill="#141922" text-anchor="middle">1.5.3 Serah terima</text><text x="340" y="322" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">Oranye: paket kerja · level terendah yang diberi biaya, durasi, dan penanggung jawab</text></svg>
+<figcaption>Aturan 100%: jumlah semua elemen anak harus sama dengan 100% lingkup induknya. Pekerjaan yang tidak ada di WBS berarti di luar lingkup.</figcaption></figure>
+<p>Beberapa aturan praktis menyusun WBS:</p>
+<ul>
+<li><strong>Aturan 100%</strong>: seluruh elemen anak menjumlah tepat 100% lingkup induknya, tidak kurang dan tidak lebih.</li>
+<li><strong>Berorientasi hasil</strong>: nama elemen adalah benda atau hasil ("Struktur lantai 2"), bukan kegiatan ("mengecor").</li>
+<li><strong>Satu WBS untuk semua</strong>: kode WBS yang sama dipakai di RAB, jadwal, laporan progres, dan pengadaan material, sehingga data bisa dibandingkan.</li>
+<li><strong>Kamus WBS</strong>: tiap paket kerja punya uraian, kriteria penerimaan, dan acuan spesifikasi.</li>
+</ul>
+<p>Standar internasional untuk WBS adalah ISO 21511:2018. Di Octonaut, kode WBS menghubungkan jadwal, RAB, stok material di Gudang, dan elemen model BIM.</p>
+
+<h2>Memverifikasi lingkup</h2>
+<p>Verifikasi berarti pemilik atau wakilnya menerima pekerjaan yang sudah selesai. Di proyek konstruksi Indonesia, bentuknya antara lain opname volume bersama pengawas, hasil uji (misalnya kuat tekan beton), dan berita acara pemeriksaan sebagai dasar pembayaran termin dan serah terima. Verifikasi berbeda dari kendali mutu: kendali mutu memeriksa apakah pekerjaan benar, verifikasi lingkup memeriksa apakah pekerjaan diterima.</p>
+
+<h2>Memantau dan mengendalikan lingkup</h2>
+<figure>
+<svg viewBox="0 0 680 230" role="img" aria-label="Alur pengelolaan ruang lingkup: kumpulkan persyaratan, definisikan lingkup, susun WBS menjadi baseline, verifikasi hasil, dan kendalikan perubahan."><rect x="0" y="0" width="680" height="230" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><rect x="10" y="40" width="122" height="90" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="71.0" y="74.85" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Persyaratan</text><text x="71.0" y="93.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">kebutuhan pemilik,</text><text x="71.0" y="108.75" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">peraturan, standar</text><path d="M132 85 L144 85" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="144" y="40" width="122" height="90" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="205.0" y="74.85" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Definisi lingkup</text><text x="205.0" y="93.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">termasuk &amp; tidak</text><text x="205.0" y="108.75" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">termasuk</text><path d="M266 85 L278 85" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="278" y="40" width="122" height="90" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="339.0" y="82.325" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">WBS + kamus</text><text x="339.0" y="101.275" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">baseline lingkup</text><path d="M400 85 L412 85" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="412" y="40" width="122" height="90" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.5"/><text x="473.0" y="74.85" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Verifikasi</text><text x="473.0" y="93.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">opname, uji,</text><text x="473.0" y="108.75" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">berita acara</text><path d="M534 85 L546 85" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="546" y="40" width="122" height="90" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.5"/><text x="607.0" y="74.85" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Kendali perubahan</text><text x="607.0" y="93.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">permintaan →</text><text x="607.0" y="108.75" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">analisis → putusan</text><text x="140" y="26" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="700" fill="#1F5FD1" text-anchor="middle">MERENCANAKAN (elemen 1–2)</text><text x="540" y="26" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="700" fill="#E07A2F" text-anchor="middle">MEMANTAU &amp; MENGENDALIKAN (elemen 3–4)</text><path d="M614 130 L614 170 L340 170 L340 132" fill="none" stroke="#E07A2F" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#aho)"/><text x="470" y="190" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">perubahan yang disetujui memperbarui baseline</text><rect x="14" y="200" width="300" height="24" rx="3" fill="#F9DAD3" stroke="#C2412D" stroke-width="1"/><text x="164" y="217" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="600" fill="#C2412D" text-anchor="middle">Scope creep: tambahan tanpa jalur ini</text></svg>
+<figcaption>Empat elemen unit 004 dalam satu alur. Tambahan pekerjaan yang masuk tanpa melewati kendali perubahan disebut scope creep dan biasanya tidak dibayar.</figcaption></figure>
+<p>Setiap permintaan perubahan, sekecil apa pun, lewat jalur yang sama: dicatat, dianalisis dampaknya pada biaya, waktu, mutu, dan risiko, diputuskan oleh pihak berwenang, lalu dituangkan dalam perintah perubahan atau addendum. Setelah disetujui, perbarui WBS, RAB, dan jadwal. Pengendalian perubahan dibahas lebih lanjut di <a href="/belajar/integrasi-proyek/">integrasi proyek</a> dan <a href="/belajar/manajemen-kontrak-konstruksi/">manajemen kontrak</a>.</p>
+
+<div class="unitbox"><span class="k">Unit SKKNI Manajemen Proyek · N.71MPK00.004.1</span><b>Mengelola Ruang Lingkup Proyek</b><p>Materi ringkas, latihan, rujukan, dan video unit ini ada di <a href="/project-manajemen/#unit-004">modul Project manajemen</a>. Acuan: Kepmenaker No. 281 Tahun 2026.</p></div>
+<h2>Tanya jawab</h2>
+<h3>Apa itu WBS dalam proyek?</h3>
+<p>Work breakdown structure adalah pemecahan seluruh lingkup proyek secara bertingkat menjadi bagian yang makin kecil sampai paket kerja yang bisa diberi biaya, durasi, dan penanggung jawab.</p>
+<h3>Apa itu aturan 100% pada WBS?</h3>
+<p>Jumlah semua elemen anak harus sama dengan 100% lingkup elemen induknya. Tidak ada pekerjaan yang terlewat dan tidak ada pekerjaan di luar lingkup.</p>
+<h3>Apa beda verifikasi lingkup dan kendali mutu?</h3>
+<p>Kendali mutu memeriksa apakah pekerjaan memenuhi spesifikasi. Verifikasi lingkup adalah penerimaan formal pekerjaan oleh pemilik atau wakilnya, misalnya lewat opname dan berita acara.</p>
+<h3>Apa itu scope creep?</h3>
+<p>Penambahan pekerjaan sedikit demi sedikit tanpa melalui proses perubahan resmi, sehingga biaya dan waktunya tidak diperhitungkan dan sering tidak dibayar.</p>
+<section class="yt-videos" aria-label="Video tutorial">
+<h2>Video tutorial</h2>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/-oPjS8T-oGo" title="Hubungkan Jadwal MS Project ke Model BIM lewat WBS" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Hubungkan Jadwal MS Project ke Model BIM lewat WBS · <a href="https://www.youtube.com/watch?v=-oPjS8T-oGo" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/l8hzPFInjBQ" title="Opnam Volume Pekerjaan oleh Supervisor (Kolab)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Opnam Volume Pekerjaan oleh Supervisor (Kolab) · <a href="https://www.youtube.com/watch?v=l8hzPFInjBQ" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+</section>
+<aside class="octo"><h2>Konten Octonaut terkait</h2><ul><li><span class="k">Video</span><a href="https://www.youtube.com/watch?v=EHMbz3tND3c" target="_blank" rel="noopener">Rincian Biaya dari Denah: Volume × Harga Satuan</a></li><li><span class="k">Artikel</span><a href="/belajar/cara-menghitung-rab-rumah/">Cara menghitung RAB rumah dari model BIM</a></li><li><span class="k">Artikel</span><a href="/belajar/contoh-rab-rumah-2-lantai/">Contoh RAB rumah 2 lantai 8 × 12 m, dari volume sampai rekap</a></li><li><span class="k">Artikel</span><a href="/belajar/seri-iso-21500-manajemen-proyek/">Seri ISO 21500 untuk manajemen proyek: ISO 21500, ISO 21502, dan standar pendukungnya</a></li><li><span class="k">Aplikasi</span><a href="https://gudang.octonaut.id/">Gudang</a></li><li><span class="k">Aplikasi</span><a href="https://kolab.octonaut.id/">Kolab</a></li><li><span class="k">Modul</span><a href="/project-manajemen/">Project manajemen: 15 unit SKKNI Manajemen Proyek</a></li></ul></aside>
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul>
+<li><a href="https://jdih.kemnaker.go.id/peraturan/detail/3106/keputusan-menteri-ketenagakerjaan-nomor-281-tahun-2026">Kepmenaker No. 281 Tahun 2026</a>, elemen kompetensi unit 004.</li>
+<li><a href="https://committee.iso.org/sites/tc258/home/projects.html">ISO 21511:2018 Work breakdown structures for project and programme management</a>, ISO/TC 258.</li>
+<li>Project Management Institute (2019), <em>Practice Standard for Work Breakdown Structures</em>, edisi 3. Aturan 100% dan kamus WBS.</li>
+</ul>
+</section>
+<nav class="series-nav" aria-label="Seri artikel project manajemen">
+<a href="/belajar/kepemimpinan-proyek/"><span>← Sebelumnya</span><b>Kepemimpinan proyek: strategi, komunikasi tim, evaluasi kinerja, konflik, dan keputusan</b></a>
+<a class="next" href="/belajar/jadwal-proyek-dan-jalur-kritis/"><span>Berikutnya →</span><b>Jadwal proyek dan jalur kritis (CPM): merencanakan, memantau, dan mengendalikan jadwal</b></a>
+</nav>
+<div class="more"><a class="fill" href="/project-manajemen/">Modul Project manajemen</a><a href="/belajar/">Semua artikel</a><a href="/bim-academy/">BIM Academy</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a href="https://kolab.octonaut.id/">Kolab</a>
+<a href="https://gudang.octonaut.id/">Gudang</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk kewajiban hukum dan kontrak, pakai dokumen resmi yang berlaku.</span></div>
+</footer>
+
+</div>
+</body>
+</html>
