@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Manajemen kontrak konstruksi: administrasi, addendum, klaim, PHO FHO · Octonaut</title>
+<meta name="description" content="Unit 013 SKKNI Manajemen Proyek: merencanakan manajemen kontrak, memantau dan mengendalikan administrasi kontrak, perintah perubahan dan addendum, pemberitahuan dan klaim, penyelesaian sengketa, serta PHO dan FHO.">
+<link rel="canonical" href="https://octonaut.id/belajar/manajemen-kontrak-konstruksi/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/manajemen-kontrak-konstruksi/">
+<meta property="og:title" content="Manajemen kontrak konstruksi: administrasi, addendum, klaim, PHO FHO · Octonaut">
+<meta property="og:description" content="Unit 013 SKKNI Manajemen Proyek: merencanakan manajemen kontrak, memantau dan mengendalikan administrasi kontrak, perintah perubahan dan addendum, pemberitahuan dan klaim, penyelesaian sengketa, serta PHO dan FHO.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Manajemen kontrak konstruksi: rencana, administrasi, perubahan, klaim, dan serah terima", "description": "Unit 013 SKKNI Manajemen Proyek: merencanakan manajemen kontrak, memantau dan mengendalikan administrasi kontrak, perintah perubahan dan addendum, pemberitahuan dan klaim, penyelesaian sengketa, serta PHO dan FHO.", "inLanguage": "id-ID", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/"}, "mainEntityOfPage": "https://octonaut.id/belajar/manajemen-kontrak-konstruksi/", "image": "https://octonaut.id/og.jpg", "isPartOf": {"@type": "Course", "@id": "https://octonaut.id/project-manajemen/#course", "name": "Project manajemen: belajar manajemen proyek sesuai SKKNI"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Apa itu addendum kontrak?", "acceptedAnswer": {"@type": "Answer", "text": "Dokumen perubahan kontrak yang disepakati para pihak, misalnya karena pekerjaan tambah atau kurang, perubahan waktu, atau perubahan harga. Addendum menjadi bagian dari kontrak."}}, {"@type": "Question", "name": "Apa beda PHO dan FHO?", "acceptedAnswer": {"@type": "Answer", "text": "PHO (provisional hand over) adalah serah terima pertama setelah pekerjaan selesai, yang memulai masa pemeliharaan. FHO (final hand over) adalah serah terima akhir setelah masa pemeliharaan selesai dan cacat diperbaiki."}}, {"@type": "Question", "name": "Apa yang membuat klaim konstruksi ditolak?", "acceptedAnswer": {"@type": "Answer", "text": "Penyebab umum adalah pemberitahuan yang terlambat dari batas waktu kontrak, tidak ada bukti kontemporer, dan dampak waktu atau biaya yang tidak dihitung dengan metode yang jelas."}}, {"@type": "Question", "name": "Bagaimana penyelesaian sengketa kontrak konstruksi?", "acceptedAnswer": {"@type": "Answer", "text": "Diutamakan musyawarah. Jika tidak tercapai, ditempuh tahapan yang diatur dalam kontrak, misalnya mediasi, konsiliasi, dan arbitrase, sebagaimana diatur dalam UU No. 2 Tahun 2017."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Project manajemen", "item": "https://octonaut.id/project-manajemen/"}, {"@type": "ListItem", "position": 3, "name": "Manajemen kontrak konstruksi: rencana, administrasi, perubahan, klaim, dan serah terima", "item": "https://octonaut.id/belajar/manajemen-kontrak-konstruksi/"}]}]}</script>
+<style>
+.unitbox{border:1.5px solid var(--ink);background:var(--paper);padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.unitbox .k{font-family:var(--mono);font-size:12.5px;color:var(--muted);text-transform:uppercase}
+.unitbox b{font-family:var(--display);font-size:22px;font-weight:600;line-height:1.15}
+.unitbox p{font-size:15.5px;color:var(--muted)}
+.octo{border:1.5px solid var(--ink);background:var(--paper);padding:18px 20px}
+.octo h2{margin-top:0}
+.octo ul{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-direction:column;gap:8px}
+.octo li{display:flex;gap:10px;align-items:baseline;font-size:16px;line-height:1.45}
+.octo .k{flex:none;width:72px;font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.series-nav a{border:1px solid var(--rule);background:var(--paper);padding:12px 14px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:2px}
+.series-nav a span{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav a b{font-weight:600;font-size:15.5px;line-height:1.35}
+.series-nav a.next{text-align:right}
+@media (max-width:760px){.series-nav{grid-template-columns:1fr}}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/belajar/" aria-current="page">Belajar</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/project-manajemen/">Project manajemen</a> / Artikel</div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">SKKNI MANAJEMEN PROYEK · UNIT 013</span>
+<h1>Manajemen kontrak konstruksi: rencana, administrasi, perubahan, klaim, dan serah terima</h1>
+<p class="lede">Kontrak adalah aturan main proyek. Kontrak yang bagus tetap bisa merugikan kalau tidak dikelola: pemberitahuan tidak dikirim, perubahan dikerjakan tanpa perintah tertulis, atau jaminan kedaluwarsa. Artikel ini membahas unit 013 SKKNI Manajemen Proyek.</p>
+<div class="meta"><span>Diperbarui 13 Desember 2026</span><span>Unit SKKNI N.71MPK00.013.1</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+<div class="note"><strong>Ringkasnya:</strong> unit 013 punya dua elemen: <strong>merencanakan manajemen kontrak</strong> serta <strong>memantau dan mengendalikan administrasinya</strong>. Pahami isi kontrak dan buat daftar kewajiban serta tenggatnya, jalankan administrasi rutin (laporan, sertifikat pembayaran, korespondensi), kelola perubahan lewat perintah tertulis dan addendum, kirim pemberitahuan klaim tepat waktu, dan tutup kontrak dengan PHO, masa pemeliharaan, dan FHO.</div>
+
+<h2>Merencanakan manajemen kontrak</h2>
+<p>Setelah kontrak ditandatangani, baca ulang bersama tim inti, bukan hanya bagian legal. Hasilnya berupa <strong>ringkasan kontrak</strong> yang mudah dipakai di lapangan:</p>
+<ul>
+<li>Jenis kontrak (lumsum, harga satuan, gabungan) dan konsekuensinya terhadap volume.</li>
+<li>Tanggal penting: mulai kerja, tenggat tahapan, serah terima, masa pemeliharaan, masa berlaku jaminan dan asuransi.</li>
+<li>Kewajiban pemberitahuan dan batas waktunya: keterlambatan, kondisi tidak terduga, instruksi yang dianggap perubahan.</li>
+<li>Prosedur perubahan, pembayaran, denda keterlambatan, penghentian, dan penyelesaian sengketa.</li>
+<li>Siapa yang berwenang memberi instruksi dan menandatangani dokumen.</li>
+</ul>
+<p>Beberapa proyek memakai syarat kontrak standar internasional, misalnya FIDIC 2017 (Red Book untuk desain oleh pemilik, Yellow Book untuk desain dan bangun, Silver Book untuk EPC/terima jadi) atau NEC4. Proyek pemerintah memakai standar dokumen pemilihan dan syarat kontrak sesuai peraturan pengadaan.</p>
+<figure>
+<svg viewBox="0 0 680 250" role="img" aria-label="Siklus administrasi kontrak dari tanda tangan, rapat persiapan, pelaksanaan dengan laporan, pembayaran, perubahan dan klaim, sampai serah terima pertama, masa pemeliharaan, dan serah terima akhir."><rect x="0" y="0" width="680" height="250" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><rect x="10" y="30" width="100" height="70" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.5"/><text x="60.0" y="56.150000000000006" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Tanda tangan</text><text x="60.0" y="73.80000000000001" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">kontrak</text><text x="60.0" y="87.45" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">&amp; jaminan</text><path d="M110 65 L122 65" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="122" y="30" width="100" height="70" rx="3" fill="#E8EEF9" stroke="#141922" stroke-width="1.5"/><text x="172.0" y="56.150000000000006" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Rapat persiapan</text><text x="172.0" y="73.80000000000001" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">PCM, organisasi,</text><text x="172.0" y="87.45" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">prosedur</text><path d="M222 65 L234 65" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="234" y="30" width="100" height="70" rx="3" fill="#FBE3D0" stroke="#141922" stroke-width="1.5"/><text x="284.0" y="56.150000000000006" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Pelaksanaan</text><text x="284.0" y="73.80000000000001" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">laporan, termin,</text><text x="284.0" y="87.45" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">perubahan</text><path d="M334 65 L346 65" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="346" y="30" width="100" height="70" rx="3" fill="#DCF1E3" stroke="#141922" stroke-width="1.5"/><text x="396.0" y="56.150000000000006" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">PHO</text><text x="396.0" y="73.80000000000001" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">serah terima</text><text x="396.0" y="87.45" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">pertama</text><path d="M446 65 L458 65" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="458" y="30" width="100" height="70" rx="3" fill="#DCF1E3" stroke="#141922" stroke-width="1.5"/><text x="508.0" y="56.150000000000006" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Pemeliharaan</text><text x="508.0" y="73.80000000000001" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">perbaikan</text><text x="508.0" y="87.45" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">cacat</text><path d="M558 65 L570 65" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="570" y="30" width="100" height="70" rx="3" fill="#DCF1E3" stroke="#141922" stroke-width="1.5"/><text x="620.0" y="56.150000000000006" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">FHO</text><text x="620.0" y="73.80000000000001" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">serah terima</text><text x="620.0" y="87.45" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">akhir</text><rect x="180" y="120" width="260" height="126" rx="3" fill="#fff" stroke="#E07A2F" stroke-width="1.2" stroke-dasharray="4 3"/><text x="194" y="140" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#141922" text-anchor="start">• Laporan harian, mingguan, bulanan</text><text x="194" y="170" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#141922" text-anchor="start">• Opname &amp; sertifikat bulanan (MC)</text><text x="194" y="200" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#141922" text-anchor="start">• Perintah perubahan &amp; addendum</text><text x="194" y="230" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="500" fill="#141922" text-anchor="start">• Pemberitahuan &amp; klaim</text><path d="M290 100 L290 118" fill="none" stroke="#E07A2F" stroke-width="1.2" marker-end="url(#aho)"/><text x="560" y="140" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">Semua tercatat dalam</text><text x="560" y="158" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">korespondensi resmi</text><text x="560" y="176" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">dan arsip kontrak</text></svg>
+<figcaption>Administrasi kontrak berjalan sepanjang pelaksanaan. PHO (provisional hand over) dan FHO (final hand over) adalah istilah yang lazim dipakai di Indonesia.</figcaption></figure>
+
+<h2>Memantau dan mengendalikan administrasi kontrak</h2>
+<p><strong>Korespondensi resmi.</strong> Semua instruksi, persetujuan, dan pemberitahuan dibuat tertulis, bernomor, dan diarsip. Instruksi lisan di lapangan segera dikonfirmasi tertulis.</p>
+<p><strong>Pembayaran.</strong> Sertifikat pembayaran bulanan (MC, <em>monthly certificate</em>) atau termin progres disusun dari opname bersama. Lihat <a href="/belajar/keuangan-proyek-dan-arus-kas/">keuangan proyek</a>.</p>
+<p><strong>Perubahan.</strong> Pekerjaan tambah atau kurang dikerjakan setelah ada perintah perubahan, lalu dituangkan dalam addendum yang mengatur harga dan waktu. Istilah yang sering dipakai di lapangan antara lain CCO (<em>contract change order</em>) dan MC-0 (<em>mutual check</em> awal untuk menyesuaikan volume kontrak dengan kondisi lapangan).</p>
+<p><strong>Klaim.</strong> Klaim adalah permintaan tambahan waktu atau biaya atas kejadian yang menurut kontrak menjadi tanggungan pihak lain. Kuncinya: pemberitahuan tepat waktu dan bukti kontemporer (catatan harian, foto, jadwal yang diperbarui).</p>
+<figure>
+<svg viewBox="0 0 680 230" role="img" aria-label="Alur perubahan dan klaim: kejadian, pemberitahuan tertulis dalam batas waktu kontrak, rincian dan bukti, penilaian, kesepakatan, atau penyelesaian sengketa bertahap."><rect x="0" y="0" width="680" height="230" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><rect x="10" y="30" width="122" height="74" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.5"/><text x="71.0" y="57.5" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Kejadian</text><text x="71.0" y="75.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">instruksi /</text><text x="71.0" y="90.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">hambatan</text><path d="M132 67 L144 67" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="144" y="30" width="122" height="74" rx="3" fill="#FBE3D0" stroke="#141922" stroke-width="1.5"/><text x="205.0" y="57.5" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Pemberitahuan</text><text x="205.0" y="75.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">tertulis, dalam</text><text x="205.0" y="90.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">batas waktu</text><path d="M266 67 L278 67" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="278" y="30" width="122" height="74" rx="3" fill="#FBE3D0" stroke="#141922" stroke-width="1.5"/><text x="339.0" y="57.5" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Rincian &amp; bukti</text><text x="339.0" y="75.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">biaya, waktu,</text><text x="339.0" y="90.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">catatan</text><path d="M400 67 L412 67" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="412" y="30" width="122" height="74" rx="3" fill="#E8EEF9" stroke="#141922" stroke-width="1.5"/><text x="473.0" y="57.5" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Penilaian</text><text x="473.0" y="75.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">pengawas /</text><text x="473.0" y="90.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">pemilik</text><path d="M534 67 L546 67" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="546" y="30" width="122" height="74" rx="3" fill="#DCF1E3" stroke="#141922" stroke-width="1.5"/><text x="607.0" y="57.5" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Sepakat</text><text x="607.0" y="75.8" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">addendum, bayar,</text><text x="607.0" y="90.1" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">perpanjang</text><path d="M474 104 L474 140" fill="none" stroke="#C2412D" stroke-width="1.4" marker-end="url(#ah)"/><text x="482" y="128" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#C2412D" text-anchor="start">tidak sepakat</text><rect x="60" y="146" width="132" height="34" rx="3" fill="#F9DAD3" stroke="#C2412D" stroke-width="1.2"/><text x="126.0" y="168" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#141922" text-anchor="middle">Musyawarah</text><path d="M192 163 L206 163" fill="none" stroke="#C2412D" stroke-width="1.2" marker-end="url(#ah)"/><rect x="206" y="146" width="132" height="34" rx="3" fill="#F9DAD3" stroke="#C2412D" stroke-width="1.2"/><text x="272.0" y="168" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#141922" text-anchor="middle">Mediasi</text><path d="M338 163 L352 163" fill="none" stroke="#C2412D" stroke-width="1.2" marker-end="url(#ah)"/><rect x="352" y="146" width="132" height="34" rx="3" fill="#F9DAD3" stroke="#C2412D" stroke-width="1.2"/><text x="418.0" y="168" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#141922" text-anchor="middle">Konsiliasi</text><path d="M484 163 L498 163" fill="none" stroke="#C2412D" stroke-width="1.2" marker-end="url(#ah)"/><rect x="498" y="146" width="180" height="34" rx="3" fill="#F9DAD3" stroke="#C2412D" stroke-width="1.2"/><text x="588.0" y="168" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#141922" text-anchor="middle">Arbitrase / pengadilan</text><text x="340" y="210" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">Tahapan penyelesaian sengketa mengikuti yang diatur dalam kontrak dan UU 2/2017</text></svg>
+<figcaption>Klaim paling sering gagal bukan karena tidak berhak, tetapi karena pemberitahuan terlambat atau bukti tidak tercatat. Pada FIDIC 2017, misalnya, pemberitahuan klaim diminta dalam 28 hari.</figcaption></figure>
+<p>Untuk menilai dampak keterlambatan terhadap jadwal, praktisi memakai analisis jadwal forensik, misalnya panduan AACE International RP 29R-03 atau <em>Delay and Disruption Protocol</em> dari Society of Construction Law.</p>
+
+<h2>Menutup kontrak</h2>
+<p>Penutupan meliputi serah terima pertama (PHO) dengan daftar perbaikan, masa pemeliharaan, serah terima akhir (FHO), pengembalian jaminan atau retensi, penyerahan dokumen as-built dan manual, serta perhitungan akhir. Model as-built yang rapi memudahkan pemilik merawat bangunan, lihat <a href="/belajar/digital-twin-gedung/">digital twin gedung</a>.</p>
+
+<div class="unitbox"><span class="k">Unit SKKNI Manajemen Proyek · N.71MPK00.013.1</span><b>Mengelola Manajemen Kontrak Proyek</b><p>Materi ringkas, latihan, rujukan, dan video unit ini ada di <a href="/project-manajemen/#unit-013">modul Project manajemen</a>. Acuan: Kepmenaker No. 281 Tahun 2026.</p></div>
+<h2>Tanya jawab</h2>
+<h3>Apa itu addendum kontrak?</h3>
+<p>Dokumen perubahan kontrak yang disepakati para pihak, misalnya karena pekerjaan tambah atau kurang, perubahan waktu, atau perubahan harga. Addendum menjadi bagian dari kontrak.</p>
+<h3>Apa beda PHO dan FHO?</h3>
+<p>PHO (provisional hand over) adalah serah terima pertama setelah pekerjaan selesai, yang memulai masa pemeliharaan. FHO (final hand over) adalah serah terima akhir setelah masa pemeliharaan selesai dan cacat diperbaiki.</p>
+<h3>Apa yang membuat klaim konstruksi ditolak?</h3>
+<p>Penyebab umum adalah pemberitahuan yang terlambat dari batas waktu kontrak, tidak ada bukti kontemporer, dan dampak waktu atau biaya yang tidak dihitung dengan metode yang jelas.</p>
+<h3>Bagaimana penyelesaian sengketa kontrak konstruksi?</h3>
+<p>Diutamakan musyawarah. Jika tidak tercapai, ditempuh tahapan yang diatur dalam kontrak, misalnya mediasi, konsiliasi, dan arbitrase, sebagaimana diatur dalam UU No. 2 Tahun 2017.</p>
+<section class="yt-videos" aria-label="Video tutorial">
+<h2>Video tutorial</h2>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/l8hzPFInjBQ" title="Opnam Volume Pekerjaan oleh Supervisor (Kolab)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Opnam Volume Pekerjaan oleh Supervisor (Kolab) · <a href="https://www.youtube.com/watch?v=l8hzPFInjBQ" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/4n6A_Tz8IeQ" title="Action Plan &amp; Target Recovery Jadwal Terlambat (Kolab)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Action Plan &amp; Target Recovery Jadwal Terlambat (Kolab) · <a href="https://www.youtube.com/watch?v=4n6A_Tz8IeQ" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+</section>
+<aside class="octo"><h2>Konten Octonaut terkait</h2><ul><li><span class="k">Artikel</span><a href="/belajar/pengadaan-proyek-konstruksi/">Pengadaan proyek konstruksi: strategi, pemilihan penyedia, evaluasi penawaran, dan dokumen kontrak</a></li><li><span class="k">Artikel</span><a href="/belajar/keuangan-proyek-dan-arus-kas/">Keuangan proyek: arus kas, termin, uang muka, retensi, jaminan, dan evaluasi kinerja keuangan</a></li><li><span class="k">Artikel</span><a href="/belajar/integrasi-proyek/">Integrasi proyek: rencana terpadu, siklus kendali, pengendalian perubahan, dan penutupan proyek</a></li><li><span class="k">Artikel</span><a href="/belajar/digital-twin-gedung/">Digital twin untuk gedung: apa gunanya setelah bangunan jadi</a></li><li><span class="k">Aplikasi</span><a href="https://kolab.octonaut.id/">Kolab</a></li><li><span class="k">Modul</span><a href="/project-manajemen/">Project manajemen: 15 unit SKKNI Manajemen Proyek</a></li></ul></aside>
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul>
+<li><a href="https://jdih.kemnaker.go.id/peraturan/detail/3106/keputusan-menteri-ketenagakerjaan-nomor-281-tahun-2026">Kepmenaker No. 281 Tahun 2026</a>, elemen kompetensi unit 013.</li>
+<li>UU No. 2 Tahun 2017 tentang Jasa Konstruksi, ketentuan kontrak kerja konstruksi dan penyelesaian sengketa.</li>
+<li>FIDIC (2017, cetak ulang 2022), <em>Conditions of Contract for Construction</em> (Red Book), <em>Plant and Design-Build</em> (Yellow Book), <em>EPC/Turnkey Projects</em> (Silver Book).</li>
+<li>AACE International, RP 29R-03 <em>Forensic Schedule Analysis</em>; Society of Construction Law (2017), <em>Delay and Disruption Protocol</em>, edisi 2.</li>
+</ul>
+</section>
+<nav class="series-nav" aria-label="Seri artikel project manajemen">
+<a href="/belajar/keuangan-proyek-dan-arus-kas/"><span>← Sebelumnya</span><b>Keuangan proyek: arus kas, termin, uang muka, retensi, jaminan, dan evaluasi kinerja keuangan</b></a>
+<a class="next" href="/belajar/pemangku-kepentingan-proyek/"><span>Berikutnya →</span><b>Pemangku kepentingan proyek: identifikasi, matriks kekuasaan–kepentingan, rencana keterlibatan, dan komunikasi</b></a>
+</nav>
+<div class="more"><a class="fill" href="/project-manajemen/">Modul Project manajemen</a><a href="/belajar/">Semua artikel</a><a href="/bim-academy/">BIM Academy</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a href="https://kolab.octonaut.id/">Kolab</a>
+<a href="https://gudang.octonaut.id/">Gudang</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk kewajiban hukum dan kontrak, pakai dokumen resmi yang berlaku.</span></div>
+</footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kepemimpinan proyek konstruksi: komunikasi, kinerja tim, konflik · Octonaut</title>
+<meta name="description" content="Unit 003 SKKNI Manajemen Proyek: menyusun strategi kepemimpinan, mengatur ritme komunikasi dan koordinasi, mengevaluasi kinerja tim dengan PPC, mengelola konflik, dan mencatat keputusan.">
+<link rel="canonical" href="https://octonaut.id/belajar/kepemimpinan-proyek/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/kepemimpinan-proyek/">
+<meta property="og:title" content="Kepemimpinan proyek konstruksi: komunikasi, kinerja tim, konflik · Octonaut">
+<meta property="og:description" content="Unit 003 SKKNI Manajemen Proyek: menyusun strategi kepemimpinan, mengatur ritme komunikasi dan koordinasi, mengevaluasi kinerja tim dengan PPC, mengelola konflik, dan mencatat keputusan.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Kepemimpinan proyek: strategi, komunikasi tim, evaluasi kinerja, konflik, dan keputusan", "description": "Unit 003 SKKNI Manajemen Proyek: menyusun strategi kepemimpinan, mengatur ritme komunikasi dan koordinasi, mengevaluasi kinerja tim dengan PPC, mengelola konflik, dan mencatat keputusan.", "inLanguage": "id-ID", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/"}, "mainEntityOfPage": "https://octonaut.id/belajar/kepemimpinan-proyek/", "image": "https://octonaut.id/og.jpg", "isPartOf": {"@type": "Course", "@id": "https://octonaut.id/project-manajemen/#course", "name": "Project manajemen: belajar manajemen proyek sesuai SKKNI"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Apa saja elemen kompetensi kepemimpinan proyek di SKKNI?", "acceptedAnswer": {"@type": "Answer", "text": "Menyusun strategi kepemimpinan proyek, mengelola komunikasi dan koordinasi tim, mengevaluasi kinerja tim, serta mengelola konflik dan mengambil keputusan."}}, {"@type": "Question", "name": "Apa itu PPC dalam proyek?", "acceptedAnswer": {"@type": "Answer", "text": "Percent Plan Complete: persentase pekerjaan yang dijanjikan tim untuk minggu itu dan benar-benar selesai. PPC dipakai dalam Last Planner System untuk mengukur keandalan perencanaan jangka pendek."}}, {"@type": "Question", "name": "Bagaimana cara menangani konflik antar-subkontraktor?", "acceptedAnswer": {"@type": "Answer", "text": "Pisahkan fakta dari posisi, cari kepentingan masing-masing (misalnya akses area kerja atau urutan pekerjaan), lalu cari solusi bersama dalam rapat koordinasi. Catat keputusan dan sesuaikan jadwal mingguan."}}, {"@type": "Question", "name": "Apa isi log keputusan proyek?", "acceptedAnswer": {"@type": "Answer", "text": "Tanggal, masalah, pilihan yang dipertimbangkan, keputusan yang diambil, siapa yang memutuskan, dan dampaknya terhadap biaya, waktu, dan mutu."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Project manajemen", "item": "https://octonaut.id/project-manajemen/"}, {"@type": "ListItem", "position": 3, "name": "Kepemimpinan proyek: strategi, komunikasi tim, evaluasi kinerja, konflik, dan keputusan", "item": "https://octonaut.id/belajar/kepemimpinan-proyek/"}]}]}</script>
+<style>
+.unitbox{border:1.5px solid var(--ink);background:var(--paper);padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.unitbox .k{font-family:var(--mono);font-size:12.5px;color:var(--muted);text-transform:uppercase}
+.unitbox b{font-family:var(--display);font-size:22px;font-weight:600;line-height:1.15}
+.unitbox p{font-size:15.5px;color:var(--muted)}
+.octo{border:1.5px solid var(--ink);background:var(--paper);padding:18px 20px}
+.octo h2{margin-top:0}
+.octo ul{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-direction:column;gap:8px}
+.octo li{display:flex;gap:10px;align-items:baseline;font-size:16px;line-height:1.45}
+.octo .k{flex:none;width:72px;font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.series-nav a{border:1px solid var(--rule);background:var(--paper);padding:12px 14px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:2px}
+.series-nav a span{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav a b{font-weight:600;font-size:15.5px;line-height:1.35}
+.series-nav a.next{text-align:right}
+@media (max-width:760px){.series-nav{grid-template-columns:1fr}}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/belajar/" aria-current="page">Belajar</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/project-manajemen/">Project manajemen</a> / Artikel</div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">SKKNI MANAJEMEN PROYEK · UNIT 003</span>
+<h1>Kepemimpinan proyek: strategi, komunikasi tim, evaluasi kinerja, konflik, dan keputusan</h1>
+<p class="lede">Tim proyek konstruksi berisi orang dari banyak perusahaan yang baru bertemu dan harus bekerja cepat di bawah tekanan. Kepemimpinan menentukan apakah mereka bekerja sebagai satu tim. Artikel ini membahas unit 003 SKKNI Manajemen Proyek.</p>
+<div class="meta"><span>Diperbarui 13 Desember 2026</span><span>Unit SKKNI N.71MPK00.003.1</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+<div class="note"><strong>Ringkasnya:</strong> unit 003 punya empat elemen: <strong>menyusun strategi kepemimpinan</strong>, <strong>mengelola komunikasi dan koordinasi tim</strong>, <strong>mengevaluasi kinerja tim</strong>, serta <strong>mengelola konflik dan mengambil keputusan</strong>. Alat praktisnya: matriks peran (RACI), ritme rapat dengan keluaran tertulis, ukuran kinerja seperti PPC, gaya penanganan konflik yang sesuai situasi, dan log keputusan.</div>
+
+<p>Manajer proyek jarang punya wewenang penuh atas semua orang di proyek. Subkontraktor punya atasan sendiri, konsultan pengawas mewakili pemilik, dan perencana bekerja di kantor lain. Karena itu kepemimpinan proyek lebih banyak bergantung pada kejelasan, kepercayaan, dan konsistensi daripada jabatan. PMBOK edisi 8 menempatkan hal ini sebagai prinsip: memimpin dengan akuntabel dan membangun tim yang berdaya.</p>
+
+<h2>Menyusun strategi kepemimpinan</h2>
+<p>Strategi kepemimpinan menjawab tiga pertanyaan di awal proyek:</p>
+<ul>
+<li><strong>Siapa mengerjakan dan memutuskan apa?</strong> Tuangkan dalam struktur organisasi dan matriks RACI (<em>responsible, accountable, consulted, informed</em>). Contohnya ada di artikel <a href="/belajar/tim-bim-peran-dan-raci/">peran tim dan matriks RACI</a>.</li>
+<li><strong>Apa nilai dan aturan main tim?</strong> Misalnya keselamatan di atas jadwal, masalah dilaporkan hari itu juga, dan keputusan dicatat.</li>
+<li><strong>Gaya apa yang dibutuhkan?</strong> Tim baru dan belum berpengalaman butuh arahan rinci; tim senior butuh ruang mengambil keputusan dan dukungan saat ada hambatan.</li>
+</ul>
+
+<h2>Mengelola komunikasi dan koordinasi</h2>
+<p>Masalah komunikasi paling umum di proyek bukan kurang rapat, tetapi rapat tanpa keluaran. Tetapkan ritme yang tetap, peserta yang tepat, dan hasil tertulis untuk setiap forum.</p>
+<figure>
+<svg viewBox="0 0 680 250" role="img" aria-label="Ritme komunikasi proyek: rapat harian, mingguan, bulanan, dan pertemuan saat ada keputusan besar, dengan peserta dan keluaran masing-masing."><rect x="0" y="0" width="680" height="250" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><rect x="14" y="14" width="652" height="30" rx="2" fill="#141922" stroke="#141922" stroke-width="1.5"/><text x="24" y="34" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="700" fill="#fff" text-anchor="start">FREKUENSI</text><text x="124" y="34" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="700" fill="#fff" text-anchor="start">FORUM</text><text x="320" y="34" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="700" fill="#fff" text-anchor="start">PESERTA</text><text x="500" y="34" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="700" fill="#fff" text-anchor="start">KELUARAN</text><rect x="14" y="50" width="652" height="42" rx="2" fill="#E8EEF9" stroke="#141922" stroke-width="1"/><text x="24" y="77" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="start">Harian</text><text x="124" y="76" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#141922" text-anchor="start">Toolbox &amp; koordinasi lapangan</text><text x="320" y="76" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#141922" text-anchor="start">pelaksana, mandor, K3</text><text x="500" y="76" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#141922" text-anchor="start">rencana kerja hari ini</text><rect x="14" y="98" width="652" height="42" rx="2" fill="#E8EEF9" stroke="#141922" stroke-width="1"/><text x="24" y="125" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="start">Mingguan</text><text x="124" y="124" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#141922" text-anchor="start">Rapat koordinasi &amp; lookahead</text><text x="320" y="124" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#141922" text-anchor="start">PM, pengawas, MK, subkon</text><text x="500" y="124" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#141922" text-anchor="start">komitmen &amp; kendala</text><rect x="14" y="146" width="652" height="42" rx="2" fill="#FBE3D0" stroke="#141922" stroke-width="1"/><text x="24" y="173" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="start">Bulanan</text><text x="124" y="172" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#141922" text-anchor="start">Rapat kemajuan pemilik</text><text x="320" y="172" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#141922" text-anchor="start">pemilik, MK, PM, perencana</text><text x="500" y="172" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#141922" text-anchor="start">laporan progres, biaya, risiko</text><rect x="14" y="194" width="652" height="42" rx="2" fill="#DEE2E7" stroke="#141922" stroke-width="1"/><text x="24" y="221" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="start">Saat perlu</text><text x="124" y="220" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#141922" text-anchor="start">Rapat keputusan / eskalasi</text><text x="320" y="220" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#141922" text-anchor="start">pengambil keputusan</text><text x="500" y="220" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#141922" text-anchor="start">keputusan tercatat</text></svg>
+<figcaption>Contoh ritme komunikasi untuk proyek gedung kecil sampai menengah. Setiap forum punya keluaran tertulis agar keputusan tidak hilang.</figcaption></figure>
+<p>Gunakan satu tempat penyimpanan informasi yang disepakati, sehingga gambar dan keputusan terbaru mudah ditemukan. Dalam proyek BIM, tempat ini disebut <a href="/belajar/common-data-environment-cde/">common data environment (CDE)</a>.</p>
+
+<h2>Mengevaluasi kinerja tim</h2>
+<p>Ukur kinerja tim dengan angka yang dimengerti semua orang dan bisa dipengaruhi tim itu sendiri:</p>
+<ul>
+<li><strong>PPC (percent plan complete)</strong>: persentase komitmen mingguan yang benar-benar selesai. Angka ini berasal dari Last Planner System dan sekaligus menunjukkan alasan pekerjaan tidak selesai.</li>
+<li><strong>SPI dan deviasi kurva S</strong> untuk jadwal keseluruhan, dibahas di <a href="/belajar/kurva-s-dan-progres-proyek/">kurva S proyek</a>.</li>
+<li><strong>Temuan mutu dan K3</strong> per minggu, termasuk berapa yang ditutup tepat waktu.</li>
+</ul>
+<p>Bahas hasilnya bersama tim, cari akar masalah, dan akui tim yang konsisten. Evaluasi yang hanya mencari siapa yang salah membuat orang menyembunyikan masalah.</p>
+
+<h2>Mengelola konflik dan mengambil keputusan</h2>
+<p>Konflik di proyek wajar: perbedaan tafsir gambar, perebutan area kerja antar-subkontraktor, atau perubahan yang memengaruhi biaya. Model Thomas–Kilmann memetakan lima gaya menangani konflik berdasarkan seberapa tegas Anda memperjuangkan kepentingan sendiri dan seberapa besar perhatian pada kepentingan pihak lain.</p>
+<figure>
+<svg viewBox="0 0 680 330" role="img" aria-label="Lima gaya menangani konflik menurut model Thomas-Kilmann pada sumbu ketegasan dan kerja sama."><rect x="0" y="0" width="680" height="330" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><path d="M80 290 L80 30" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><path d="M80 290 L620 290" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><text x="92" y="30" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#141922" text-anchor="start">Ketegasan</text><text x="350" y="318" font-family="IBM Plex Sans, Arial, sans-serif" font-size="13" font-weight="600" fill="#141922" text-anchor="middle">Kerja sama (memperhatikan kepentingan pihak lain)</text><rect x="65" y="42" width="170" height="56" rx="3" fill="#F9DAD3" stroke="#C2412D" stroke-width="1.5"/><text x="150" y="66" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="middle">Bersaing</text><text x="150" y="86" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">keputusan darurat K3</text><rect x="465" y="42" width="170" height="56" rx="3" fill="#DCF1E3" stroke="#1E8E5A" stroke-width="1.5"/><text x="550" y="66" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="middle">Berkolaborasi</text><text x="550" y="86" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">masalah desain yang penting</text><rect x="265" y="137" width="170" height="56" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="350" y="161" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="middle">Berkompromi</text><text x="350" y="181" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">negosiasi harga perubahan</text><rect x="65" y="222" width="170" height="56" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.5"/><text x="150" y="246" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="middle">Menghindari</text><text x="150" y="266" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">isu kecil, tunggu data</text><rect x="465" y="222" width="170" height="56" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.5"/><text x="550" y="246" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="middle">Mengakomodasi</text><text x="550" y="266" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">isu kecil bagi Anda</text></svg>
+<figcaption>Tidak ada gaya yang selalu benar. Contoh di bawah tiap gaya menunjukkan situasi proyek yang cocok untuk gaya itu.</figcaption></figure>
+<p>Untuk keputusan, biasakan <strong>log keputusan</strong>: tanggal, masalah, pilihan yang dipertimbangkan, keputusan, siapa yang memutuskan, dan dampaknya pada biaya dan waktu. Log ini melindungi semua pihak saat ada klaim atau pergantian personel.</p>
+
+<div class="unitbox"><span class="k">Unit SKKNI Manajemen Proyek · N.71MPK00.003.1</span><b>Melaksanakan Kepemimpinan Proyek</b><p>Materi ringkas, latihan, rujukan, dan video unit ini ada di <a href="/project-manajemen/#unit-003">modul Project manajemen</a>. Acuan: Kepmenaker No. 281 Tahun 2026.</p></div>
+<h2>Tanya jawab</h2>
+<h3>Apa saja elemen kompetensi kepemimpinan proyek di SKKNI?</h3>
+<p>Menyusun strategi kepemimpinan proyek, mengelola komunikasi dan koordinasi tim, mengevaluasi kinerja tim, serta mengelola konflik dan mengambil keputusan.</p>
+<h3>Apa itu PPC dalam proyek?</h3>
+<p>Percent Plan Complete: persentase pekerjaan yang dijanjikan tim untuk minggu itu dan benar-benar selesai. PPC dipakai dalam Last Planner System untuk mengukur keandalan perencanaan jangka pendek.</p>
+<h3>Bagaimana cara menangani konflik antar-subkontraktor?</h3>
+<p>Pisahkan fakta dari posisi, cari kepentingan masing-masing (misalnya akses area kerja atau urutan pekerjaan), lalu cari solusi bersama dalam rapat koordinasi. Catat keputusan dan sesuaikan jadwal mingguan.</p>
+<h3>Apa isi log keputusan proyek?</h3>
+<p>Tanggal, masalah, pilihan yang dipertimbangkan, keputusan yang diambil, siapa yang memutuskan, dan dampaknya terhadap biaya, waktu, dan mutu.</p>
+<section class="yt-videos" aria-label="Video tutorial">
+<h2>Video tutorial</h2>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/DL6mLL6VNVw" title="Atur Proyek, Undang Tim &amp; Hak Akses per Peran di Kolab" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Atur Proyek, Undang Tim &amp; Hak Akses per Peran di Kolab · <a href="https://www.youtube.com/watch?v=DL6mLL6VNVw" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/B-MF-7Auxx8" title="Studi Kasus: Koordinasi Tim Proyek Berbasis Peran" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Studi Kasus: Koordinasi Tim Proyek Berbasis Peran · <a href="https://www.youtube.com/watch?v=B-MF-7Auxx8" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+</section>
+<aside class="octo"><h2>Konten Octonaut terkait</h2><ul><li><span class="k">Video</span><a href="https://www.youtube.com/watch?v=BIKg6rLv7pw" target="_blank" rel="noopener">Hitung PPC &amp; Analisis Alasan Pekerjaan Tidak Selesai</a></li><li><span class="k">Video</span><a href="https://www.youtube.com/watch?v=Dj5ygResACs" target="_blank" rel="noopener">Studi Kasus: Siklus Kendali Mingguan Gedung 4 Lantai</a></li><li><span class="k">Artikel</span><a href="/belajar/tim-bim-peran-dan-raci/">Menyusun tim BIM proyek: peran, matriks RACI, dan dokumentasi</a></li><li><span class="k">Artikel</span><a href="/belajar/jadwal-4d-dan-last-planner/">Jadwal 4D BIM dan Last Planner: dari time schedule MS Project ke model</a></li><li><span class="k">Artikel</span><a href="/belajar/pemangku-kepentingan-proyek/">Pemangku kepentingan proyek: identifikasi, matriks kekuasaan–kepentingan, rencana keterlibatan, dan komunikasi</a></li><li><span class="k">Aplikasi</span><a href="https://kolab.octonaut.id/">Kolab</a></li><li><span class="k">Modul</span><a href="/project-manajemen/">Project manajemen: 15 unit SKKNI Manajemen Proyek</a></li></ul></aside>
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul>
+<li><a href="https://jdih.kemnaker.go.id/peraturan/detail/3106/keputusan-menteri-ketenagakerjaan-nomor-281-tahun-2026">Kepmenaker No. 281 Tahun 2026</a>, elemen kompetensi unit 003.</li>
+<li><a href="https://www.pmi.org/standards/pmbok">PMBOK® Guide – Eighth Edition</a>, PMI. Prinsip memimpin dengan akuntabel dan tim yang berdaya.</li>
+<li>Thomas, K. W. dan Kilmann, R. H., <em>Thomas-Kilmann Conflict Mode Instrument</em> (1974). Lima gaya penanganan konflik.</li>
+<li>Ballard, G. (2000), <em>The Last Planner System of Production Control</em>, University of Birmingham. Ukuran PPC.</li>
+</ul>
+</section>
+<nav class="series-nav" aria-label="Seri artikel project manajemen">
+<a href="/belajar/keselamatan-konstruksi-smkk/"><span>← Sebelumnya</span><b>Keselamatan konstruksi di tempat kerja: SMKK, identifikasi bahaya, dan hierarki pengendalian</b></a>
+<a class="next" href="/belajar/ruang-lingkup-proyek-dan-wbs/"><span>Berikutnya →</span><b>Ruang lingkup proyek dan WBS: persyaratan, definisi, verifikasi, dan kendali perubahan</b></a>
+</nav>
+<div class="more"><a class="fill" href="/project-manajemen/">Modul Project manajemen</a><a href="/belajar/">Semua artikel</a><a href="/bim-academy/">BIM Academy</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a href="https://kolab.octonaut.id/">Kolab</a>
+<a href="https://gudang.octonaut.id/">Gudang</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk kewajiban hukum dan kontrak, pakai dokumen resmi yang berlaku.</span></div>
+</footer>
+
+</div>
+</body>
+</html>

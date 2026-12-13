@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keselamatan konstruksi dan SMKK untuk manajer proyek: RKK, IBPRP, pengendalian · Octonaut</title>
+<meta name="description" content="Cara merencanakan dan menerapkan pengendalian risiko keselamatan konstruksi: SMKK Permen PUPR 10/2021, dokumen RKK, RMPK, RKPPL, RMLLP, IBPRP, hierarki pengendalian, dan rutinitas K3 harian.">
+<link rel="canonical" href="https://octonaut.id/belajar/keselamatan-konstruksi-smkk/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/keselamatan-konstruksi-smkk/">
+<meta property="og:title" content="Keselamatan konstruksi dan SMKK untuk manajer proyek: RKK, IBPRP, pengendalian · Octonaut">
+<meta property="og:description" content="Cara merencanakan dan menerapkan pengendalian risiko keselamatan konstruksi: SMKK Permen PUPR 10/2021, dokumen RKK, RMPK, RKPPL, RMLLP, IBPRP, hierarki pengendalian, dan rutinitas K3 harian.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Keselamatan konstruksi di tempat kerja: SMKK, identifikasi bahaya, dan hierarki pengendalian", "description": "Cara merencanakan dan menerapkan pengendalian risiko keselamatan konstruksi: SMKK Permen PUPR 10/2021, dokumen RKK, RMPK, RKPPL, RMLLP, IBPRP, hierarki pengendalian, dan rutinitas K3 harian.", "inLanguage": "id-ID", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/"}, "mainEntityOfPage": "https://octonaut.id/belajar/keselamatan-konstruksi-smkk/", "image": "https://octonaut.id/og.jpg", "isPartOf": {"@type": "Course", "@id": "https://octonaut.id/project-manajemen/#course", "name": "Project manajemen: belajar manajemen proyek sesuai SKKNI"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Apa itu SMKK?", "acceptedAnswer": {"@type": "Answer", "text": "Sistem Manajemen Keselamatan Konstruksi, bagian dari sistem manajemen pelaksanaan pekerjaan konstruksi untuk menjamin keselamatan konstruksi. Pedomannya Permen PUPR No. 10 Tahun 2021."}}, {"@type": "Question", "name": "Apa saja dokumen SMKK?", "acceptedAnswer": {"@type": "Answer", "text": "RKK (Rencana Keselamatan Konstruksi), RMPK (Rencana Mutu Pekerjaan Konstruksi), RKPPL (Rencana Kerja Pengelolaan dan Pemantauan Lingkungan Hidup), dan RMLLP (Rencana Manajemen Lalu Lintas Pekerjaan)."}}, {"@type": "Question", "name": "Apa urutan hierarki pengendalian risiko?", "acceptedAnswer": {"@type": "Answer", "text": "Eliminasi, substitusi, rekayasa teknik, pengendalian administratif, dan alat pelindung diri (APD). Pengendalian di urutan atas lebih efektif karena tidak bergantung pada perilaku pekerja."}}, {"@type": "Question", "name": "Apakah biaya K3 boleh dimasukkan ke RAB?", "acceptedAnswer": {"@type": "Answer", "text": "Ya. Untuk proyek bidang PU, biaya penerapan SMKK dihitung sesuai kebutuhan pengendalian dan dimasukkan dalam perkiraan biaya mengikuti pedoman perkiraan biaya (Permen PUPR 8/2023)."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Project manajemen", "item": "https://octonaut.id/project-manajemen/"}, {"@type": "ListItem", "position": 3, "name": "Keselamatan konstruksi di tempat kerja: SMKK, identifikasi bahaya, dan hierarki pengendalian", "item": "https://octonaut.id/belajar/keselamatan-konstruksi-smkk/"}]}]}</script>
+<style>
+.unitbox{border:1.5px solid var(--ink);background:var(--paper);padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.unitbox .k{font-family:var(--mono);font-size:12.5px;color:var(--muted);text-transform:uppercase}
+.unitbox b{font-family:var(--display);font-size:22px;font-weight:600;line-height:1.15}
+.unitbox p{font-size:15.5px;color:var(--muted)}
+.octo{border:1.5px solid var(--ink);background:var(--paper);padding:18px 20px}
+.octo h2{margin-top:0}
+.octo ul{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-direction:column;gap:8px}
+.octo li{display:flex;gap:10px;align-items:baseline;font-size:16px;line-height:1.45}
+.octo .k{flex:none;width:72px;font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.series-nav a{border:1px solid var(--rule);background:var(--paper);padding:12px 14px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:2px}
+.series-nav a span{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav a b{font-weight:600;font-size:15.5px;line-height:1.35}
+.series-nav a.next{text-align:right}
+@media (max-width:760px){.series-nav{grid-template-columns:1fr}}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/belajar/" aria-current="page">Belajar</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/project-manajemen/">Project manajemen</a> / Artikel</div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">SKKNI MANAJEMEN PROYEK · UNIT 002</span>
+<h1>Keselamatan konstruksi di tempat kerja: SMKK, identifikasi bahaya, dan hierarki pengendalian</h1>
+<p class="lede">Keselamatan bukan urusan petugas K3 saja. Manajer proyek yang menentukan metode kerja, jadwal, dan anggaran, sehingga keputusannya paling besar pengaruhnya pada keselamatan. Artikel ini membahas unit 002 SKKNI Manajemen Proyek.</p>
+<div class="meta"><span>Diperbarui 13 Desember 2026</span><span>Unit SKKNI N.71MPK00.002.1</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+<div class="note"><strong>Ringkasnya:</strong> unit 002 berisi dua elemen: <strong>merencanakan</strong> dan <strong>menerapkan</strong> pengendalian risiko keselamatan konstruksi. Di Indonesia kerangkanya adalah SMKK (Permen PUPR 10/2021) dengan dokumen RKK, RMPK, RKPPL, dan RMLLP. Pengendalian dipilih mengikuti hierarki: eliminasi, substitusi, rekayasa, administrasi, baru APD.</div>
+
+<p>Pekerjaan konstruksi termasuk pekerjaan dengan risiko kecelakaan tinggi: bekerja di ketinggian, alat berat, galian, listrik sementara, dan pengangkatan material. Hampir semua kecelakaan berat punya tanda-tanda sebelumnya yang bisa dikendalikan kalau direncanakan sejak metode kerja disusun.</p>
+
+<h2>SMKK: kerangka keselamatan konstruksi di Indonesia</h2>
+<p><strong>Sistem Manajemen Keselamatan Konstruksi (SMKK)</strong> diatur dalam Permen PUPR No. 10 Tahun 2021, yang menggantikan Permen PUPR 21/2019. SMKK mencakup keamanan, keselamatan, kesehatan, dan keberlanjutan, sehingga tidak hanya K3 pekerja tetapi juga mutu pekerjaan, lingkungan, dan keselamatan publik di sekitar proyek. Dokumen utamanya:</p>
+<figure>
+<svg viewBox="0 0 680 250" role="img" aria-label="Empat dokumen SMKK dari Permen PUPR 10/2021: RKK, RMPK, RKPPL, dan RMLLP, disusun dari identifikasi bahaya dan masuk ke kontrak."><rect x="0" y="0" width="680" height="250" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><rect x="225" y="14" width="230" height="52" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.5"/><text x="340.0" y="37.625" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle">IBPRP &amp; AKK</text><text x="340.0" y="56.575" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">identifikasi bahaya, risiko, peluang</text><rect x="14" y="100" width="152" height="74" rx="3" fill="#F9DAD3" stroke="#C2412D" stroke-width="1.5"/><text x="90.0" y="129.35" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="20" font-weight="700" fill="#141922" text-anchor="middle">RKK</text><text x="90.0" y="147.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">Rencana Keselamatan</text><text x="90.0" y="160.65" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">Konstruksi</text><path d="M340 66 L340 82 L90 82 L90 98" fill="none" stroke="#141922" stroke-width="1.3" marker-end="url(#ah)"/><rect x="180" y="100" width="152" height="74" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="256.0" y="129.35" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="20" font-weight="700" fill="#141922" text-anchor="middle">RMPK</text><text x="256.0" y="147.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">Rencana Mutu</text><text x="256.0" y="160.65" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">Pekerjaan Konstruksi</text><path d="M340 66 L340 82 L256 82 L256 98" fill="none" stroke="#141922" stroke-width="1.3" marker-end="url(#ah)"/><rect x="346" y="100" width="152" height="74" rx="3" fill="#DCF1E3" stroke="#1E8E5A" stroke-width="1.5"/><text x="422.0" y="129.35" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="20" font-weight="700" fill="#141922" text-anchor="middle">RKPPL</text><text x="422.0" y="147.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">Rencana Kerja Pengelolaan &amp;</text><text x="422.0" y="160.65" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">Pemantauan Lingkungan</text><path d="M340 66 L340 82 L422 82 L422 98" fill="none" stroke="#141922" stroke-width="1.3" marker-end="url(#ah)"/><rect x="512" y="100" width="152" height="74" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.5"/><text x="588.0" y="129.35" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="20" font-weight="700" fill="#141922" text-anchor="middle">RMLLP</text><text x="588.0" y="147.0" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">Rencana Manajemen</text><text x="588.0" y="160.65" font-family="IBM Plex Sans, Arial, sans-serif" font-size="10.5" font-weight="400" fill="#4A5261" text-anchor="middle">Lalu Lintas Pekerjaan</text><path d="M340 66 L340 82 L588 82 L588 98" fill="none" stroke="#141922" stroke-width="1.3" marker-end="url(#ah)"/><rect x="90" y="200" width="500" height="36" rx="3" fill="#141922" stroke="#141922" stroke-width="1.5"/><text x="340" y="223" font-family="IBM Plex Sans, Arial, sans-serif" font-size="14" font-weight="600" fill="#fff" text-anchor="middle">Satu kesatuan dengan dokumen kontrak · dilaporkan bulanan</text><path d="M90 174 L200 198" fill="none" stroke="#4A5261" stroke-width="1.2" marker-end="url(#ah)"/><path d="M256 174 L256 198" fill="none" stroke="#4A5261" stroke-width="1.2" marker-end="url(#ah)"/><path d="M422 174 L422 198" fill="none" stroke="#4A5261" stroke-width="1.2" marker-end="url(#ah)"/><path d="M588 174 L480 198" fill="none" stroke="#4A5261" stroke-width="1.2" marker-end="url(#ah)"/></svg>
+<figcaption>Biaya penerapan SMKK dihitung dari kebutuhan pengendalian di dokumen-dokumen ini dan dimasukkan ke perkiraan biaya proyek.</figcaption></figure>
+<ul>
+<li><strong>RKK</strong> (Rencana Keselamatan Konstruksi): dokumen telaah keselamatan yang memuat elemen SMKK dan menjadi satu kesatuan dengan kontrak. Ada RKK penawaran dan RKK pelaksanaan.</li>
+<li><strong>RMPK</strong> (Rencana Mutu Pekerjaan Konstruksi): metode kerja, rencana inspeksi dan pengujian, serta pengendalian subpenyedia dan pemasok.</li>
+<li><strong>RKPPL</strong>: pengelolaan dan pemantauan lingkungan hidup selama pelaksanaan.</li>
+<li><strong>RMLLP</strong>: analisis dan pengaturan lalu lintas akibat pekerjaan.</li>
+</ul>
+<p>Di luar SMKK, berlaku juga UU No. 1 Tahun 1970 tentang Keselamatan Kerja dan PP No. 50 Tahun 2012 tentang Penerapan SMK3. Secara internasional, rujukannya adalah ISO 45001:2018.</p>
+
+<h2>Merencanakan pengendalian risiko</h2>
+<ol class="steps">
+<li><b>Uraikan pekerjaan menjadi kegiatan.</b> Ambil dari WBS dan jadwal: galian, pembesian, bekisting, pengecoran, pemasangan rangka atap, dan seterusnya.</li>
+<li><b>Identifikasi bahaya tiap kegiatan.</b> Jatuh, tertimpa, terjepit, tersengat listrik, longsor galian, kebakaran. SMKK menyebut tahap ini IBPRP (identifikasi bahaya, penilaian risiko, dan peluang).</li>
+<li><b>Nilai risikonya.</b> Kalikan kemungkinan dengan keparahan, misalnya skala 1–5, lalu tentukan tingkat risiko. Cara menilainya sama dengan <a href="/belajar/risiko-dan-peluang-proyek/">penilaian risiko proyek</a>.</li>
+<li><b>Pilih pengendalian mengikuti hierarki.</b> Mulai dari menghilangkan bahaya; APD adalah lapis terakhir.</li>
+<li><b>Masukkan ke metode, jadwal, dan anggaran.</b> Pengendalian yang tidak punya waktu dan biaya tidak akan dijalankan. Biaya penerapan SMKK dihitung dalam perkiraan biaya sesuai Permen PUPR 8/2023.</li>
+</ol>
+<figure>
+<svg viewBox="0 0 680 330" role="img" aria-label="Hierarki pengendalian risiko keselamatan: eliminasi, substitusi, rekayasa teknik, administrasi, dan alat pelindung diri, dari paling efektif ke paling lemah."><rect x="0" y="0" width="680" height="330" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><rect x="20.0" y="16" width="300" height="50" rx="3" fill="#DCF1E3" stroke="#1E8E5A" stroke-width="1.5"/><text x="170" y="38" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="middle">Eliminasi</text><text x="170" y="56" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">hilangkan bahayanya</text><text x="340" y="46" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#141922" text-anchor="start">Rakit di bawah, angkat dengan crane</text><rect x="42.0" y="74" width="256" height="50" rx="3" fill="#DCF1E3" stroke="#1E8E5A" stroke-width="1.5"/><text x="170" y="96" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="middle">Substitusi</text><text x="170" y="114" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">ganti dengan yang lebih aman</text><text x="340" y="104" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#141922" text-anchor="start">Pakai bekisting sistem, bukan perancah kayu darurat</text><rect x="64.0" y="132" width="212" height="50" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="170" y="154" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="middle">Rekayasa teknik</text><text x="170" y="172" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">pisahkan orang dari bahaya</text><text x="340" y="162" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#141922" text-anchor="start">Pagar pengaman tepi pelat, jaring, penutup lubang</text><rect x="86.0" y="190" width="168" height="50" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.5"/><text x="170" y="212" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="middle">Administrasi</text><text x="170" y="230" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">atur cara kerja</text><text x="340" y="220" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#141922" text-anchor="start">Izin kerja di ketinggian, JSA, rambu, rotasi kerja</text><rect x="108.0" y="248" width="124" height="50" rx="3" fill="#F9DAD3" stroke="#C2412D" stroke-width="1.5"/><text x="170" y="270" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="middle">APD</text><text x="170" y="288" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">lindungi pekerja</text><text x="340" y="278" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#141922" text-anchor="start">Helm, sabuk pengaman penuh, sepatu, rompi</text><path d="M24 26 L24 300" fill="none" stroke="#1E8E5A" stroke-width="2" marker-end="url(#ah)"/><text x="30" y="318" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="start">makin ke bawah makin bergantung pada perilaku orang</text></svg>
+<figcaption>Pilih pengendalian dari atas. APD tetap wajib, tetapi tidak boleh menjadi satu-satunya pengendalian untuk bahaya besar seperti jatuh dari ketinggian.</figcaption></figure>
+
+<h2>Menerapkan pengendalian di lapangan</h2>
+<p>Penerapan terlihat dari rutinitas yang konsisten, bukan dari banyaknya spanduk:</p>
+<ul>
+<li><strong>Induksi keselamatan</strong> untuk setiap pekerja dan tamu baru.</li>
+<li><strong>Toolbox meeting</strong> singkat setiap pagi yang membahas bahaya pekerjaan hari itu.</li>
+<li><strong>Izin kerja</strong> untuk pekerjaan berisiko tinggi: ketinggian, ruang terbatas, pekerjaan panas, pengangkatan berat.</li>
+<li><strong>Inspeksi</strong> perancah, alat angkat, instalasi listrik sementara, dan APD sesuai jadwal.</li>
+<li><strong>Pelaporan insiden dan hampir celaka</strong>, lalu penyelidikan akar masalah dan tindakan perbaikan.</li>
+<li><strong>Laporan bulanan</strong> penerapan SMKK kepada pengguna jasa.</li>
+</ul>
+<p>Tata letak lokasi juga menentukan keselamatan: jangkauan tower crane, jalur truk mixer, dan zona aman pejalan kaki. Merencanakannya di model 3D membantu menemukan benturan sebelum alat datang, lihat <a href="/belajar/tata-letak-proyek-dan-gudang/">tata letak lokasi proyek</a>.</p>
+
+<div class="unitbox"><span class="k">Unit SKKNI Manajemen Proyek · N.71MPK00.002.1</span><b>Menerapkan Keselamatan Konstruksi di Tempat Kerja</b><p>Materi ringkas, latihan, rujukan, dan video unit ini ada di <a href="/project-manajemen/#unit-002">modul Project manajemen</a>. Acuan: Kepmenaker No. 281 Tahun 2026.</p></div>
+<h2>Tanya jawab</h2>
+<h3>Apa itu SMKK?</h3>
+<p>Sistem Manajemen Keselamatan Konstruksi, bagian dari sistem manajemen pelaksanaan pekerjaan konstruksi untuk menjamin keselamatan konstruksi. Pedomannya Permen PUPR No. 10 Tahun 2021.</p>
+<h3>Apa saja dokumen SMKK?</h3>
+<p>RKK (Rencana Keselamatan Konstruksi), RMPK (Rencana Mutu Pekerjaan Konstruksi), RKPPL (Rencana Kerja Pengelolaan dan Pemantauan Lingkungan Hidup), dan RMLLP (Rencana Manajemen Lalu Lintas Pekerjaan).</p>
+<h3>Apa urutan hierarki pengendalian risiko?</h3>
+<p>Eliminasi, substitusi, rekayasa teknik, pengendalian administratif, dan alat pelindung diri (APD). Pengendalian di urutan atas lebih efektif karena tidak bergantung pada perilaku pekerja.</p>
+<h3>Apakah biaya K3 boleh dimasukkan ke RAB?</h3>
+<p>Ya. Untuk proyek bidang PU, biaya penerapan SMKK dihitung sesuai kebutuhan pengendalian dan dimasukkan dalam perkiraan biaya mengikuti pedoman perkiraan biaya (Permen PUPR 8/2023).</p>
+<section class="yt-videos" aria-label="Video tutorial">
+<h2>Video tutorial</h2>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/J_HWSlFlOdo" title="Clash Detection Site Layout: Crane, Bangunan &amp; Jalur" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Clash Detection Site Layout: Crane, Bangunan &amp; Jalur · <a href="https://www.youtube.com/watch?v=J_HWSlFlOdo" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/p9IKtQEjp0I" title="Impor DXF, IFC &amp; Siteplan JPG ke Site Layout (Konstruksi)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Impor DXF, IFC &amp; Siteplan JPG ke Site Layout (Konstruksi) · <a href="https://www.youtube.com/watch?v=p9IKtQEjp0I" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+</section>
+<aside class="octo"><h2>Konten Octonaut terkait</h2><ul><li><span class="k">Artikel</span><a href="/belajar/tata-letak-proyek-dan-gudang/">Merencanakan tata letak lokasi proyek dan stok material gudang</a></li><li><span class="k">Artikel</span><a href="/belajar/risiko-dan-peluang-proyek/">Risiko dan peluang proyek: identifikasi, analisis, matriks risiko, dan rencana tindakan</a></li><li><span class="k">Artikel</span><a href="/belajar/manajemen-lingkungan-proyek/">Manajemen lingkungan proyek: dokumen lingkungan, RKPPL, dampak di lokasi, dan limbah konstruksi</a></li><li><span class="k">Aplikasi</span><a href="https://konstruksi.octonaut.id/">Konstruksi</a></li><li><span class="k">Modul</span><a href="/project-manajemen/">Project manajemen: 15 unit SKKNI Manajemen Proyek</a></li></ul></aside>
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul>
+<li><a href="https://jdih.kemnaker.go.id/peraturan/detail/3106/keputusan-menteri-ketenagakerjaan-nomor-281-tahun-2026">Kepmenaker No. 281 Tahun 2026</a>, elemen kompetensi unit 002.</li>
+<li><a href="https://peraturan.go.id/files/bn286-2021.pdf">Permen PUPR No. 10 Tahun 2021 tentang Pedoman SMKK</a>, Berita Negara 2021 No. 286. Definisi RKK, RMPK, RKPPL, RMLLP.</li>
+<li><a href="https://jdih.pu.go.id/internal/assets/assets/produk/SEMenteriPUPR/2022/05/2022SEMenteriPUPR10.pdf">SE Menteri PUPR No. 10 Tahun 2022</a>, panduan operasional tertib penyelenggaraan keselamatan konstruksi.</li>
+<li><a href="https://binakonstruksi.pu.go.id/wp-content/uploads/Lampiran-III-SE-DJBK-No-47-Tahun-2026-Biaya-Penerapan-SMKK_rth_nv_20260218.pdf">Lampiran III SE Dirjen Bina Konstruksi No. 47 Tahun 2026</a>, biaya penerapan SMKK.</li>
+<li>ISO 45001:2018 Occupational health and safety management systems, ISO. Hierarki pengendalian.</li>
+</ul>
+</section>
+<nav class="series-nav" aria-label="Seri artikel project manajemen">
+<a href="/belajar/peraturan-manajemen-proyek-konstruksi/"><span>← Sebelumnya</span><b>Peraturan perundang-undangan dalam manajemen proyek konstruksi: inventarisasi dan penerapannya</b></a>
+<a class="next" href="/belajar/kepemimpinan-proyek/"><span>Berikutnya →</span><b>Kepemimpinan proyek: strategi, komunikasi tim, evaluasi kinerja, konflik, dan keputusan</b></a>
+</nav>
+<div class="more"><a class="fill" href="/project-manajemen/">Modul Project manajemen</a><a href="/belajar/">Semua artikel</a><a href="/bim-academy/">BIM Academy</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a href="https://kolab.octonaut.id/">Kolab</a>
+<a href="https://gudang.octonaut.id/">Gudang</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk kewajiban hukum dan kontrak, pakai dokumen resmi yang berlaku.</span></div>
+</footer>
+
+</div>
+</body>
+</html>

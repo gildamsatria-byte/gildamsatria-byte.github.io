@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keuangan proyek konstruksi: arus kas, termin, retensi, modal kerja · Octonaut</title>
+<meta name="description" content="Unit 012 SKKNI Manajemen Proyek: merencanakan arus kas proyek, mengelola penagihan termin, uang muka, retensi, dan jaminan, serta mengevaluasi kinerja keuangan dengan margin, modal kerja, dan piutang.">
+<link rel="canonical" href="https://octonaut.id/belajar/keuangan-proyek-dan-arus-kas/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/keuangan-proyek-dan-arus-kas/">
+<meta property="og:title" content="Keuangan proyek konstruksi: arus kas, termin, retensi, modal kerja · Octonaut">
+<meta property="og:description" content="Unit 012 SKKNI Manajemen Proyek: merencanakan arus kas proyek, mengelola penagihan termin, uang muka, retensi, dan jaminan, serta mengevaluasi kinerja keuangan dengan margin, modal kerja, dan piutang.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Keuangan proyek: arus kas, termin, uang muka, retensi, jaminan, dan evaluasi kinerja keuangan", "description": "Unit 012 SKKNI Manajemen Proyek: merencanakan arus kas proyek, mengelola penagihan termin, uang muka, retensi, dan jaminan, serta mengevaluasi kinerja keuangan dengan margin, modal kerja, dan piutang.", "inLanguage": "id-ID", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/"}, "mainEntityOfPage": "https://octonaut.id/belajar/keuangan-proyek-dan-arus-kas/", "image": "https://octonaut.id/og.jpg", "isPartOf": {"@type": "Course", "@id": "https://octonaut.id/project-manajemen/#course", "name": "Project manajemen: belajar manajemen proyek sesuai SKKNI"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Apa itu arus kas proyek?", "acceptedAnswer": {"@type": "Answer", "text": "Catatan atau proyeksi kapan uang keluar untuk biaya proyek dan kapan uang masuk dari pembayaran pemilik. Selisih kumulatifnya menunjukkan kebutuhan modal kerja."}}, {"@type": "Question", "name": "Apa itu retensi dalam kontrak konstruksi?", "acceptedAnswer": {"@type": "Answer", "text": "Sebagian nilai pembayaran yang ditahan pemilik sampai akhir masa pemeliharaan sebagai jaminan perbaikan cacat. Retensi dapat diganti dengan jaminan pemeliharaan jika kontrak mengizinkan."}}, {"@type": "Question", "name": "Mengapa proyek yang untung bisa kekurangan kas?", "acceptedAnswer": {"@type": "Answer", "text": "Karena biaya dikeluarkan lebih dulu, sedangkan termin dibayar setelah progres diverifikasi dan dipotong uang muka serta retensi. Tanpa modal kerja yang cukup, kontraktor bisa kesulitan membayar pemasok walau proyeknya untung."}}, {"@type": "Question", "name": "Apa beda unit biaya dan unit keuangan di SKKNI?", "acceptedAnswer": {"@type": "Answer", "text": "Unit 006 (biaya) mengelola estimasi dan efisiensi biaya pekerjaan. Unit 012 (keuangan) mengelola ketersediaan dana, arus kas, penagihan, jaminan, dan kinerja keuangan proyek."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Project manajemen", "item": "https://octonaut.id/project-manajemen/"}, {"@type": "ListItem", "position": 3, "name": "Keuangan proyek: arus kas, termin, uang muka, retensi, jaminan, dan evaluasi kinerja keuangan", "item": "https://octonaut.id/belajar/keuangan-proyek-dan-arus-kas/"}]}]}</script>
+<style>
+.unitbox{border:1.5px solid var(--ink);background:var(--paper);padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.unitbox .k{font-family:var(--mono);font-size:12.5px;color:var(--muted);text-transform:uppercase}
+.unitbox b{font-family:var(--display);font-size:22px;font-weight:600;line-height:1.15}
+.unitbox p{font-size:15.5px;color:var(--muted)}
+.octo{border:1.5px solid var(--ink);background:var(--paper);padding:18px 20px}
+.octo h2{margin-top:0}
+.octo ul{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-direction:column;gap:8px}
+.octo li{display:flex;gap:10px;align-items:baseline;font-size:16px;line-height:1.45}
+.octo .k{flex:none;width:72px;font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.series-nav a{border:1px solid var(--rule);background:var(--paper);padding:12px 14px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:2px}
+.series-nav a span{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav a b{font-weight:600;font-size:15.5px;line-height:1.35}
+.series-nav a.next{text-align:right}
+@media (max-width:760px){.series-nav{grid-template-columns:1fr}}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/belajar/" aria-current="page">Belajar</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/project-manajemen/">Project manajemen</a> / Artikel</div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">SKKNI MANAJEMEN PROYEK · UNIT 012</span>
+<h1>Keuangan proyek: arus kas, termin, uang muka, retensi, jaminan, dan evaluasi kinerja keuangan</h1>
+<p class="lede">Proyek bisa untung di atas kertas tetapi tetap kehabisan uang di tengah jalan. Penyebabnya waktu: biaya keluar lebih dulu, pembayaran datang belakangan. Artikel ini membahas unit 012 SKKNI Manajemen Proyek.</p>
+<div class="meta"><span>Diperbarui 13 Desember 2026</span><span>Unit SKKNI N.71MPK00.012.1</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+<div class="note"><strong>Ringkasnya:</strong> unit 012 punya tiga elemen: <strong>merencanakan</strong> keuangan, <strong>melaksanakan</strong> pengelolaan keuangan, dan <strong>mengevaluasi</strong> kinerjanya. Intinya adalah arus kas: kapan uang keluar untuk biaya dan kapan uang masuk dari termin. Selisih terbesarnya adalah modal kerja yang harus disiapkan. Kelola penagihan tepat waktu, pantau jaminan dan retensi, dan evaluasi margin serta piutang setiap bulan.</div>
+
+<p>Unit 006 membahas <a href="/belajar/biaya-proyek-estimasi-dan-pengendalian/">biaya</a>: berapa anggarannya dan apakah pemakaiannya efisien. Unit 012 membahas <strong>keuangan</strong>: dari mana uangnya, kapan tersedia, dan apakah proyek menghasilkan margin yang direncanakan. Dua hal ini berkaitan, tetapi proyek bisa hemat biaya namun tetap kesulitan kas.</p>
+
+<h2>Merencanakan keuangan proyek</h2>
+<p>Rencana keuangan proyek menggabungkan tiga hal: anggaran biaya per WBS, jadwal (kapan biaya terjadi), dan ketentuan pembayaran kontrak (uang muka, termin, retensi). Hasilnya adalah <strong>proyeksi arus kas</strong> bulanan.</p>
+<figure>
+<svg viewBox="0 0 680 360" role="img" aria-label="Arus kas kumulatif kontraktor untuk kontrak Rp1,2 miliar enam bulan: pengeluaran dan penerimaan termin, dengan kebutuhan modal kerja terbesar sekitar Rp138 juta di bulan keempat."><rect x="0" y="0" width="680" height="360" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><path d="M70 290.0 L510 290.0" fill="none" stroke="#DEE2E7" stroke-width="0.8"/><text x="64" y="294.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="end">0</text><path d="M70 225.0 L510 225.0" fill="none" stroke="#DEE2E7" stroke-width="0.8"/><text x="64" y="229.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="end">300</text><path d="M70 160.0 L510 160.0" fill="none" stroke="#DEE2E7" stroke-width="0.8"/><text x="64" y="164.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="end">600</text><path d="M70 95.0 L510 95.0" fill="none" stroke="#DEE2E7" stroke-width="0.8"/><text x="64" y="99.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="end">900</text><path d="M70 30.0 L510 30.0" fill="none" stroke="#DEE2E7" stroke-width="0.8"/><text x="64" y="34.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="end">1200</text><text x="70.0" y="306" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">0</text><text x="118.88888888888889" y="306" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">1</text><text x="167.77777777777777" y="306" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">2</text><text x="216.66666666666666" y="306" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">3</text><text x="265.55555555555554" y="306" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">4</text><text x="314.44444444444446" y="306" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">5</text><text x="363.3333333333333" y="306" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">6</text><text x="412.22222222222223" y="306" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">7</text><text x="461.1111111111111" y="306" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">8</text><text x="510.0" y="306" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle">9</text><path d="M70 30 L70 290 L510 290" fill="none" stroke="#141922" stroke-width="1.4"/><text x="290.0" y="324" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle">bulan ke-</text><text x="70" y="20" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="start">Rp juta (kumulatif)</text><path d="M70.0 290.0 L118.9 261.9 L167.8 219.8 L216.7 168.3 L265.6 119.2 L314.4 84.1 L363.3 56.0 L510.0 56.0" fill="none" stroke="#C2412D" stroke-width="2.4"/><path d="M70.0 264.0 L118.9 264.0 L118.9 264.0 L167.8 264.0 L167.8 237.5 L216.7 237.5 L216.7 197.7 L265.6 197.7 L265.6 149.1 L314.4 149.1 L314.4 102.7 L363.3 102.7 L363.3 69.5 L412.2 69.5 L412.2 43.0 L461.1 43.0 L461.1 43.0 L510.0 43.0 L510.0 30.0" fill="none" stroke="#1E8E5A" stroke-width="2.4"/><path d="M265.55555555555554 149.1 L265.55555555555554 119.2" fill="none" stroke="#E07A2F" stroke-width="3"/><text x="273.55555555555554" y="134.13" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="12" font-weight="700" fill="#E07A2F" text-anchor="start">±138 jt</text><path d="M528 44 L548 44" fill="none" stroke="#C2412D" stroke-width="3"/><text x="554" y="48" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="500" fill="#141922" text-anchor="start">Pengeluaran (biaya)</text><path d="M528 68 L548 68" fill="none" stroke="#1E8E5A" stroke-width="3"/><text x="554" y="72" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="500" fill="#141922" text-anchor="start">Penerimaan (termin)</text><path d="M528 92 L548 92" fill="none" stroke="#E07A2F" stroke-width="3"/><text x="554" y="96" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" font-weight="500" fill="#141922" text-anchor="start">Kekurangan kas</text><text x="528" y="136" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="start">Kontrak Rp1.200 jt, 6 bulan</text><text x="528" y="154" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="start">Biaya = 90% nilai progres</text><text x="528" y="172" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="start">Uang muka 10% di awal</text><text x="528" y="190" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="start">Termin dibayar 1 bulan</text><text x="528" y="208" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="start">setelah progres, dipotong</text><text x="528" y="226" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="start">uang muka 10% dan</text><text x="528" y="244" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="start">retensi 5%</text><text x="528" y="262" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="start">Retensi cair setelah masa</text><text x="528" y="280" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="start">pemeliharaan (bulan 9)</text></svg>
+<figcaption>Angka perumpamaan. Walau proyek untung 10%, kontraktor harus menalangi biaya sampai bulan ke-7. Kekurangan kas terbesar adalah modal kerja yang harus disiapkan.</figcaption></figure>
+<p>Dari proyeksi itu terlihat berapa modal kerja yang perlu disiapkan, dari kas perusahaan atau fasilitas kredit, dan kapan. Cara menekannya: negosiasikan termin pembayaran ke pemasok yang selaras dengan termin dari pemilik, tagih tepat waktu, dan hindari membeli material jauh sebelum dibutuhkan.</p>
+
+<h2>Melaksanakan pengelolaan keuangan</h2>
+<ul>
+<li><strong>Penagihan termin.</strong> Siapkan laporan progres, opname bersama pengawas, dan berita acara sesegera mungkin setelah periode tagihan. Keterlambatan administrasi satu minggu berarti uang masuk mundur satu minggu.</li>
+<li><strong>Uang muka.</strong> Diberikan dengan jaminan uang muka dan dikembalikan lewat potongan setiap termin.</li>
+<li><strong>Retensi.</strong> Sebagian pembayaran ditahan sampai akhir masa pemeliharaan, atau diganti jaminan pemeliharaan sesuai kontrak.</li>
+<li><strong>Jaminan.</strong> Jaminan penawaran, pelaksanaan, uang muka, dan pemeliharaan punya masa berlaku. Buat daftar dengan tanggal jatuh tempo.</li>
+<li><strong>Pembayaran keluar.</strong> Bayar subkontraktor dan pemasok berdasarkan pekerjaan yang diverifikasi, dengan potongan dan retensi yang setara.</li>
+<li><strong>Pencatatan.</strong> Pisahkan kas proyek dan catat setiap transaksi per WBS supaya laporan biaya dan keuangan bisa direkonsiliasi.</li>
+</ul>
+<figure>
+<svg viewBox="0 0 680 200" role="img" aria-label="Garis waktu dokumen keuangan proyek: jaminan penawaran, jaminan pelaksanaan, jaminan uang muka, termin, serah terima pertama, jaminan atau retensi pemeliharaan, dan serah terima akhir."><rect x="0" y="0" width="680" height="200" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><path d="M20 100 L660 100" fill="none" stroke="#141922" stroke-width="2"/><circle cx="70" cy="100" r="8" fill="#DEE2E7" stroke="#141922" stroke-width="1.5"/><text x="70" y="70" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Tender</text><text x="70" y="86" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">jaminan penawaran</text><circle cx="175" cy="100" r="8" fill="#E8EEF9" stroke="#141922" stroke-width="1.5"/><text x="175" y="134" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Kontrak</text><text x="175" y="150" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">jaminan pelaksanaan</text><circle cx="280" cy="100" r="8" fill="#E8EEF9" stroke="#141922" stroke-width="1.5"/><text x="280" y="70" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Uang muka</text><text x="280" y="86" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">jaminan uang muka</text><circle cx="390" cy="100" r="8" fill="#FBE3D0" stroke="#141922" stroke-width="1.5"/><text x="390" y="134" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">Termin</text><text x="390" y="150" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">progres / MC bulanan</text><circle cx="500" cy="100" r="8" fill="#DCF1E3" stroke="#141922" stroke-width="1.5"/><text x="500" y="70" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">PHO</text><text x="500" y="86" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">serah terima pertama</text><circle cx="610" cy="100" r="8" fill="#DCF1E3" stroke="#141922" stroke-width="1.5"/><text x="610" y="134" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">FHO</text><text x="610" y="150" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">retensi cair</text><rect x="500" y="168" width="110" height="22" rx="3" fill="#DCF1E3" stroke="#1E8E5A" stroke-width="1"/><text x="555" y="184" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#1E8E5A" text-anchor="middle">masa pemeliharaan</text><path d="M500 166 L500 112" fill="none" stroke="#1E8E5A" stroke-width="1" stroke-dasharray="3 3"/><path d="M610 166 L610 160" fill="none" stroke="#1E8E5A" stroke-width="1" stroke-dasharray="3 3"/></svg>
+<figcaption>Besaran jaminan, uang muka, dan retensi ditetapkan dalam dokumen pemilihan dan kontrak. Catat tanggal berakhirnya setiap jaminan agar bisa diperpanjang atau dicairkan tepat waktu.</figcaption></figure>
+
+<h2>Mengevaluasi kinerja keuangan</h2>
+<div class="tw"><table>
+<thead><tr><th>Indikator</th><th>Rumus sederhana</th><th>Yang dicari</th></tr></thead>
+<tbody>
+<tr><td>Margin kotor proyek</td><td>(nilai progres − biaya) ÷ nilai progres</td><td>Sesuai atau di atas margin rencana</td></tr>
+<tr><td>Posisi kas</td><td>penerimaan kumulatif − pengeluaran kumulatif</td><td>Tidak lebih negatif dari modal kerja yang disiapkan</td></tr>
+<tr><td>Umur piutang</td><td>hari sejak tagihan diajukan sampai dibayar</td><td>Sesuai batas waktu pembayaran kontrak</td></tr>
+<tr><td>Tagihan belum diajukan</td><td>nilai progres − nilai yang sudah ditagih</td><td>Sekecil mungkin</td></tr>
+<tr><td>CPI</td><td>EV ÷ AC</td><td>≥ 1</td></tr>
+</tbody></table></div>
+<p>Untuk laporan keuangan perusahaan, pendapatan kontrak konstruksi diakui sepanjang waktu sesuai kemajuan pekerjaan mengikuti PSAK 115 (dulu PSAK 72, adopsi IFRS 15). Di tingkat proyek, yang penting adalah konsistensi: angka progres fisik, tagihan, dan biaya harus berasal dari WBS yang sama.</p>
+
+<div class="unitbox"><span class="k">Unit SKKNI Manajemen Proyek · N.71MPK00.012.1</span><b>Mengelola Keuangan Proyek</b><p>Materi ringkas, latihan, rujukan, dan video unit ini ada di <a href="/project-manajemen/#unit-012">modul Project manajemen</a>. Acuan: Kepmenaker No. 281 Tahun 2026.</p></div>
+<h2>Tanya jawab</h2>
+<h3>Apa itu arus kas proyek?</h3>
+<p>Catatan atau proyeksi kapan uang keluar untuk biaya proyek dan kapan uang masuk dari pembayaran pemilik. Selisih kumulatifnya menunjukkan kebutuhan modal kerja.</p>
+<h3>Apa itu retensi dalam kontrak konstruksi?</h3>
+<p>Sebagian nilai pembayaran yang ditahan pemilik sampai akhir masa pemeliharaan sebagai jaminan perbaikan cacat. Retensi dapat diganti dengan jaminan pemeliharaan jika kontrak mengizinkan.</p>
+<h3>Mengapa proyek yang untung bisa kekurangan kas?</h3>
+<p>Karena biaya dikeluarkan lebih dulu, sedangkan termin dibayar setelah progres diverifikasi dan dipotong uang muka serta retensi. Tanpa modal kerja yang cukup, kontraktor bisa kesulitan membayar pemasok walau proyeknya untung.</p>
+<h3>Apa beda unit biaya dan unit keuangan di SKKNI?</h3>
+<p>Unit 006 (biaya) mengelola estimasi dan efisiensi biaya pekerjaan. Unit 012 (keuangan) mengelola ketersediaan dana, arus kas, penagihan, jaminan, dan kinerja keuangan proyek.</p>
+<section class="yt-videos" aria-label="Video tutorial">
+<h2>Video tutorial</h2>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/RpZ3YQtP3_c" title="Biaya Rencana vs Realisasi &amp; CPI per WBS (Kolab)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Biaya Rencana vs Realisasi &amp; CPI per WBS (Kolab) · <a href="https://www.youtube.com/watch?v=RpZ3YQtP3_c" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/l8hzPFInjBQ" title="Opnam Volume Pekerjaan oleh Supervisor (Kolab)" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Opnam Volume Pekerjaan oleh Supervisor (Kolab) · <a href="https://www.youtube.com/watch?v=l8hzPFInjBQ" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+</section>
+<aside class="octo"><h2>Konten Octonaut terkait</h2><ul><li><span class="k">Video</span><a href="https://www.youtube.com/watch?v=mdCVUmSWOZI" target="_blank" rel="noopener">Hitung SPI &amp; Kurva S Proyek Otomatis</a></li><li><span class="k">Artikel</span><a href="/belajar/biaya-proyek-estimasi-dan-pengendalian/">Biaya proyek: estimasi, pengendalian dengan earned value, dan evaluasi biaya</a></li><li><span class="k">Artikel</span><a href="/belajar/manajemen-kontrak-konstruksi/">Manajemen kontrak konstruksi: rencana, administrasi, perubahan, klaim, dan serah terima</a></li><li><span class="k">Artikel</span><a href="/belajar/kurva-s-dan-progres-proyek/">Kurva S proyek: pengertian, cara membuat, dan contoh perhitungan</a></li><li><span class="k">Aplikasi</span><a href="https://kolab.octonaut.id/">Kolab</a></li><li><span class="k">Modul</span><a href="/project-manajemen/">Project manajemen: 15 unit SKKNI Manajemen Proyek</a></li></ul></aside>
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul>
+<li><a href="https://jdih.kemnaker.go.id/peraturan/detail/3106/keputusan-menteri-ketenagakerjaan-nomor-281-tahun-2026">Kepmenaker No. 281 Tahun 2026</a>, elemen kompetensi unit 012.</li>
+<li><a href="https://www.pmi.org/standards/pmbok">PMBOK® Guide – Eighth Edition</a>, PMI. Domain keuangan.</li>
+<li>Ikatan Akuntan Indonesia, PSAK 115 <em>Pendapatan dari Kontrak dengan Pelanggan</em> (penomoran baru PSAK 72 sejak 2024).</li>
+<li>Contoh arus kas disusun Octonaut; persentase uang muka, retensi, dan margin adalah perumpamaan.</li>
+</ul>
+</section>
+<nav class="series-nav" aria-label="Seri artikel project manajemen">
+<a href="/belajar/pengadaan-proyek-konstruksi/"><span>← Sebelumnya</span><b>Pengadaan proyek konstruksi: strategi, pemilihan penyedia, evaluasi penawaran, dan dokumen kontrak</b></a>
+<a class="next" href="/belajar/manajemen-kontrak-konstruksi/"><span>Berikutnya →</span><b>Manajemen kontrak konstruksi: rencana, administrasi, perubahan, klaim, dan serah terima</b></a>
+</nav>
+<div class="more"><a class="fill" href="/project-manajemen/">Modul Project manajemen</a><a href="/belajar/">Semua artikel</a><a href="/bim-academy/">BIM Academy</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a href="https://kolab.octonaut.id/">Kolab</a>
+<a href="https://gudang.octonaut.id/">Gudang</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk kewajiban hukum dan kontrak, pakai dokumen resmi yang berlaku.</span></div>
+</footer>
+
+</div>
+</body>
+</html>

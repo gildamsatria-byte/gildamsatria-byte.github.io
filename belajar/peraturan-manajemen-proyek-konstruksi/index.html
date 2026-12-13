@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Peraturan manajemen proyek konstruksi: UU Jasa Konstruksi, SMKK, pengadaan · Octonaut</title>
+<meta name="description" content="Peraturan yang perlu dikenal manajer proyek konstruksi di Indonesia: UU Jasa Konstruksi, PP 22/2020, SMKK, pengadaan, bangunan gedung, lingkungan, dan cara menyusun register kepatuhan.">
+<link rel="canonical" href="https://octonaut.id/belajar/peraturan-manajemen-proyek-konstruksi/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/peraturan-manajemen-proyek-konstruksi/">
+<meta property="og:title" content="Peraturan manajemen proyek konstruksi: UU Jasa Konstruksi, SMKK, pengadaan · Octonaut">
+<meta property="og:description" content="Peraturan yang perlu dikenal manajer proyek konstruksi di Indonesia: UU Jasa Konstruksi, PP 22/2020, SMKK, pengadaan, bangunan gedung, lingkungan, dan cara menyusun register kepatuhan.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Peraturan perundang-undangan dalam manajemen proyek konstruksi: inventarisasi dan penerapannya", "description": "Peraturan yang perlu dikenal manajer proyek konstruksi di Indonesia: UU Jasa Konstruksi, PP 22/2020, SMKK, pengadaan, bangunan gedung, lingkungan, dan cara menyusun register kepatuhan.", "inLanguage": "id-ID", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/"}, "mainEntityOfPage": "https://octonaut.id/belajar/peraturan-manajemen-proyek-konstruksi/", "image": "https://octonaut.id/og.jpg", "isPartOf": {"@type": "Course", "@id": "https://octonaut.id/project-manajemen/#course", "name": "Project manajemen: belajar manajemen proyek sesuai SKKNI"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Peraturan apa yang paling utama untuk proyek konstruksi?", "acceptedAnswer": {"@type": "Answer", "text": "UU No. 2 Tahun 2017 tentang Jasa Konstruksi beserta peraturan pelaksanaannya (PP 22/2020 yang diubah PP 14/2021). Untuk bangunan gedung ada UU 28/2002 dan PP 16/2021, dan untuk keselamatan ada pedoman SMKK (Permen PUPR 10/2021)."}}, {"@type": "Question", "name": "Apa itu register kepatuhan peraturan?", "acceptedAnswer": {"@type": "Answer", "text": "Daftar yang menghubungkan setiap peraturan dengan kewajiban konkret, tahap proyek, penanggung jawab, dan bukti pemenuhan. Register ini ditinjau berkala dan setiap ada perubahan."}}, {"@type": "Question", "name": "Apakah proyek swasta wajib mengikuti Perpres pengadaan?", "acceptedAnswer": {"@type": "Answer", "text": "Perpres 16/2018 dan perubahannya mengatur pengadaan yang dibiayai APBN/APBD. Proyek swasta murni mengikuti kontrak dan peraturan umum, tetapi tetap wajib memenuhi UU Jasa Konstruksi, perizinan bangunan, keselamatan, dan lingkungan."}}, {"@type": "Question", "name": "Di mana mengecek apakah peraturan masih berlaku?", "acceptedAnswer": {"@type": "Answer", "text": "Di JDIH BPK (peraturan.bpk.go.id) atau JDIH kementerian terkait. Halaman tiap peraturan menunjukkan status: berlaku, diubah, atau dicabut."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Project manajemen", "item": "https://octonaut.id/project-manajemen/"}, {"@type": "ListItem", "position": 3, "name": "Peraturan perundang-undangan dalam manajemen proyek konstruksi: inventarisasi dan penerapannya", "item": "https://octonaut.id/belajar/peraturan-manajemen-proyek-konstruksi/"}]}]}</script>
+<style>
+.unitbox{border:1.5px solid var(--ink);background:var(--paper);padding:16px 18px;display:flex;flex-direction:column;gap:6px}
+.unitbox .k{font-family:var(--mono);font-size:12.5px;color:var(--muted);text-transform:uppercase}
+.unitbox b{font-family:var(--display);font-size:22px;font-weight:600;line-height:1.15}
+.unitbox p{font-size:15.5px;color:var(--muted)}
+.octo{border:1.5px solid var(--ink);background:var(--paper);padding:18px 20px}
+.octo h2{margin-top:0}
+.octo ul{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-direction:column;gap:8px}
+.octo li{display:flex;gap:10px;align-items:baseline;font-size:16px;line-height:1.45}
+.octo .k{flex:none;width:72px;font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.series-nav a{border:1px solid var(--rule);background:var(--paper);padding:12px 14px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:2px}
+.series-nav a span{font-family:var(--mono);font-size:12px;color:var(--muted);text-transform:uppercase}
+.series-nav a b{font-weight:600;font-size:15.5px;line-height:1.35}
+.series-nav a.next{text-align:right}
+@media (max-width:760px){.series-nav{grid-template-columns:1fr}}
+</style>
+</head>
+
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/belajar/" aria-current="page">Belajar</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/project-manajemen/">Project manajemen</a> / Artikel</div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">SKKNI MANAJEMEN PROYEK · UNIT 001</span>
+<h1>Peraturan perundang-undangan dalam manajemen proyek konstruksi: inventarisasi dan penerapannya</h1>
+<p class="lede">Manajer proyek tidak harus menjadi ahli hukum, tetapi harus tahu peraturan mana yang mengikat proyeknya dan siapa yang memastikan setiap kewajiban dipenuhi. Artikel ini membahas unit pertama SKKNI Manajemen Proyek: menginventarisasi dan menerapkan peraturan.</p>
+<div class="meta"><span>Diperbarui 13 Desember 2026</span><span>Unit SKKNI N.71MPK00.001.1</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+<div class="note"><strong>Ringkasnya:</strong> unit 001 meminta dua hal: <strong>menginventarisasi</strong> peraturan yang berlaku untuk proyek dan <strong>melaksanakannya</strong>. Caranya: petakan peraturan per lapisan (undang-undang sampai kontrak), turunkan menjadi kewajiban per tahap proyek, tetapkan penanggung jawab dan bukti, lalu periksa berkala dalam register kepatuhan.</div>
+
+<p>Banyak masalah proyek bukan soal teknik, tetapi soal kepatuhan: pekerjaan dihentikan karena izin belum lengkap, temuan audit karena dokumen pengadaan tidak sesuai prosedur, atau klaim ditolak karena pemberitahuan tidak dikirim tepat waktu sesuai kontrak. Semua itu bisa dicegah kalau peraturan dipetakan sejak awal.</p>
+
+<h2>Lapisan peraturan yang mengatur proyek</h2>
+<p>Peraturan di Indonesia bertingkat. Untuk proyek konstruksi, yang paling sering dirujuk adalah:</p>
+<ul>
+<li><strong>UU No. 2 Tahun 2017 tentang Jasa Konstruksi</strong>, yang beberapa ketentuannya diubah lewat UU No. 6 Tahun 2023 (penetapan Perppu Cipta Kerja). Mengatur usaha jasa konstruksi, penyelenggaraan, keamanan dan keselamatan, tenaga kerja konstruksi bersertifikat, kontrak kerja konstruksi, dan penyelesaian sengketa.</li>
+<li><strong>PP No. 22 Tahun 2020</strong> tentang peraturan pelaksanaan UU Jasa Konstruksi, yang diubah dengan <strong>PP No. 14 Tahun 2021</strong>.</li>
+<li><strong>UU No. 28 Tahun 2002 tentang Bangunan Gedung</strong> dan <strong>PP No. 16 Tahun 2021</strong>, yang mengatur persetujuan bangunan gedung (PBG) dan sertifikat laik fungsi (SLF).</li>
+<li><strong>Permen PUPR No. 10 Tahun 2021</strong> tentang Pedoman Sistem Manajemen Keselamatan Konstruksi (SMKK) dan <strong>Permen PUPR No. 8 Tahun 2023</strong> tentang pedoman penyusunan perkiraan biaya pekerjaan konstruksi.</li>
+<li><strong>Perpres No. 16 Tahun 2018</strong> tentang Pengadaan Barang/Jasa Pemerintah, yang diubah dengan Perpres 12/2021 dan Perpres 46/2025, untuk proyek yang dibiayai APBN atau APBD.</li>
+<li>Peraturan lingkungan (UU 32/2009 dan PP 22/2021), ketenagakerjaan, dan peraturan daerah setempat, misalnya rencana tata ruang dan ketentuan KDB/KLB.</li>
+</ul>
+<figure>
+<svg viewBox="0 0 680 360" role="img" aria-label="Lapisan peraturan yang mengatur proyek konstruksi: undang-undang, peraturan pemerintah, peraturan presiden dan menteri, pedoman teknis dan SNI, sampai kontrak."><rect x="0" y="0" width="680" height="360" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><rect x="85.0" y="16" width="510" height="56" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.5"/><text x="340" y="39" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="middle">Undang-undang</text><text x="340" y="59" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">UU 2/2017 Jasa Konstruksi · UU 28/2002 Bangunan Gedung · UU 32/2009 Lingkungan Hidup</text><rect x="80.0" y="82" width="520" height="56" rx="3" fill="#DEE2E7" stroke="#141922" stroke-width="1.5"/><text x="340" y="105" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="middle">Peraturan pemerintah</text><text x="340" y="125" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">PP 22/2020 jo. PP 14/2021 · PP 16/2021 Bangunan Gedung · PP 22/2021 Lingkungan</text><rect x="50.0" y="148" width="580" height="56" rx="3" fill="#E8EEF9" stroke="#141922" stroke-width="1.5"/><text x="340" y="171" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="middle">Peraturan presiden &amp; menteri</text><text x="340" y="191" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">Perpres 16/2018 (pengadaan) · Permen PUPR 10/2021 SMKK · Permen PUPR 8/2023 perkiraan biaya</text><rect x="30.0" y="214" width="620" height="56" rx="3" fill="#E8EEF9" stroke="#141922" stroke-width="1.5"/><text x="340" y="237" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="middle">Pedoman teknis &amp; standar</text><text x="340" y="257" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">SE Dirjen, spesifikasi umum, SNI beton, baja, gempa, K3</text><rect x="14.0" y="280" width="652" height="56" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.5"/><text x="340" y="303" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="middle">Kontrak</text><text x="340" y="323" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">Syarat umum &amp; khusus, spesifikasi, gambar, addendum</text><text x="340" y="352" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">Makin ke bawah makin rinci; yang di bawah tidak boleh bertentangan dengan yang di atas</text></svg>
+<figcaption>Contoh peraturan per lapisan, bukan daftar lengkap. Kementerian PUPR kini bernama Kementerian Pekerjaan Umum; peraturan menteri yang terbit sebelumnya tetap berlaku sampai dicabut atau diganti.</figcaption></figure>
+
+<h2>Menginventarisasi peraturan</h2>
+<p>Inventarisasi berarti membuat daftar peraturan yang benar-benar berlaku untuk proyek Anda, bukan semua peraturan konstruksi. Pertanyaan pemandunya:</p>
+<ol class="steps">
+<li><b>Siapa pemilik dan sumber dananya?</b> Proyek pemerintah tunduk pada aturan pengadaan pemerintah; proyek swasta terutama tunduk pada kontrak dan peraturan umum.</li>
+<li><b>Apa jenis dan risiko bangunannya?</b> Rumah tinggal sederhana, gedung bertingkat, dan bangunan publik punya kewajiban PBG, SLF, dan keselamatan yang berbeda.</li>
+<li><b>Di mana lokasinya?</b> Peraturan daerah, ketentuan tata ruang, dan dokumen lingkungan bergantung pada lokasi.</li>
+<li><b>Apa yang diwajibkan kontrak?</b> Kontrak sering merujuk standar tertentu, misalnya SNI, spesifikasi umum, atau syarat FIDIC, sehingga ikut menjadi kewajiban.</li>
+</ol>
+
+<h2>Melaksanakan: dari daftar ke register kepatuhan</h2>
+<p>Daftar peraturan tidak berguna kalau berhenti di lemari arsip. Ubah setiap peraturan menjadi kewajiban yang konkret, misalnya "RKK pelaksanaan disetujui sebelum mobilisasi" atau "pekerja yang memegang jabatan kerja tertentu memiliki SKK konstruksi".</p>
+<figure>
+<svg viewBox="0 0 680 210" role="img" aria-label="Siklus kepatuhan peraturan di proyek: inventarisasi, tetapkan kewajiban dan penanggung jawab, laksanakan dan simpan bukti, periksa, perbarui."><rect x="0" y="0" width="680" height="210" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahb" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1F5FD1"/></marker><marker id="aho" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#E07A2F"/></marker></defs><rect x="12" y="50" width="120" height="76" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="72.0" y="85.325" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">1 Inventarisasi</text><text x="72.0" y="104.275" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">peraturan yang berlaku</text><path d="M132 88 L146 88" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="146" y="50" width="120" height="76" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="206.0" y="85.325" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">2 Turunkan</text><text x="206.0" y="104.275" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">kewajiban per tahap</text><path d="M266 88 L280 88" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="280" y="50" width="120" height="76" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="340.0" y="85.325" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">3 Tetapkan PIC</text><text x="340.0" y="104.275" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">dan tenggat</text><path d="M400 88 L414 88" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="414" y="50" width="120" height="76" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="474.0" y="85.325" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">4 Laksanakan</text><text x="474.0" y="104.275" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">simpan bukti</text><path d="M534 88 L548 88" fill="none" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="548" y="50" width="120" height="76" rx="3" fill="#FBE3D0" stroke="#E07A2F" stroke-width="1.5"/><text x="608.0" y="85.325" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle">5 Periksa</text><text x="608.0" y="104.275" font-family="IBM Plex Sans, Arial, sans-serif" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">audit &amp; perbarui</text><path d="M612 126 L612 160 L72 160 L72 128" fill="none" stroke="#4A5261" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#ah)"/><text x="340" y="182" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="middle">Ulangi saat ada peraturan baru, perubahan kontrak, atau pindah tahap proyek</text><text x="340" y="32" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="13" font-weight="700" fill="#141922" text-anchor="middle">REGISTER KEPATUHAN PERATURAN</text></svg>
+<figcaption>Dua elemen unit 001 adalah menginventarisasi dan melaksanakan peraturan. Register kepatuhan menghubungkan keduanya: dari daftar peraturan menjadi tugas yang punya penanggung jawab dan bukti.</figcaption></figure>
+<div class="tw"><table>
+<thead><tr><th>Peraturan</th><th>Kewajiban</th><th>Tahap</th><th>PIC</th><th>Bukti</th></tr></thead>
+<tbody>
+<tr><td>PP 16/2021</td><td>PBG terbit sebelum konstruksi dimulai</td><td>Pra-konstruksi</td><td>Pemilik / perencana</td><td>Dokumen PBG</td></tr>
+<tr><td>Permen PUPR 10/2021</td><td>RKK, RMPK, RKPPL, RMLLP disusun dan disetujui</td><td>Mobilisasi</td><td>Kontraktor (ahli K3)</td><td>Dokumen SMKK bertanda tangan</td></tr>
+<tr><td>UU 2/2017</td><td>Tenaga kerja konstruksi bersertifikat kompetensi</td><td>Mobilisasi</td><td>Manajer proyek</td><td>Salinan SKK</td></tr>
+<tr><td>Kontrak</td><td>Pemberitahuan keterlambatan dikirim tertulis sesuai batas waktu kontrak</td><td>Pelaksanaan</td><td>Manajer proyek</td><td>Surat dan tanda terima</td></tr>
+<tr><td>PP 16/2021</td><td>SLF diajukan setelah bangunan selesai</td><td>Serah terima</td><td>Pemilik</td><td>Dokumen SLF</td></tr>
+</tbody></table></div>
+<p>Tinjau register setiap bulan dan setiap kali ada perubahan: peraturan baru, addendum kontrak, atau pindah tahap. Peraturan berubah cukup sering, misalnya aturan perkiraan biaya yang diganti dari Permen PUPR 1/2022 ke Permen PUPR 8/2023, sehingga selalu cek status terbaru di JDIH.</p>
+
+<h2>Di mana mencari peraturan resmi</h2>
+<ul>
+<li><a href="https://peraturan.bpk.go.id/">JDIH BPK</a> untuk UU, PP, Perpres, dan Permen beserta statusnya (berlaku, diubah, dicabut).</li>
+<li><a href="https://jdih.pu.go.id/">JDIH Kementerian Pekerjaan Umum</a> untuk peraturan dan surat edaran bidang konstruksi.</li>
+<li><a href="https://jdih.kemnaker.go.id/">JDIH Kemnaker</a> untuk SKKNI dan peraturan ketenagakerjaan.</li>
+</ul>
+<p>Untuk perizinan bangunan gedung skala kecil, lihat juga panduan <a href="/belajar/pbg-slf-simbg/">alur PBG dan SLF lewat SIMBG</a>.</p>
+
+<div class="unitbox"><span class="k">Unit SKKNI Manajemen Proyek · N.71MPK00.001.1</span><b>Menerapkan Peraturan Perundang-Undangan terkait Manajemen Proyek</b><p>Materi ringkas, latihan, rujukan, dan video unit ini ada di <a href="/project-manajemen/#unit-001">modul Project manajemen</a>. Acuan: Kepmenaker No. 281 Tahun 2026.</p></div>
+<h2>Tanya jawab</h2>
+<h3>Peraturan apa yang paling utama untuk proyek konstruksi?</h3>
+<p>UU No. 2 Tahun 2017 tentang Jasa Konstruksi beserta peraturan pelaksanaannya (PP 22/2020 yang diubah PP 14/2021). Untuk bangunan gedung ada UU 28/2002 dan PP 16/2021, dan untuk keselamatan ada pedoman SMKK (Permen PUPR 10/2021).</p>
+<h3>Apa itu register kepatuhan peraturan?</h3>
+<p>Daftar yang menghubungkan setiap peraturan dengan kewajiban konkret, tahap proyek, penanggung jawab, dan bukti pemenuhan. Register ini ditinjau berkala dan setiap ada perubahan.</p>
+<h3>Apakah proyek swasta wajib mengikuti Perpres pengadaan?</h3>
+<p>Perpres 16/2018 dan perubahannya mengatur pengadaan yang dibiayai APBN/APBD. Proyek swasta murni mengikuti kontrak dan peraturan umum, tetapi tetap wajib memenuhi UU Jasa Konstruksi, perizinan bangunan, keselamatan, dan lingkungan.</p>
+<h3>Di mana mengecek apakah peraturan masih berlaku?</h3>
+<p>Di JDIH BPK (peraturan.bpk.go.id) atau JDIH kementerian terkait. Halaman tiap peraturan menunjukkan status: berlaku, diubah, atau dicabut.</p>
+<aside class="octo"><h2>Konten Octonaut terkait</h2><ul><li><span class="k">Artikel</span><a href="/belajar/pbg-slf-simbg/">Alur PBG dan SLF lewat SIMBG untuk bangunan kecil</a></li><li><span class="k">Artikel</span><a href="/belajar/keselamatan-konstruksi-smkk/">Keselamatan konstruksi di tempat kerja: SMKK, identifikasi bahaya, dan hierarki pengendalian</a></li><li><span class="k">Artikel</span><a href="/belajar/manajemen-kontrak-konstruksi/">Manajemen kontrak konstruksi: rencana, administrasi, perubahan, klaim, dan serah terima</a></li><li><span class="k">Artikel</span><a href="/belajar/pengadaan-proyek-konstruksi/">Pengadaan proyek konstruksi: strategi, pemilihan penyedia, evaluasi penawaran, dan dokumen kontrak</a></li><li><span class="k">Aplikasi</span><a href="https://kolab.octonaut.id/">Kolab</a></li><li><span class="k">Modul</span><a href="/project-manajemen/">Project manajemen: 15 unit SKKNI Manajemen Proyek</a></li></ul></aside>
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul>
+<li><a href="https://jdih.kemnaker.go.id/peraturan/detail/3106/keputusan-menteri-ketenagakerjaan-nomor-281-tahun-2026">Kepmenaker No. 281 Tahun 2026</a> tentang SKKNI Bidang Manajemen Proyek. Elemen kompetensi unit 001.</li>
+<li><a href="https://peraturan.bpk.go.id/Details/216875/permen-pupr-no-10-tahun-2021/">Permen PUPR No. 10 Tahun 2021</a> tentang Pedoman SMKK, JDIH BPK.</li>
+<li><a href="https://peraturan.bpk.go.id/Details/216825/permen-pupr-no-1-tahun-2022">Permen PUPR No. 1 Tahun 2022</a>, JDIH BPK. Status dicabut dengan Permen PUPR No. 8 Tahun 2023.</li>
+<li><a href="https://peraturan.bpk.go.id/Details/318647/perpres-no-46-tahun-2025">Perpres No. 46 Tahun 2025</a>, perubahan kedua atas Perpres 16/2018, JDIH BPK.</li>
+<li><a href="https://peraturan.bpk.go.id/Details/216870/permen-pupr-no-9-tahun-2021">Permen PUPR No. 9 Tahun 2021</a> tentang Pedoman Penyelenggaraan Konstruksi Berkelanjutan, JDIH BPK.</li>
+</ul>
+</section>
+<nav class="series-nav" aria-label="Seri artikel project manajemen">
+<a href="/belajar/seri-iso-21500-manajemen-proyek/"><span>← Sebelumnya</span><b>Seri ISO 21500 untuk manajemen proyek: ISO 21500, ISO 21502, dan standar pendukungnya</b></a>
+<a class="next" href="/belajar/keselamatan-konstruksi-smkk/"><span>Berikutnya →</span><b>Keselamatan konstruksi di tempat kerja: SMKK, identifikasi bahaya, dan hierarki pengendalian</b></a>
+</nav>
+<div class="more"><a class="fill" href="/project-manajemen/">Modul Project manajemen</a><a href="/belajar/">Semua artikel</a><a href="/bim-academy/">BIM Academy</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="/project-manajemen/">Project manajemen</a>
+<a href="/bim-academy/">BIM Academy</a>
+<a href="https://kolab.octonaut.id/">Kolab</a>
+<a href="https://gudang.octonaut.id/">Gudang</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk kewajiban hukum dan kontrak, pakai dokumen resmi yang berlaku.</span></div>
+</footer>
+
+</div>
+</body>
+</html>
