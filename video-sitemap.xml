@@ -387,4 +387,624 @@
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
+  <url>
+    <loc>https://octonaut.id/belajar/apa-itu-manajemen-proyek/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/jJ8iNyfWKKM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Kolab: Aplikasi Gratis Koordinasi Proyek BIM, Jadwal 4D &amp; Last Planner</video:title>
+      <video:description>Review model, clash, progres 4D, SPI, Last Planner, Opnam, cost dan inspeksi dalam satu aplikasi browser.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/jJ8iNyfWKKM</video:player_loc>
+      <video:duration>120</video:duration>
+      <video:publication_date>2026-12-01T21:04:08-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/apa-itu-manajemen-proyek/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Dj5ygResACs/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Studi Kasus: Siklus Kendali Mingguan Gedung 4 Lantai</video:title>
+      <video:description>Dari update jadwal, 4D, SPI, Action Plan sampai rencana minggu depan.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Dj5ygResACs</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:12:09-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/biaya-proyek-estimasi-dan-pengendalian/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/RpZ3YQtP3_c/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Biaya Rencana vs Realisasi &amp; CPI per WBS</video:title>
+      <video:description>Catat biaya per WBS, baca CPI, EV, margin dan kurva S biaya.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/RpZ3YQtP3_c</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:08:52-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/biaya-proyek-estimasi-dan-pengendalian/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/EHMbz3tND3c/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Rincian Biaya Bangun Rumah dari Denah: Volume × Harga Satuan</video:title>
+      <video:description>Cara membaca rincian biaya dari denah: volume tiap pekerjaan dikali harga satuan.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/EHMbz3tND3c</video:player_loc>
+      <video:duration>120</video:duration>
+      <video:publication_date>2026-12-03T01:20:49-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/integrasi-proyek/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Dj5ygResACs/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Studi Kasus: Siklus Kendali Mingguan Gedung 4 Lantai</video:title>
+      <video:description>Dari update jadwal, 4D, SPI, Action Plan sampai rencana minggu depan.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Dj5ygResACs</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:12:09-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/integrasi-proyek/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/jJ8iNyfWKKM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Kolab: Aplikasi Gratis Koordinasi Proyek BIM, Jadwal 4D &amp; Last Planner</video:title>
+      <video:description>Review model, clash, progres 4D, SPI, Last Planner, Opnam, cost dan inspeksi dalam satu aplikasi browser.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/jJ8iNyfWKKM</video:player_loc>
+      <video:duration>120</video:duration>
+      <video:publication_date>2026-12-01T21:04:08-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/jadwal-proyek-dan-jalur-kritis/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/PjFLCvlKD6Y/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Buat Jadwal Gantt &amp; Tautkan ke Elemen Model</video:title>
+      <video:description>Susun tugas, tautkan elemen, schedule check, set baseline di Gantt Kolab.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/PjFLCvlKD6Y</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:39:29-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/jadwal-proyek-dan-jalur-kritis/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/mdCVUmSWOZI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Hitung SPI &amp; Kurva S Proyek Otomatis</video:title>
+      <video:description>Kinerja jadwal EVM, SPI per pekerjaan, aktivitas penyumbang keterlambatan.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/mdCVUmSWOZI</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:04:58-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/kdb-klb-kdh-gsb/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/GFWdWHJK7_I/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>GSB &amp; Garis Sempadan Bangunan: Cara Hitung di Tapak</video:title>
+      <video:description>Cara menghitung garis sempadan bangunan (GSB) di tapak dan melihat sisa area yang boleh dibangun dengan Kalkulator Octonaut.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/GFWdWHJK7_I</video:player_loc>
+      <video:duration>120</video:duration>
+      <video:publication_date>2026-12-03T08:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/kepemimpinan-proyek/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/DL6mLL6VNVw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Atur Proyek, Undang Tim &amp; Hak Akses per Peran</video:title>
+      <video:description>Konsol Super Admin, undang anggota, peran Koordinator sampai Viewer, dan izinnya.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/DL6mLL6VNVw</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:37:07-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/kepemimpinan-proyek/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/B-MF-7Auxx8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Studi Kasus: Koordinasi Tim Proyek Berbasis Peran</video:title>
+      <video:description>Alur Reviewer, Supervisor, Keuangan, PM dan owner di satu proyek.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/B-MF-7Auxx8</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:12:55-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/keselamatan-konstruksi-smkk/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/J_HWSlFlOdo/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Clash Detection Site Layout: Crane, Bangunan &amp; Jalur</video:title>
+      <video:description>Baca temuan clash kritis, peringatan, dan info, sorot objeknya, lalu perbaiki tata letak.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/J_HWSlFlOdo</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T20:46:07-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/keselamatan-konstruksi-smkk/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/p9IKtQEjp0I/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Impor DXF, IFC &amp; Siteplan JPG ke Site Layout</video:title>
+      <video:description>Impor layer DXF dengan peran masing-masing, massa bangunan dari IFC, dan siteplan JPG dengan kalibrasi skala dua titik.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/p9IKtQEjp0I</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T20:39:15-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/keuangan-proyek-dan-arus-kas/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/RpZ3YQtP3_c/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Biaya Rencana vs Realisasi &amp; CPI per WBS</video:title>
+      <video:description>Catat biaya per WBS, baca CPI, EV, margin dan kurva S biaya.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/RpZ3YQtP3_c</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:08:52-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/keuangan-proyek-dan-arus-kas/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/l8hzPFInjBQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Opnam Volume Pekerjaan oleh Supervisor</video:title>
+      <video:description>Site Manager menugaskan lingkup, supervisor mengisi progres harian/mingguan.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/l8hzPFInjBQ</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:07:15-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/manajemen-kontrak-konstruksi/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/l8hzPFInjBQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Opnam Volume Pekerjaan oleh Supervisor</video:title>
+      <video:description>Site Manager menugaskan lingkup, supervisor mengisi progres harian/mingguan.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/l8hzPFInjBQ</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:07:15-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/manajemen-kontrak-konstruksi/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/4n6A_Tz8IeQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Action Plan &amp; Target Recovery Jadwal Terlambat</video:title>
+      <video:description>Laporan kendali jadwal: deviasi, prakiraan selesai, BEI, target recovery.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/4n6A_Tz8IeQ</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:05:45-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/mengenal-pmbok/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/jJ8iNyfWKKM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Kolab: Aplikasi Gratis Koordinasi Proyek BIM, Jadwal 4D &amp; Last Planner</video:title>
+      <video:description>Review model, clash, progres 4D, SPI, Last Planner, Opnam, cost dan inspeksi dalam satu aplikasi browser.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/jJ8iNyfWKKM</video:player_loc>
+      <video:duration>120</video:duration>
+      <video:publication_date>2026-12-01T21:04:08-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/mutu-proyek-konstruksi/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/UnSbDc1u8bI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Inspeksi Lapangan dengan Foto &amp; Titik GPS di Model</video:title>
+      <video:description>Catat temuan mutu dan K3, minta respon, tampilkan titik GPS di model.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/UnSbDc1u8bI</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:09:41-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/mutu-proyek-konstruksi/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/UHH_unYkcM4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Komentar Review &amp; Issue BCF di Model BIM</video:title>
+      <video:description>Buat issue di model, tugaskan, beri tenggat, ekspor dan impor BCF.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/UHH_unYkcM4</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:41:35-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/pemangku-kepentingan-proyek/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/DL6mLL6VNVw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Atur Proyek, Undang Tim &amp; Hak Akses per Peran</video:title>
+      <video:description>Konsol Super Admin, undang anggota, peran Koordinator sampai Viewer, dan izinnya.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/DL6mLL6VNVw</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:37:07-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/pemangku-kepentingan-proyek/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/UHH_unYkcM4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Komentar Review &amp; Issue BCF di Model BIM</video:title>
+      <video:description>Buat issue di model, tugaskan, beri tenggat, ekspor dan impor BCF.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/UHH_unYkcM4</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:41:35-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/pengadaan-proyek-konstruksi/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/WZ7DCycqXf4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Hitung Kebutuhan Material &amp; Alat dari Jadwal</video:title>
+      <video:description>Resource per aktivitas, koefisien material, rekap kebutuhan per minggu.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/WZ7DCycqXf4</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:08:05-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/risiko-dan-peluang-proyek/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/X701jL1pA6U/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Cara Membuat Register Risiko BIM Proyek</video:title>
+      <video:description>Cara menyusun register risiko penerapan BIM di proyek: mengidentifikasi risiko, menilai dampak dan kemungkinannya, lalu menetapkan penanganan dan penanggung jawabnya.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/X701jL1pA6U</video:player_loc>
+      <video:duration>107</video:duration>
+      <video:publication_date>2026-12-12T04:17:40-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/risiko-dan-peluang-proyek/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/4n6A_Tz8IeQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Action Plan &amp; Target Recovery Jadwal Terlambat</video:title>
+      <video:description>Laporan kendali jadwal: deviasi, prakiraan selesai, BEI, target recovery.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/4n6A_Tz8IeQ</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:05:45-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/ruang-lingkup-proyek-dan-wbs/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/-oPjS8T-oGo/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Hubungkan Jadwal MS Project ke Model BIM lewat WBS</video:title>
+      <video:description>Impor CSV/XML MS Project, petakan kolom, cek laporan pencocokan WBS.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/-oPjS8T-oGo</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:38:41-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/ruang-lingkup-proyek-dan-wbs/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/l8hzPFInjBQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Opnam Volume Pekerjaan oleh Supervisor</video:title>
+      <video:description>Site Manager menugaskan lingkup, supervisor mengisi progres harian/mingguan.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/l8hzPFInjBQ</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:07:15-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/seri-iso-21500-manajemen-proyek/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/-oPjS8T-oGo/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Hubungkan Jadwal MS Project ke Model BIM lewat WBS</video:title>
+      <video:description>Impor CSV/XML MS Project, petakan kolom, cek laporan pencocokan WBS.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/-oPjS8T-oGo</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:38:41-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/seri-iso-21500-manajemen-proyek/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/RpZ3YQtP3_c/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Biaya Rencana vs Realisasi &amp; CPI per WBS</video:title>
+      <video:description>Catat biaya per WBS, baca CPI, EV, margin dan kurva S biaya.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/RpZ3YQtP3_c</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:08:52-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/sumber-daya-proyek/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/WZ7DCycqXf4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Hitung Kebutuhan Material &amp; Alat dari Jadwal</video:title>
+      <video:description>Resource per aktivitas, koefisien material, rekap kebutuhan per minggu.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/WZ7DCycqXf4</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:08:05-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/sumber-daya-proyek/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/DNqWEkVtvZI/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Line of Balance untuk Pekerjaan Berulang per Lantai</video:title>
+      <video:description>Baca laju tiap pekerjaan per lantai dan temukan bentrok antar tim.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/DNqWEkVtvZI</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:06:30-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/kalkulator/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/cg61vWOGyaM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Cara Menghitung Biaya Bangun Rumah per m² 2026</video:title>
+      <video:description>Tutorial menghitung perkiraan biaya bangun rumah per meter persegi dengan Kalkulator Octonaut: pilih kelas bangunan, isi luas, dan lihat rincian porsi biaya.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/cg61vWOGyaM</video:player_loc>
+      <video:duration>120</video:duration>
+      <video:publication_date>2026-12-03T08:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/kalkulator/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Pp8wpySp4ao/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Cara Menghitung KDB, KLB &amp; KDH Rumah dengan Contoh</video:title>
+      <video:description>Contoh menghitung KDB, KLB, dan KDH rumah tinggal dari luas lahan dan aturan daerah, langsung di Kalkulator Octonaut.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Pp8wpySp4ao</video:player_loc>
+      <video:duration>120</video:duration>
+      <video:publication_date>2026-12-03T08:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/bep-midp-dan-log-perubahan/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/TrvbTf-K_FM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>BEP Pasca Kontrak: MIDP &amp; Log Perubahan BEP | Seri BIM Manager #02</video:title>
+      <video:description>BEP Pasca Kontrak: MIDP &amp; Log Perubahan BEP | Seri BIM Manager #02</video:description>
+      <video:player_loc>https://www.youtube.com/embed/TrvbTf-K_FM</video:player_loc>
+      <video:publication_date>2026-12-12T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/bep-pra-kontrak-dan-tabel-kepatuhan-eir/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/5bD9_8UpbBo/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Cara Menyusun BEP Pra Kontrak &amp; Tabel Kepatuhan EIR | Seri BIM Manager #01</video:title>
+      <video:description>Cara Menyusun BEP Pra Kontrak &amp; Tabel Kepatuhan EIR | Seri BIM Manager #01</video:description>
+      <video:player_loc>https://www.youtube.com/embed/5bD9_8UpbBo</video:player_loc>
+      <video:publication_date>2026-12-12T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/common-data-environment-cde/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/7QUopM7VdiY/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Buat Proyek Baru, Simpan &amp; Buka dari Google Drive di LiteBIM | Tutorial LiteBIM #0.2</video:title>
+      <video:description>Buat Proyek Baru, Simpan &amp; Buka dari Google Drive di LiteBIM | Tutorial LiteBIM #0.2</video:description>
+      <video:player_loc>https://www.youtube.com/embed/7QUopM7VdiY</video:player_loc>
+      <video:publication_date>2026-12-12T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/common-data-environment-cde/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/lLQ-WwbYF38/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Muat Model IFC Gabungan dari Google Drive &amp; OneDrive | Tutorial Kolab #1.1</video:title>
+      <video:description>Muat Model IFC Gabungan dari Google Drive &amp; OneDrive | Tutorial Kolab #1.1</video:description>
+      <video:player_loc>https://www.youtube.com/embed/lLQ-WwbYF38</video:player_loc>
+      <video:publication_date>2026-12-12T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/common-data-environment-cde/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/w0LuNR5vyUU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Membuat Proyek, Simpan ke Google Drive &amp; Riwayat Versi | Tutorial Civil #0.2</video:title>
+      <video:description>Membuat Proyek, Simpan ke Google Drive &amp; Riwayat Versi | Tutorial Civil #0.2</video:description>
+      <video:player_loc>https://www.youtube.com/embed/w0LuNR5vyUU</video:player_loc>
+      <video:publication_date>2026-12-12T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/information-requirements-bim/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/5bD9_8UpbBo/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Cara Menyusun BEP Pra Kontrak &amp; Tabel Kepatuhan EIR | Seri BIM Manager #01</video:title>
+      <video:description>Cara Menyusun BEP Pra Kontrak &amp; Tabel Kepatuhan EIR | Seri BIM Manager #01</video:description>
+      <video:player_loc>https://www.youtube.com/embed/5bD9_8UpbBo</video:player_loc>
+      <video:publication_date>2026-12-12T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/information-requirements-bim/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/FgJdR4q61o0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Data AIM ISO 19650-3 &amp; Register Aset dari Model IFC | Tutorial Kembar #6.1</video:title>
+      <video:description>Data AIM ISO 19650-3 &amp; Register Aset dari Model IFC | Tutorial Kembar #6.1</video:description>
+      <video:player_loc>https://www.youtube.com/embed/FgJdR4q61o0</video:player_loc>
+      <video:publication_date>2026-12-12T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/kebijakan-dan-pedoman-bim-organisasi/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Kh99qQAxkok/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Kebijakan, Pedoman &amp; Audit Mutu BIM Organisasi | Seri BIM Manager #04</video:title>
+      <video:description>Kebijakan, Pedoman &amp; Audit Mutu BIM Organisasi | Seri BIM Manager #04</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Kh99qQAxkok</video:player_loc>
+      <video:publication_date>2026-12-12T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/kebijakan-dan-pedoman-bim-organisasi/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/hA9R88lG7z0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Simpan &amp; Pakai Ulang Tipe/Family Kustom di LiteBIM | Tutorial LiteBIM #2.6</video:title>
+      <video:description>Simpan &amp; Pakai Ulang Tipe/Family Kustom di LiteBIM | Tutorial LiteBIM #2.6</video:description>
+      <video:player_loc>https://www.youtube.com/embed/hA9R88lG7z0</video:player_loc>
+      <video:publication_date>2026-12-12T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/kebijakan-dan-pedoman-bim-organisasi/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/-hodDPX1Hqw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Atur Title Block &amp; Identitas Perusahaan di LiteBIM | Tutorial LiteBIM #10.1</video:title>
+      <video:description>Atur Title Block &amp; Identitas Perusahaan di LiteBIM | Tutorial LiteBIM #10.1</video:description>
+      <video:player_loc>https://www.youtube.com/embed/-hodDPX1Hqw</video:player_loc>
+      <video:publication_date>2026-12-12T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/penjaminan-mutu-informasi-bim/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/WbnkdgQax4Q/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Cek Model, Hitung Kuantitas &amp; Ekspor IFC | Tutorial Studio #6.5</video:title>
+      <video:description>Cek Model, Hitung Kuantitas &amp; Ekspor IFC | Tutorial Studio #6.5</video:description>
+      <video:player_loc>https://www.youtube.com/embed/WbnkdgQax4Q</video:player_loc>
+      <video:publication_date>2026-12-12T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/penjaminan-mutu-informasi-bim/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/gQPa2k-tVpE/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Ekspor IFC4, JSON, CSV &amp; Excel di LiteBIM | Tutorial LiteBIM #7.3</video:title>
+      <video:description>Ekspor IFC4, JSON, CSV &amp; Excel di LiteBIM | Tutorial LiteBIM #7.3</video:description>
+      <video:player_loc>https://www.youtube.com/embed/gQPa2k-tVpE</video:player_loc>
+      <video:publication_date>2026-12-12T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/penjaminan-mutu-informasi-bim/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Kh99qQAxkok/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Kebijakan, Pedoman &amp; Audit Mutu BIM Organisasi | Seri BIM Manager #04</video:title>
+      <video:description>Kebijakan, Pedoman &amp; Audit Mutu BIM Organisasi | Seri BIM Manager #04</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Kh99qQAxkok</video:player_loc>
+      <video:publication_date>2026-12-12T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/register-risiko-bim/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/X701jL1pA6U/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Cara Membuat Register Risiko BIM Proyek | Seri BIM Manager #03</video:title>
+      <video:description>Cara Membuat Register Risiko BIM Proyek | Seri BIM Manager #03</video:description>
+      <video:player_loc>https://www.youtube.com/embed/X701jL1pA6U</video:player_loc>
+      <video:duration>107</video:duration>
+      <video:publication_date>2026-12-12T04:17:40-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/standar-dan-rujukan-bim/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/7Hl_5tCzayk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Cek KDB, KLB, KDH, GSB &amp; Pustaka Aturan Bangunan | Tutorial Studio #2.1</video:title>
+      <video:description>Cek KDB, KLB, KDH, GSB &amp; Pustaka Aturan Bangunan | Tutorial Studio #2.1</video:description>
+      <video:player_loc>https://www.youtube.com/embed/7Hl_5tCzayk</video:player_loc>
+      <video:publication_date>2026-12-12T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/standar-dan-rujukan-bim/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/7QikWX10GyQ/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Beban, Penulangan &amp; Gempa SNI + Laporan PDF di LiteBIM | Tutorial LiteBIM #8.3</video:title>
+      <video:description>Beban, Penulangan &amp; Gempa SNI + Laporan PDF di LiteBIM | Tutorial LiteBIM #8.3</video:description>
+      <video:player_loc>https://www.youtube.com/embed/7QikWX10GyQ</video:player_loc>
+      <video:publication_date>2026-12-12T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/standar-dan-rujukan-bim/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/JBfYf2oRZlA/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Analisis Kebakaran: Jarak Tempuh, APAR &amp; Detektor di LiteBIM | Tutorial LiteBIM #8.2</video:title>
+      <video:description>Analisis Kebakaran: Jarak Tempuh, APAR &amp; Detektor di LiteBIM | Tutorial LiteBIM #8.2</video:description>
+      <video:player_loc>https://www.youtube.com/embed/JBfYf2oRZlA</video:player_loc>
+      <video:publication_date>2026-12-12T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/tim-bim-peran-dan-raci/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/DL6mLL6VNVw/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Atur Proyek, Undang Tim &amp; Hak Akses per Peran | Tutorial Kolab #0.2</video:title>
+      <video:description>Atur Proyek, Undang Tim &amp; Hak Akses per Peran | Tutorial Kolab #0.2</video:description>
+      <video:player_loc>https://www.youtube.com/embed/DL6mLL6VNVw</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:37:07-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/tim-bim-peran-dan-raci/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/B-MF-7Auxx8/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Studi Kasus: Koordinasi Tim Proyek Berbasis Peran | Tutorial Kolab #6.2</video:title>
+      <video:description>Studi Kasus: Koordinasi Tim Proyek Berbasis Peran | Tutorial Kolab #6.2</video:description>
+      <video:player_loc>https://www.youtube.com/embed/B-MF-7Auxx8</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:12:55-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://octonaut.id/belajar/tim-bim-peran-dan-raci/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/UHH_unYkcM4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Komentar Review &amp; Issue BCF di Model BIM | Tutorial Kolab #2.2</video:title>
+      <video:description>Komentar Review &amp; Issue BCF di Model BIM | Tutorial Kolab #2.2</video:description>
+      <video:player_loc>https://www.youtube.com/embed/UHH_unYkcM4</video:player_loc>
+      <video:duration>180</video:duration>
+      <video:publication_date>2026-12-01T21:41:35-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
 </urlset>
