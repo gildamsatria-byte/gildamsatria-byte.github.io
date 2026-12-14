@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Octonaut Academy: belajar arsitektur, manajemen proyek, dan BIM</title>
+<meta name="description" content="Octonaut Academy: belajar gratis lewat tiga jalur, Arsitek, Project Management (SKKNI Manajemen Proyek), dan BIM (SKKNI BIM), plus artikel umum, video, dan aplikasi untuk praktik.">
+<link rel="canonical" href="https://octonaut.id/academy/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/academy/">
+<meta property="og:title" content="Octonaut Academy: belajar arsitektur, manajemen proyek, dan BIM">
+<meta property="og:description" content="Octonaut Academy: belajar gratis lewat tiga jalur, Arsitek, Project Management (SKKNI Manajemen Proyek), dan BIM (SKKNI BIM), plus artikel umum, video, dan aplikasi untuk praktik.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://octonaut.id/academy/#page", "url": "https://octonaut.id/academy/", "name": "Octonaut Academy", "description": "Octonaut Academy: belajar gratis lewat tiga jalur, Arsitek, Project Management (SKKNI Manajemen Proyek), dan BIM (SKKNI BIM), plus artikel umum, video, dan aplikasi untuk praktik.", "inLanguage": "id-ID", "isPartOf": {"@id": "https://octonaut.id/#website"}, "publisher": {"@id": "https://octonaut.id/#org"}, "mainEntity": {"@type": "ItemList", "numberOfItems": 3, "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://octonaut.id/academy/arsitek/", "name": "Jalur Arsitek"}, {"@type": "ListItem", "position": 2, "url": "https://octonaut.id/project-manajemen/", "name": "Jalur Project Management"}, {"@type": "ListItem", "position": 3, "url": "https://octonaut.id/bim-academy/", "name": "Jalur BIM"}]}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Octonaut Academy", "item": "https://octonaut.id/academy/"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/belajar/belajar.css">
+<style>
+.group .more-link{font-family:var(--mono);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/academy/" aria-current="page">Octonaut Academy</a>
+<a href="/kalkulator/">Kalkulator</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / Octonaut Academy</div>
+<span class="eyebrow">Octonaut Academy</span>
+<h1>Belajar arsitektur, manajemen proyek, dan BIM dalam tiga jalur</h1>
+<p class="lede">Octonaut Academy (sebelumnya BIM Academy) menyusun semua materi belajar Octonaut menjadi tiga jalur: Arsitek, Project Management, dan BIM. Pilih jalur sesuai peran Anda, atau mulai dari artikel umum. Semua gratis dan dalam bahasa Indonesia.</p>
+</section>
+
+<main class="list">
+<section class="group" id="jalur">
+<h2>Pilih jalur belajar</h2>
+<p>Tiga jalur untuk tiga peran di proyek bangunan. Setiap jalur berisi materi, artikel, video, dan aplikasi untuk praktik.</p>
+<div class="posts">
+<a class="post" href="/academy/arsitek/"><div class="in"><span class="tag">JALUR 1 · ARSITEK</span><h3>Arsitek</h3><p>Pra-desain dan tapak, KDB/KLB/KDH/GSB, PBG dan SLF, harga bangun rumah, dan RAB.</p></div><div class="go"><span>MULAI</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a><a class="post" href="/project-manajemen/"><div class="in"><span class="tag">JALUR 2 · PROJECT MANAGEMENT</span><h3>Project Management</h3><p>Manajemen proyek konstruksi per 15 unit SKKNI Manajemen Proyek, dengan PMBOK, ISO 21500, dan simulasi Project Sim.</p></div><div class="go"><span>MULAI</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a><a class="post" href="/bim-academy/"><div class="in"><span class="tag">JALUR 3 · BIM</span><h3>BIM</h3><p>BIM per 30 unit SKKNI BIM dan ISO 19650, dari juru gambar dan modeler sampai koordinator dan manajer BIM.</p></div><div class="go"><span>MULAI</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a>
+</div>
+</section>
+<section class="group" id="arsitek">
+<h2>Jalur Arsitek</h2>
+<p>Untuk arsitek dan perancang yang menyiapkan desain rumah dan bangunan kecil.</p>
+<div class="posts">
+<a class="post" href="/belajar/pra-desain-tapak-dan-program-ruang/"><div class="in"><span class="tag">PANDUAN</span><h3>Pra-desain: membaca tapak dan menyusun program ruang sebelum menggambar</h3><p>Pastikan bentuk lahan dari sisi, luas, dan diagonal di surat ukur, catat kondisi tapak, lalu susun program ruang dan uji ke KDB/KLB.</p></div><div class="go"><span>BACA</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a><a class="post" href="/belajar/kdb-klb-kdh-gsb/"><div class="in"><span class="tag">ATURAN</span><h3>KDB, KLB, KDH, dan GSB dengan contoh lahan 10 × 20 m</h3><p>Empat angka yang menentukan seberapa besar rumah boleh dibangun di sebuah lahan, dihitung langkah demi langkah.</p></div><div class="go"><span>BACA</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a><a class="post" href="/belajar/harga-bangun-rumah-per-m2/"><div class="in"><span class="tag">BIAYA</span><h3>Harga bangun rumah per m² 2026: kisaran dan cara menghitung</h3><p>Kisaran harga per m² per kelas, contoh rumah 2 lantai, faktor yang menaikkan harga, dan item yang sering belum termasuk.</p></div><div class="go"><span>BACA</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a>
+</div>
+<p class="more-link"><a href="/academy/arsitek/">Lihat semua materi jalur Arsitek</a></p>
+</section>
+<section class="group" id="project-management">
+<h2>Jalur Project Management</h2>
+<p>Untuk pelaksana, pengendali proyek, pengadaan, dan manajer proyek konstruksi.</p>
+<div class="posts">
+<a class="post" href="/project-manajemen/"><div class="in"><span class="tag">SKKNI MANAJEMEN PROYEK</span><h3>Belajar manajemen proyek mengikuti 15 unit kompetensi SKKNI</h3><p>Artikel, infografis, video, dan aplikasi Octonaut disusun per unit SKKNI Manajemen Proyek (Kepmenaker 281/2026), dengan rujukan PMBOK, ISO 21500, dan regulasi Indonesia.</p></div><div class="go"><span>MULAI</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a><a class="post" href="https://projectsim.octonaut.id/" rel="noopener"><div class="in"><span class="tag">SIMULASI</span><h3>Project Sim</h3><p>Belajar mengendalikan proyek lewat game simulasi: susun jadwal, stok, dan risiko, lalu hadapi masalah lapangan minggu demi minggu.</p></div><div class="go"><span>MAIN</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a><a class="post" href="/belajar/apa-itu-manajemen-proyek/"><div class="in"><span class="tag">KONSEP</span><h3>Apa itu manajemen proyek: pengertian menurut PMBOK, ISO 21502, PRINCE2, tujuan, dan kriteria sukses</h3><p>Pengertian proyek dan manajemen proyek menurut PMBOK, ISO 21502, PRINCE2, dan APM; tujuan manajemen proyek konstruksi dan cara mengukur keberhasilannya.</p></div><div class="go"><span>BACA</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a>
+</div>
+<p class="more-link"><a href="/project-manajemen/">Buka jalur Project Management</a></p>
+</section>
+<section class="group" id="bim">
+<h2>Jalur BIM</h2>
+<p>Untuk juru gambar, modeler, koordinator BIM, dan manajer BIM.</p>
+<div class="posts">
+<a class="post" href="/bim-academy/"><div class="in"><span class="tag">SKKNI BIM</span><h3>Belajar BIM mengikuti 30 unit kompetensi SKKNI</h3><p>Artikel, video, dan aplikasi Octonaut disusun per unit kompetensi SKKNI BIM (Kepmenaker 3/2023), dari membuat model sampai federated model dan jadwal 4D.</p></div><div class="go"><span>MULAI</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a><a class="post" href="/belajar/apa-itu-bim/"><div class="in"><span class="tag">KONSEP</span><h3>Apa itu BIM dan bedanya dengan gambar CAD</h3><p>BIM menyimpan bangunan sebagai model berisi informasi, bukan sekadar garis. Ini penjelasan singkatnya, plus kapan Anda perlu memakainya.</p></div><div class="go"><span>BACA</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a><a class="post" href="/belajar/information-requirements-bim/"><div class="in"><span class="tag">KONSEP</span><h3>Information requirements BIM: dari kebutuhan organisasi sampai EIR proyek</h3><p>Kenali hierarki kebutuhan informasi ISO 19650 (OIR, AIR, PIR, EIR), cara menyusunnya, dan cara mengkaji EIR dari pemberi tugas sebelum tender.</p></div><div class="go"><span>BACA</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a>
+</div>
+<p class="more-link"><a href="/bim-academy/">Buka jalur BIM</a></p>
+</section>
+<section class="group" id="umum">
+<h2>Artikel umum</h2>
+<p>Semua artikel Octonaut dalam satu daftar: konsep, panduan aplikasi, aturan bangunan, dan istilah yang dipakai di ketiga jalur.</p>
+<div class="posts">
+<a class="post" href="/belajar/"><div class="in"><span class="tag">UMUM</span><h3>Semua artikel</h3><p>Daftar lengkap artikel pendek dalam bahasa Indonesia yang bisa dibaca dalam beberapa menit.</p></div><div class="go"><span>BACA</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a><a class="post" href="/belajar/glosarium-bim-perizinan/"><div class="in"><span class="tag">GLOSARIUM</span><h3>Glosarium istilah BIM dan perizinan bangunan</h3><p>Arti singkat BIM, IFC, KDB, KRK, PBG, SLF, SIMBG, RAB, dan istilah lain yang sering ditanyakan.</p></div><div class="go"><span>BACA</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a><a class="post" href="/belajar/mulai-litebim/"><div class="in"><span class="tag">PANDUAN</span><h3>Urutan kerja membuat model rumah dua lantai di LiteBIM</h3><p>Dari lantai pertama sampai RAB dan lembar gambar: urutan alat yang dipakai dan pengaturan yang membantu.</p></div><div class="go"><span>BACA</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a>
+</div>
+</section>
+<section class="group"><p class="note warn">Octonaut Academy adalah media belajar mandiri dari Octonaut, bukan pelatihan atau sertifikasi resmi. Sertifikat kompetensi diterbitkan oleh Lembaga Sertifikasi Profesi (LSP) berlisensi BNSP melalui uji kompetensi.</p></section>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/academy/">Octonaut Academy</a>
+<a href="/belajar/">Artikel umum</a>
+<a href="https://litebim.octonaut.id/">LiteBIM</a>
+<a href="https://studio.octonaut.id/">Octopus Studio</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Media belajar mandiri, bukan pelatihan atau sertifikasi resmi.</span></div>
+</footer>
+
+</div>
+</body>
+</html>

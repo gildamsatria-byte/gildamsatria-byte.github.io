@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jalur Arsitek: pra-desain, perizinan, dan RAB · Octonaut Academy</title>
+<meta name="description" content="Jalur Arsitek di Octonaut Academy: pra-desain dan tapak, KDB/KLB/KDH/GSB, PBG dan SLF, harga bangun rumah, dan RAB, dengan kalkulator dan aplikasi untuk praktik.">
+<link rel="canonical" href="https://octonaut.id/academy/arsitek/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/academy/arsitek/">
+<meta property="og:title" content="Jalur Arsitek: pra-desain, perizinan, dan RAB · Octonaut Academy">
+<meta property="og:description" content="Jalur Arsitek di Octonaut Academy: pra-desain dan tapak, KDB/KLB/KDH/GSB, PBG dan SLF, harga bangun rumah, dan RAB, dengan kalkulator dan aplikasi untuk praktik.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": "https://octonaut.id/academy/arsitek/#page", "url": "https://octonaut.id/academy/arsitek/", "name": "Jalur Arsitek · Octonaut Academy", "inLanguage": "id-ID", "isPartOf": {"@id": "https://octonaut.id/#website"}, "publisher": {"@id": "https://octonaut.id/#org"}, "mainEntity": {"@type": "ItemList", "numberOfItems": 11, "itemListElement": [{"@type": "ListItem", "position": 1, "url": "https://octonaut.id/belajar/pra-desain-tapak-dan-program-ruang/", "name": "Pra-desain: membaca tapak dan menyusun program ruang sebelum menggambar"}, {"@type": "ListItem", "position": 2, "url": "https://octonaut.id/belajar/kontur-dan-cut-fill/", "name": "Membaca kontur dan menghitung galian-timbunan untuk tapak kecil"}, {"@type": "ListItem", "position": 3, "url": "https://octonaut.id/belajar/bangunan-usaha-kecil/", "name": "Yang dicek sebelum mendesain ruko, kantor kecil, showroom, dan restoran"}, {"@type": "ListItem", "position": 4, "url": "https://octonaut.id/belajar/kdb-klb-kdh-gsb/", "name": "KDB, KLB, KDH, dan GSB dengan contoh lahan 10 × 20 m"}, {"@type": "ListItem", "position": 5, "url": "https://octonaut.id/belajar/beda-imb-dan-pbg/", "name": "Beda IMB dan PBG, plus syarat dan cara mengurus PBG rumah"}, {"@type": "ListItem", "position": 6, "url": "https://octonaut.id/belajar/pbg-slf-simbg/", "name": "Alur PBG dan SLF lewat SIMBG untuk bangunan kecil"}, {"@type": "ListItem", "position": 7, "url": "https://octonaut.id/belajar/harga-bangun-rumah-per-m2/", "name": "Harga bangun rumah per m² 2026: kisaran dan cara menghitung"}, {"@type": "ListItem", "position": 8, "url": "https://octonaut.id/belajar/cara-menghitung-rab-rumah/", "name": "Cara menghitung RAB rumah dari model BIM"}, {"@type": "ListItem", "position": 9, "url": "https://octonaut.id/belajar/contoh-rab-rumah-2-lantai/", "name": "Contoh RAB rumah 2 lantai 8 × 12 m, dari volume sampai rekap"}, {"@type": "ListItem", "position": 10, "url": "https://octonaut.id/belajar/analisis-energi-model-ifc/", "name": "Membaca hasil analisis energi dan radiasi matahari dari model IFC"}, {"@type": "ListItem", "position": 11, "url": "https://octonaut.id/belajar/glosarium-bim-perizinan/", "name": "Glosarium istilah BIM dan perizinan bangunan"}]}, "description": "Jalur Arsitek di Octonaut Academy: pra-desain dan tapak, KDB/KLB/KDH/GSB, PBG dan SLF, harga bangun rumah, dan RAB, dengan kalkulator dan aplikasi untuk praktik."}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Octonaut Academy", "item": "https://octonaut.id/academy/"}, {"@type": "ListItem", "position": 3, "name": "Jalur Arsitek", "item": "https://octonaut.id/academy/arsitek/"}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/belajar/belajar.css">
+<style>
+.group .more-link{font-family:var(--mono);font-size:14px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/academy/" aria-current="page">Octonaut Academy</a>
+<a href="/kalkulator/">Kalkulator</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/academy/">Octonaut Academy</a> / Jalur Arsitek</div>
+<span class="eyebrow">Octonaut Academy · Jalur Arsitek</span>
+<h1>Dari membaca tapak sampai RAB rumah</h1>
+<p class="lede">Jalur Arsitek mengumpulkan materi Octonaut untuk pekerjaan desain sehari-hari: membaca tapak dan program ruang, aturan intensitas bangunan, perizinan PBG dan SLF, sampai memperkirakan biaya dan menyusun RAB. Modul terstruktur jalur ini sedang disiapkan; sementara itu, mulai dari artikel di bawah.</p>
+</section>
+
+<main class="list">
+<section class="group" id="pra-desain">
+<h2>Pra-desain dan tapak</h2>
+<p>Membaca lahan, menyusun program ruang, dan mengolah kontur sebelum mulai menggambar.</p>
+<div class="posts">
+<a class="post" href="/belajar/pra-desain-tapak-dan-program-ruang/"><div class="in"><span class="tag">PANDUAN</span><h3>Pra-desain: membaca tapak dan menyusun program ruang sebelum menggambar</h3><p>Pastikan bentuk lahan dari sisi, luas, dan diagonal di surat ukur, catat kondisi tapak, lalu susun program ruang dan uji ke KDB/KLB.</p></div><div class="go"><span>BACA</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a><a class="post" href="/belajar/kontur-dan-cut-fill/"><div class="in"><span class="tag">PANDUAN</span><h3>Membaca kontur dan menghitung galian-timbunan untuk tapak kecil</h3><p>Dari titik survei ke kontur TIN dan volume galian-timbunan: metode grid, luas ujung, prismoidal, faktor tanah, dan talud.</p></div><div class="go"><span>BACA</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a><a class="post" href="/belajar/bangunan-usaha-kecil/"><div class="in"><span class="tag">ATURAN</span><h3>Yang dicek sebelum mendesain ruko, kantor kecil, showroom, dan restoran</h3><p>Hal yang perlu jelas sebelum merancang bangunan usaha kecil, dari klas bangunan dan KKPR sampai evakuasi dan dapur.</p></div><div class="go"><span>BACA</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a>
+</div>
+</section>
+<section class="group" id="aturan">
+<h2>Aturan bangunan dan perizinan</h2>
+<p>Angka intensitas bangunan, PBG, dan SLF yang sering ditanyakan klien.</p>
+<div class="posts">
+<a class="post" href="/belajar/kdb-klb-kdh-gsb/"><div class="in"><span class="tag">ATURAN</span><h3>KDB, KLB, KDH, dan GSB dengan contoh lahan 10 × 20 m</h3><p>Empat angka yang menentukan seberapa besar rumah boleh dibangun di sebuah lahan, dihitung langkah demi langkah.</p></div><div class="go"><span>BACA</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a><a class="post" href="/belajar/beda-imb-dan-pbg/"><div class="in"><span class="tag">PERIZINAN</span><h3>Beda IMB dan PBG, plus syarat dan cara mengurus PBG rumah</h3><p>Apa yang berubah, apakah IMB lama masih berlaku, dokumen yang disiapkan, lama proses, dan rumus retribusi PBG.</p></div><div class="go"><span>BACA</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a><a class="post" href="/belajar/pbg-slf-simbg/"><div class="in"><span class="tag">ATURAN</span><h3>Alur PBG dan SLF lewat SIMBG untuk bangunan kecil</h3><p>Tahapan PBG dan SLF di SIMBG, dokumen arsitektur, struktur, dan MEP yang biasa diminta, plus kesalahan yang membuat berkas bolak-balik.</p></div><div class="go"><span>BACA</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a>
+</div>
+</section>
+<section class="group" id="biaya">
+<h2>Biaya dan RAB rumah</h2>
+<p>Memperkirakan biaya bangun dan menyusun RAB dari volume pekerjaan.</p>
+<div class="posts">
+<a class="post" href="/belajar/harga-bangun-rumah-per-m2/"><div class="in"><span class="tag">BIAYA</span><h3>Harga bangun rumah per m² 2026: kisaran dan cara menghitung</h3><p>Kisaran harga per m² per kelas, contoh rumah 2 lantai, faktor yang menaikkan harga, dan item yang sering belum termasuk.</p></div><div class="go"><span>BACA</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a><a class="post" href="/belajar/cara-menghitung-rab-rumah/"><div class="in"><span class="tag">PANDUAN</span><h3>Cara menghitung RAB rumah dari model BIM</h3><p>Rumus dasar RAB, contoh hitungan dinding bata dan plester, dan cara mengambil volume otomatis dari model.</p></div><div class="go"><span>BACA</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a><a class="post" href="/belajar/contoh-rab-rumah-2-lantai/"><div class="in"><span class="tag">RAB</span><h3>Contoh RAB rumah 2 lantai 8 × 12 m, dari volume sampai rekap</h3><p>Volume pondasi, beton, dinding, dan atap, rumus harga satuan, rekap biaya per pekerjaan, dan cara mengecek hasilnya.</p></div><div class="go"><span>BACA</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a>
+</div>
+</section>
+<section class="group" id="analisis">
+<h2>Analisis desain</h2>
+<p>Menguji desain dengan data model sebelum diputuskan.</p>
+<div class="posts">
+<a class="post" href="/belajar/analisis-energi-model-ifc/"><div class="in"><span class="tag">PANDUAN</span><h3>Membaca hasil analisis energi dan radiasi matahari dari model IFC</h3><p>Dari file IFC ke perkiraan listrik, beban pendinginan, OTTV, fasad terpanas, dan skenario hemat energi di tahap pra-desain.</p></div><div class="go"><span>BACA</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a><a class="post" href="/belajar/glosarium-bim-perizinan/"><div class="in"><span class="tag">GLOSARIUM</span><h3>Glosarium istilah BIM dan perizinan bangunan</h3><p>Arti singkat BIM, IFC, KDB, KRK, PBG, SLF, SIMBG, RAB, dan istilah lain yang sering ditanyakan.</p></div><div class="go"><span>BACA</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a>
+</div>
+</section>
+<section class="group" id="alat">
+<h2>Alat untuk praktik</h2>
+<p>Coba langsung hasil belajar di aplikasi Octonaut.</p>
+<div class="posts">
+<a class="post" href="/kalkulator/"><div class="in"><span class="tag">KALKULATOR</span><h3>Kalkulator KDB, KLB, KDH, dan GSB</h3><p>Hitung batas luas dan tinggi bangunan untuk lahan Anda dalam hitungan detik.</p></div><div class="go"><span>BUKA</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a><a class="post" href="https://studio.octonaut.id/" rel="noopener"><div class="in"><span class="tag">APLIKASI</span><h3>Octopus Studio</h3><p>Susun pra-desain dan massa bangunan langsung di browser.</p></div><div class="go"><span>BUKA</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a><a class="post" href="https://litebim.octonaut.id/" rel="noopener"><div class="in"><span class="tag">APLIKASI</span><h3>LiteBIM</h3><p>Buat model rumah, hitung volume dan RAB, lalu cetak lembar gambar.</p></div><div class="go"><span>BUKA</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div></a>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/academy/">Octonaut Academy</a>
+<a href="/belajar/">Artikel umum</a>
+<a href="https://litebim.octonaut.id/">LiteBIM</a>
+<a href="https://studio.octonaut.id/">Octopus Studio</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Media belajar mandiri, bukan pelatihan atau sertifikasi resmi.</span></div>
+</footer>
+
+</div>
+</body>
+</html>
