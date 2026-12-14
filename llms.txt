@@ -40,13 +40,16 @@ Octonaut dirancang untuk bangunan skala kecil (rumah tinggal, ruko, kantor kecil
 - [Pemangku kepentingan proyek: identifikasi, matriks kekuasaan–kepentingan, rencana keterlibatan, dan komunikasi](https://octonaut.id/belajar/pemangku-kepentingan-proyek/): Unit 014 SKKNI Manajemen Proyek: mengidentifikasi pemangku kepentingan, memetakan dengan matriks kekuasaan dan kepentingan, menyusun rencana keterlibatan dan komunikasi, serta memantau dan mengevaluasinya.
 - [Integrasi proyek: rencana terpadu, siklus kendali, pengendalian perubahan, dan penutupan proyek](https://octonaut.id/belajar/integrasi-proyek/): Unit 015 SKKNI Manajemen Proyek: menyusun rencana integrasi proyek, melaksanakan integrasi lewat siklus kendali mingguan dan pengendalian perubahan terpadu, serta memantau, mengevaluasi, dan menutup proyek dengan pelajaran.
 
-## BIM Academy
+## Octonaut Academy
 
-- [BIM Academy](https://octonaut.id/bim-academy/): Media belajar BIM mandiri yang disusun mengikuti 30 unit kompetensi SKKNI bidang Building Information Modelling (Kepmenaker No. 3 Tahun 2023, kode M.71BIM02.001.01 sampai M.71BIM02.030.01). Setiap unit punya ringkasan, materi ringkas, latihan, status materi, dan tautan ke artikel, video tutorial YouTube @octonautid, dan aplikasi Octonaut. 30 dari 30 unit sudah punya video praktik. Ada lima jalur belajar menurut skema sertifikasi LSP: juru gambar pemula BIM, modeler BIM (level 5), koordinator BIM (level 6), manajer BIM atau BIM manager muda (level 7), dan madya (level 8). Bukan pelatihan atau sertifikasi resmi; sertifikat kompetensi diterbitkan LSP berlisensi BNSP.
+- [Octonaut Academy](https://octonaut.id/academy/): Pusat belajar Octonaut (sebelumnya BIM Academy) dengan tiga jalur: Arsitek, Project Management, dan BIM, plus artikel umum.
+- [Jalur Arsitek](https://octonaut.id/academy/arsitek/): Pra-desain dan tapak, KDB/KLB/KDH/GSB, PBG dan SLF, harga bangun rumah, dan RAB.
+- [Jalur Project Management](https://octonaut.id/project-manajemen/): Manajemen proyek konstruksi per 15 unit SKKNI Manajemen Proyek, dengan simulasi Project Sim.
+- [Jalur BIM](https://octonaut.id/bim-academy/): Media belajar BIM mandiri yang disusun mengikuti 30 unit kompetensi SKKNI bidang Building Information Modelling (Kepmenaker No. 3 Tahun 2023, kode M.71BIM02.001.01 sampai M.71BIM02.030.01). Setiap unit punya ringkasan, materi ringkas, latihan, status materi, dan tautan ke artikel, video tutorial YouTube @octonautid, dan aplikasi Octonaut. 30 dari 30 unit sudah punya video praktik. Ada lima jalur belajar menurut skema sertifikasi LSP: juru gambar pemula BIM, modeler BIM (level 5), koordinator BIM (level 6), manajer BIM atau BIM manager muda (level 7), dan madya (level 8). Bukan pelatihan atau sertifikasi resmi; sertifikat kompetensi diterbitkan LSP berlisensi BNSP.
 
-## Belajar
+## Artikel umum
 
-- [Semua artikel Belajar](https://octonaut.id/belajar/): Panduan BIM, RAB, aturan bangunan, dan perizinan untuk arsitek.
+- [Semua artikel](https://octonaut.id/belajar/): Panduan BIM, RAB, aturan bangunan, dan perizinan untuk arsitek.
 - [Information requirements BIM: dari kebutuhan organisasi sampai EIR proyek](https://octonaut.id/belajar/information-requirements-bim/): Kenali hierarki kebutuhan informasi ISO 19650 (OIR, AIR, PIR, EIR), cara menyusunnya, dan cara mengkaji EIR dari pemberi tugas sebelum tender.
 - [Menyusun BEP pra kontrak dan tabel kepatuhan EIR saat tender](https://octonaut.id/belajar/bep-pra-kontrak-dan-tabel-kepatuhan-eir/): Cara menjawab EIR saat tender proyek BIM: isi BEP pra kontrak, contoh tabel kepatuhan EIR dengan tiga status, dan bukti kemampuan yang perlu dilampirkan.
 - [BEP paska penunjukan, MIDP, dan log perubahan BEP](https://octonaut.id/belajar/bep-midp-dan-log-perubahan/): Setelah tender dimenangkan: kembangkan BEP yang disepakati, susun TIDP per tim dan gabungkan jadi MIDP, lakukan mobilisasi, lalu kendalikan perubahan BEP.
