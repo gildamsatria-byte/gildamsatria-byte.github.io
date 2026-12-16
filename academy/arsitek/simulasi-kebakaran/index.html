@@ -8,117 +8,34 @@
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-JYZ42Z5BK7');
-  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
-  document.addEventListener('click', function (e) {
-    var a = e.target.closest && e.target.closest('a[href]');
-    if (!a) return;
-    var u;
-    try { u = new URL(a.href, location.href); } catch (err) { return; }
-    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
-    if (!isApp) return;
-    gtag('event', 'klik_aplikasi', {
-      app_host: u.hostname + u.pathname,
-      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
-    });
-  });
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Simulasi uji keselamatan kebakaran: pintu eksit, jarak tempuh, APAR · Octonaut Academy</title>
-<meta name="description" content="Latihan interaktif gratis: tentukan pintu eksit, lebar, arah bukaan, titik terjauh, dan APAR pada denah kantor, aula, dan sekolah, lalu dapatkan skor menurut Permen PU 26/PRT/M/2008.">
-<link rel="canonical" href="https://octonaut.id/academy/arsitek/simulasi-kebakaran/">
+<title>Simulasi kebakaran pindah ke ArsitekSim · Octonaut Academy</title>
+<meta name="description" content="Simulasi uji keselamatan kebakaran (pintu eksit, jarak tempuh, APAR) sekarang menjadi jalur Keselamatan Kebakaran di ArsitekSim.">
+<meta name="robots" content="noindex, follow">
+<!-- Halaman lama simulasi kebakaran. Simulasinya pindah ke ArsitekSim (projectsim.octonaut.id/arsitek/), jalur
+     Keselamatan Kebakaran, supaya skor tersimpan di akun dan masuk Wall of Fame. GitHub Pages tidak bisa mengirim
+     pengalihan 301, jadi halaman ini mengalihkan lewat meta refresh dan skrip, dengan tautan cadangan. -->
+<meta http-equiv="refresh" content="0; url=https://projectsim.octonaut.id/arsitek/?level=ars-api1">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#0F141C">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="id_ID">
-<meta property="og:site_name" content="Octonaut">
-<meta property="og:url" content="https://octonaut.id/academy/arsitek/simulasi-kebakaran/">
-<meta property="og:title" content="Simulasi uji keselamatan kebakaran · Octonaut Academy">
-<meta property="og:description" content="Tentukan pintu eksit, lebar, arah bukaan, titik terjauh, dan APAR pada denah, lalu dapatkan skor menurut Permen PU 26/PRT/M/2008.">
-<meta property="og:image" content="https://octonaut.id/og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","@id":"https://octonaut.id/academy/arsitek/simulasi-kebakaran/#sim","name":"Simulasi uji keselamatan kebakaran","url":"https://octonaut.id/academy/arsitek/simulasi-kebakaran/","description":"Latihan interaktif menentukan pintu eksit, lebar, arah bukaan, titik terjauh, dan APAR pada denah, dinilai menurut Permen PU 26/PRT/M/2008.","inLanguage":"id-ID","isAccessibleForFree":true,"learningResourceType":"Simulation","educationalLevel":"Arsitek","teaches":"N.71ARS00.008.1 Mengevaluasi Integrasi Aspek Keselamatan Jiwa pada Rancangan Arsitektur","provider":{"@id":"https://octonaut.id/#org"},"isPartOf":{"@id":"https://octonaut.id/academy/arsitek/#course"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://octonaut.id/"},{"@type":"ListItem","position":2,"name":"Octonaut Academy","item":"https://octonaut.id/academy/"},{"@type":"ListItem","position":3,"name":"Jalur Arsitek","item":"https://octonaut.id/academy/arsitek/"},{"@type":"ListItem","position":4,"name":"Simulasi uji keselamatan kebakaran","item":"https://octonaut.id/academy/arsitek/simulasi-kebakaran/"}]}]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="/belajar/belajar.css">
-<link rel="stylesheet" href="/academy/arsitek/simulasi-kebakaran/sim.css">
+<script>location.replace('https://projectsim.octonaut.id/arsitek/?level=ars-api1');</script>
 </head>
 <body>
 <div class="wrap">
-
 <header class="nav">
 <a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
-<nav aria-label="Navigasi utama">
-<a href="/#produk">Produk</a>
-<a href="/academy/" aria-current="page">Octonaut Academy</a>
-<a href="/kalkulator/">Kalkulator</a>
-<a class="btn" href="/#produk">Buka aplikasi</a>
-</nav>
 </header>
-
 <section class="phead">
 <div class="crumbs"><a href="/">Beranda</a> / <a href="/academy/">Octonaut Academy</a> / <a href="/academy/arsitek/">Jalur Arsitek</a> / Simulasi kebakaran</div>
-<span class="eyebrow">Jalur Arsitek · Unit 008 keselamatan jiwa</span>
-<h1>Simulasi uji keselamatan kebakaran</h1>
-<p class="lede">Anda mendapat denah dan brief rancangan. Hitung beban hunian, pasang pintu eksit di dinding luar, atur lebar dan arah bukaannya, tunjuk titik terjauh beserta jarak tempuhnya, lalu letakkan APAR. Sistem menghitung jarak tempuh sebenarnya di setiap titik lantai dan memberi skor berdasarkan standar.</p>
-<p class="note warn">Latihan mandiri dari Octonaut, bukan alat pemeriksaan resmi. Penilaian memakai angka dari Permen PU No. 26/PRT/M/2008 (yang mengacu NFPA 101), Permenaker No. 04/MEN/1980, dan NFPA 10, dengan penyederhanaan: denah dianggap satu lantai di permukaan tanah dan jarak tempuh dihitung pada grid 25 cm. Untuk proyek nyata, pakai peraturan dan SNI terbaru serta ketentuan daerah setempat.</p>
+<h1>Simulasi kebakaran pindah ke ArsitekSim</h1>
+<p class="lede">Simulasi uji keselamatan kebakaran sekarang menjadi jalur <b>Keselamatan Kebakaran</b> di ArsitekSim, dengan tiga level dari denah kantor, aula, dan sekolah. Skor Anda tersimpan di akun dan masuk Wall of Fame. Anda akan diarahkan otomatis.</p>
+<p><a class="btn" href="https://projectsim.octonaut.id/arsitek/?level=ars-api1">Buka ArsitekSim</a> · <a href="/academy/arsitek/">Kembali ke Jalur Arsitek</a></p>
 </section>
-
-<main class="list">
-<section class="group" id="simulasi">
-<div class="sim" id="sim-app"><noscript>Aktifkan JavaScript untuk menjalankan simulasi.</noscript></div>
-</section>
-
-<section class="group" id="cara">
-<h2>Cara kerja penilaian</h2>
-<p>Setelah Anda menekan Uji rencana, sistem memeriksa delapan kriteria dengan bobot total 100. Ambang lulus latihan ini 80.</p>
-<div class="tw"><table class="rt"><thead><tr><th>Kriteria</th><th>Yang diperiksa</th><th class="n">Bobot</th></tr></thead><tbody>
-<tr><td>Beban hunian</td><td>Luas lantai dibagi faktor beban hunian sesuai fungsi, toleransi 5%.</td><td class="n">10</td></tr>
-<tr><td>Jumlah eksit</td><td>2 eksit sampai 500 orang, 3 eksit untuk 501 sampai 1.000 orang, 4 eksit di atas 1.000 orang.</td><td class="n">10</td></tr>
-<tr><td>Lebar pintu dan kapasitas</td><td>Tiap pintu minimal 91,5 cm, lebar total minimal 0,5 cm per orang.</td><td class="n">15</td></tr>
-<tr><td>Arah bukaan pintu</td><td>Pintu yang melayani 50 orang atau lebih membuka ke arah evakuasi.</td><td class="n">10</td></tr>
-<tr><td>Jarak tempuh terjauh</td><td>Jalur jalan kaki dari titik terjauh ke eksit terdekat, mengelilingi dinding dan inti bangunan, dibandingkan batas per hunian.</td><td class="n">20</td></tr>
-<tr><td>Pemisahan eksit</td><td>Jarak dua eksit terjauh minimal ½ diagonal lantai, atau ⅓ diagonal bila bersprinkler.</td><td class="n">10</td></tr>
-<tr><td>Menentukan titik terjauh</td><td>Titik Anda minimal 90% dari jarak terjauh sebenarnya, dan perkiraan jaraknya meleset paling banyak 10%.</td><td class="n">10</td></tr>
-<tr><td>Penempatan APAR</td><td>Jarak antar APAR paling jauh 15 m, dan tiap titik lantai paling jauh 22,9 m jalan kaki ke APAR.</td><td class="n">15</td></tr>
-</tbody></table></div>
-<p>Jarak tempuh dihitung dengan mencari jalur terpendek pada grid 25 cm ke 16 arah, sehingga jalur bisa memotong miring dan memutari sudut seperti orang berjalan. Hasilnya bisa sedikit lebih panjang (sekitar 1 sampai 3 persen) dibanding garis lurus antar sudut yang Anda ukur sendiri, dan selisih itu masih masuk toleransi.</p>
-</section>
-
-<section class="group src" id="sumber">
-<h2>Sumber</h2>
-<ul>
-<li>Peraturan Menteri Pekerjaan Umum No. 26/PRT/M/2008 tentang Persyaratan Teknis Sistem Proteksi Kebakaran pada Bangunan Gedung dan Lingkungan: faktor beban hunian, kapasitas dan lebar sarana jalan ke luar (bagian 3.10), arah bukaan pintu (3.7.1.2), jarak tempuh (3.11), dan jumlah sarana jalan ke luar (3.12). <a href="https://peraturan.bpk.go.id/Details/104475/permen-pupr-" rel="noopener" target="_blank">JDIH BPK</a>.</li>
-<li>SNI 03-1746-2000, Tata cara perencanaan dan pemasangan sarana jalan ke luar untuk penyelamatan terhadap bahaya kebakaran pada bangunan gedung.</li>
-<li>Peraturan Menteri Tenaga Kerja dan Transmigrasi No. PER.04/MEN/1980 tentang Syarat-syarat Pemasangan dan Pemeliharaan Alat Pemadam Api Ringan: jarak antar APAR 15 m dan tinggi pemasangan.</li>
-<li>NFPA 10, Standard for Portable Fire Extinguishers: jarak tempuh maksimum ke APAR untuk bahaya kelas A.</li>
-<li><a href="https://multisite.itb.ac.id/prodi-arsitektur-fix/wp-content/uploads/sites/162/2016/08/Modul-sarana-penyelamatan-with-cover.pdf" rel="noopener" target="_blank">Modul Sarana Penyelamatan</a>, Program Studi Arsitektur ITB: ringkasan tabel jarak tempuh dan beban hunian Permen PU 26/2008.</li>
-</ul>
-<p><a href="/academy/arsitek/#unit-008">Kembali ke unit 008 di Jalur Arsitek</a> · <a href="/academy/arsitek/#tryout">Try out STRA</a></p>
-</section>
-</main>
-
-<footer>
-<div class="row">
-<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
-<nav aria-label="Tautan footer">
-<a href="/">Beranda</a>
-<a href="/academy/">Octonaut Academy</a>
-<a href="/academy/arsitek/">Jalur Arsitek</a>
-<a href="https://litebim.octonaut.id/">LiteBIM</a>
-<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
-</nav>
 </div>
-<div class="fine"><span>© 2026 Octonaut</span><span>Media belajar mandiri, bukan sertifikasi resmi.</span></div>
-</footer>
-
-</div>
-<script src="/academy/arsitek/simulasi-kebakaran/engine.js" defer></script>
-<script src="/academy/arsitek/simulasi-kebakaran/sim.js" defer></script>
 </body>
 </html>
