@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Arsitektur Mesir Kuno: sejarah arsitektur bagian 1 · Octonaut</title>
+<meta name="description" content="Sejarah arsitektur Mesir Kuno: evolusi mastaba ke piramida Djoser dan Giza, ukuran Piramida Agung, kuil Karnak dengan aula hypostyle, kolom papirus dan lotus, serta pelajarannya bagi perancang.">
+<link rel="canonical" href="https://octonaut.id/belajar/sejarah-arsitektur-mesir-kuno/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/sejarah-arsitektur-mesir-kuno/">
+<meta property="og:title" content="Arsitektur Mesir Kuno: sejarah arsitektur bagian 1 · Octonaut">
+<meta property="og:description" content="Sejarah arsitektur Mesir Kuno: evolusi mastaba ke piramida Djoser dan Giza, ukuran Piramida Agung, kuil Karnak dengan aula hypostyle, kolom papirus dan lotus, serta pelajarannya bagi perancang.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Arsitektur Mesir Kuno: dari mastaba ke piramida dan kuil berkolom", "description": "Sejarah arsitektur Mesir Kuno: evolusi mastaba ke piramida Djoser dan Giza, ukuran Piramida Agung, kuil Karnak dengan aula hypostyle, kolom papirus dan lotus, serta pelajarannya bagi perancang.", "inLanguage": "id-ID", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/logo.png"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/sejarah-arsitektur-mesir-kuno/", "isPartOf": {"@type": "CreativeWorkSeries", "name": "Seri Sejarah Arsitektur Octonaut"}, "about": ["Sejarah arsitektur", "Mesir Kuno"], "educationalAlignment": {"@type": "AlignmentObject", "alignmentType": "teaches", "educationalFramework": "SKKNI Arsitektur (Kepmenaker 120/2026)", "targetName": "N.71ARS00.004.1 Melakukan Integrasi Pengetahuan Perancangan Arsitektur", "targetUrl": "https://octonaut.id/academy/arsitek/#unit-004"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Octonaut Academy", "item": "https://octonaut.id/academy/"}, {"@type": "ListItem", "position": 3, "name": "Jalur Arsitek", "item": "https://octonaut.id/academy/arsitek/"}, {"@type": "ListItem", "position": 4, "name": "Arsitektur Mesir Kuno: dari mastaba ke piramida dan kuil berkolom", "item": "https://octonaut.id/belajar/sejarah-arsitektur-mesir-kuno/"}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/academy/" aria-current="page">Octonaut Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/academy/">Octonaut Academy</a> / <a href="/academy/arsitek/">Jalur Arsitek</a> / <a href="/academy/arsitek/#unit-004">Unit 004</a></div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">SEJARAH ARSITEKTUR · 1/6</span>
+<h1>Arsitektur Mesir Kuno: dari mastaba ke piramida dan kuil berkolom</h1>
+<p class="lede">Arsitektur Mesir Kuno dibangun untuk keabadian. Makam dan kuil dibuat dari batu, sementara rumah dari bata lumpur. Artikel pertama seri ini membahas bagaimana makam berkembang dari mastaba menjadi piramida, bagaimana kuil disusun di satu sumbu, dan apa yang bisa dipelajari perancang hari ini.</p>
+<div class="meta"><span>Diperbarui 16 Desember 2026</span><span>Bagian 1 dari 6: Mesir Kuno, ±3100–30 SM</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+
+<nav class="series" aria-label="Seri Sejarah Arsitektur">
+<p class="sh">Seri Sejarah Arsitektur · bagian 1 dari 6</p>
+<ol><li><a href="/belajar/sejarah-arsitektur-mesir-kuno/" aria-current="page"><b>1</b><span>Mesir Kuno<small>±3100–30 SM</small></span></a></li><li><a href="/belajar/sejarah-arsitektur-yunani-kuno/"><b>2</b><span>Yunani Kuno<small>±700–146 SM</small></span></a></li><li><a href="/belajar/sejarah-arsitektur-romawi-kuno/"><b>3</b><span>Romawi Kuno<small>509 SM–476 M</small></span></a></li><li><a href="/belajar/sejarah-arsitektur-bizantium-dan-romanesque/"><b>4</b><span>Bizantium dan Romanesque<small>330–1453 · ±1000–1150</small></span></a></li><li><a href="/belajar/sejarah-arsitektur-gotik/"><b>5</b><span>Gotik<small>±1140–1500</small></span></a></li><li><a href="/belajar/sejarah-arsitektur-renaisans-sampai-neoklasik/"><b>6</b><span>Renaisans sampai Neoklasik<small>±1420–1850</small></span></a></li></ol>
+</nav>
+<p>Peradaban Mesir tumbuh di sepanjang Sungai Nil sejak sekitar 3100 SM, ketika Mesir Hulu dan Hilir dipersatukan. Sungai itu memberi air, tanah subur, dan jalur angkut. Tebing di kiri-kanannya memberi batu kapur dan batu pasir, sedangkan granit diambil dari Aswan di selatan. Lumpur Nil dicetak menjadi bata untuk rumah dan istana.</p>
+<p>Pembagian material ini penting. Bangunan untuk dewa dan orang mati dibuat dari batu karena harus bertahan selamanya. Bangunan untuk orang hidup dibuat dari bata lumpur yang mudah lapuk. Itu sebabnya yang tersisa sampai sekarang hampir semuanya makam dan kuil.</p>
+
+<div class="fact"><div><b>±3.000 tahun</b><span>rentang peradaban Mesir Kuno, dari ±3100 SM sampai menjadi provinsi Romawi pada 30 SM</span></div><div><b>146,6 m</b><span>tinggi asli Piramida Agung Giza, lebih tinggi dari Monas</span></div><div><b>134 kolom</b><span>berdiri di aula hypostyle Kuil Karnak</span></div></div>
+
+<h2>Dari mastaba ke piramida</h2>
+<p>Makam para bangsawan awal disebut <strong>mastaba</strong>, dari kata Arab untuk bangku. Bentuknya balok bata lumpur dengan dinding miring, berdiri di atas liang makam yang digali di bawah tanah.</p>
+<p>Sekitar 2650 SM, <strong>Imhotep</strong>, penasihat Firaun Djoser, menumpuk enam mastaba batu yang makin mengecil ke atas di Saqqara. Hasilnya Piramida Djoser setinggi sekitar 62 m, salah satu bangunan batu monumental tertua di dunia. Imhotep sering disebut sebagai arsitek pertama yang namanya tercatat dalam sejarah.</p>
+<p>Generasi berikutnya, di masa Firaun Sneferu, mencoba mengisi undakan itu menjadi sisi yang rata. Piramida Bengkok di Dahshur berubah sudut di tengah jalan, kemungkinan karena para pembangunnya khawatir sudut awalnya terlalu curam. Pengalaman itu dipakai untuk membangun Piramida Merah yang sisinya sudah rata dari dasar sampai puncak.</p>
+<figure>
+<svg viewBox="0 0 680 300" role="img" aria-label="Evolusi makam Mesir: mastaba, piramida berundak Djoser, lalu piramida sejati di Giza"><rect width="680" height="300" fill="#F7F1E3"/><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#141922"/></marker></defs><line x1="20" y1="236" x2="660" y2="236" stroke="#C9A063" stroke-width="2" /><polygon points="50,236 170,236 158,194 62,194" fill="#C8A780" stroke="#141922" stroke-width="1.2"/><line x1="110" y1="194" x2="110" y2="246" stroke="#4A5261" stroke-width="1" stroke-dasharray="3 3"/><rect x="104" y="238" width="12" height="26" fill="#8C6E48"/><text x="110" y="282" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="11" font-weight="400" fill="#4A5261" text-anchor="middle" >liang makam di bawah tanah</text><rect x="258" y="216" width="164" height="20" fill="#E2C48F" stroke="#141922" stroke-width="1.2"/><rect x="271" y="196" width="138" height="20" fill="#E2C48F" stroke="#141922" stroke-width="1.2"/><rect x="284" y="176" width="112" height="20" fill="#E2C48F" stroke="#141922" stroke-width="1.2"/><rect x="297" y="156" width="86" height="20" fill="#E2C48F" stroke="#141922" stroke-width="1.2"/><rect x="310" y="136" width="60" height="20" fill="#E2C48F" stroke="#141922" stroke-width="1.2"/><rect x="323" y="116" width="34" height="20" fill="#E2C48F" stroke="#141922" stroke-width="1.2"/><polygon points="480,236 640,236 560,132" fill="#E2C48F" stroke="#141922" stroke-width="1.2"/><polygon points="560,132 640,236 590,236" fill="#C9A063" opacity=".55"/><line x1="182" y1="206" x2="240" y2="206" stroke="#E8833A" stroke-width="2.5" marker-end="url(#ar)"/><line x1="434" y1="206" x2="470" y2="206" stroke="#E8833A" stroke-width="2.5" marker-end="url(#ar)"/><text x="110" y="34" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle" >Mastaba</text><text x="110" y="54" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="12.5" font-weight="500" fill="#1F5FD1" text-anchor="middle" >±3100 SM</text><text x="110" y="72" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle" >bangku bata lumpur di atas makam</text><text x="340" y="34" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle" >Piramida berundak</text><text x="340" y="54" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="12.5" font-weight="500" fill="#1F5FD1" text-anchor="middle" >±2650 SM · Djoser, Saqqara</text><text x="340" y="72" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle" >enam mastaba bertumpuk, ±62 m</text><text x="560" y="34" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle" >Piramida sejati</text><text x="560" y="54" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="12.5" font-weight="500" fill="#1F5FD1" text-anchor="middle" >±2560 SM · Khufu, Giza</text><text x="560" y="72" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle" >sisi rata, tinggi asli 146,6 m</text></svg>
+<figcaption>Evolusi makam Mesir dalam sekitar 100 tahun: dari mastaba bata lumpur, ke piramida berundak Djoser, lalu piramida bersisi rata di Giza. Ilustrasi Octonaut, tidak berskala.</figcaption>
+</figure>
+
+<h2>Piramida Agung Giza</h2>
+<p>Piramida Agung dibangun untuk Firaun Khufu sekitar 2560 SM. Tinggi aslinya 146,6 m. Lapisan batu kapur putih yang dulu menutupi permukaannya sudah dibongkar untuk bahan bangunan lain, sehingga tingginya sekarang sekitar 138,5 m. Selama sekitar 3.800 tahun, piramida ini menjadi bangunan tertinggi buatan manusia, sampai menara Katedral Lincoln di Inggris selesai sekitar tahun 1311.</p>
+<ul>
+<li><strong>Alas</strong> berbentuk bujur sangkar dengan sisi sekitar 230,3 m. Selisih panjang antarsisinya hanya beberapa sentimeter.</li>
+<li><strong>Kemiringan</strong> sisinya sekitar 51,8°.</li>
+<li><strong>Arah</strong> keempat sisinya menghadap utara, timur, selatan, dan barat dengan penyimpangan yang sangat kecil.</li>
+<li><strong>Material</strong> sekitar 2,3 juta blok batu, sebagian besar batu kapur setempat. Ruang makam raja dilapisi granit dari Aswan, lebih dari 800 km di hulu Sungai Nil.</li>
+</ul>
+<figure>
+<svg viewBox="0 0 680 340" role="img" aria-label="Perbandingan skala Piramida Agung Giza setinggi 146,6 meter dengan Monas setinggi 132 meter"><rect width="680" height="340" fill="#F7F1E3"/><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#141922"/></marker></defs><circle cx="610" cy="60" r="22" fill="#F2B84B"/><line x1="10" y1="292" x2="670" y2="292" stroke="#C9A063" stroke-width="2" /><polygon points="40,292 385,292 212.5,72.1" fill="#E2C48F" stroke="#141922" stroke-width="1.2"/><polygon points="212.5,72.1 385,292 270,292" fill="#C9A063" opacity=".5"/><line x1="212.5" y1="72.1" x2="212.5" y2="292" stroke="#141922" stroke-width="1" stroke-dasharray="4 4"/><rect x="218.5" y="170" width="68" height="22" rx="11" fill="#E8833A"/><text x="252.5" y="185.55" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="12.5" font-weight="600" fill="#fff" text-anchor="middle" >146,6 m</text><line x1="40" y1="306" x2="385" y2="306" stroke="#141922" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/><text x="212" y="322" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle" >sisi alas ±230,3 m</text><path d="M 80 292 A 40 40 0 0 0 64.7 260.6" fill="none" stroke="#141922" stroke-width="1.2"/><text x="88" y="280" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="12" font-weight="600" fill="#141922" text-anchor="start" >±51,8°</text><rect x="486" y="267" width="68" height="25" fill="#DCD6C8" stroke="#141922" stroke-width="1.2"/><polygon points="513,267 527,267 523.5,115.0 516.5,115.0" fill="#FBFBFA" stroke="#141922" stroke-width="1.2"/><path d="M515,115.0 Q511,103.0 520,94.0 Q529,103.0 525,115.0 Z" fill="#F2B84B" stroke="#141922" stroke-width="1"/><line x1="560" y1="94.0" x2="560" y2="292" stroke="#141922" stroke-width="1" marker-start="url(#ar)" marker-end="url(#ar)"/><text x="568" y="203.5" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="13" font-weight="600" fill="#141922" text-anchor="start" >132 m</text><text x="520" y="322" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="12.5" font-weight="600" fill="#141922" text-anchor="middle" >Monas, Jakarta</text><text x="24" y="34" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="start" >Piramida Agung Giza</text><text x="24" y="54" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="12.5" font-weight="400" fill="#4A5261" text-anchor="start" >±2560 SM, ±2,3 juta blok batu</text></svg>
+<figcaption>Piramida Agung Giza dan Monas digambar dengan skala yang sama. Piramida yang berumur sekitar 4.500 tahun itu masih 14 m lebih tinggi. Ilustrasi Octonaut.</figcaption>
+</figure>
+<p>Cara membangunnya masih diperdebatkan. Teori yang paling banyak diterima memakai jalan landai (ramp) dari bata lumpur dan puing untuk menyeret blok batu ke atas. Temuan permukiman pekerja di dekat Giza menunjukkan pembangunnya adalah tenaga kerja terorganisasi yang diberi makan dan dirawat, bukan sekadar budak seperti dalam film.</p>
+
+<h2>Kuil: satu sumbu, makin ke dalam makin sakral</h2>
+<p>Pada masa Kerajaan Baru (sekitar 1550–1070 SM), kuil menjadi proyek terbesar. Susunannya hampir selalu sama dan berjajar di satu sumbu lurus:</p>
+<ol class="steps">
+<li><b>Pilon</b>Gerbang raksasa berdinding miring yang mengapit pintu masuk.</li>
+<li><b>Halaman terbuka</b>Dikelilingi deretan kolom. Masyarakat umum biasanya berhenti di sini.</li>
+<li><b>Aula hypostyle</b>Ruang beratap yang dipenuhi kolom. Cahaya masuk dari jendela tinggi di atas deretan kolom tengah.</li>
+<li><b>Ruang suci</b>Ruang kecil dan gelap tempat patung dewa disimpan. Hanya firaun dan pendeta tinggi yang boleh masuk.</li>
+</ol>
+<p>Makin ke dalam, lantai sedikit naik, atap makin rendah, dan ruang makin gelap. Urutan ini membuat orang yang berjalan di dalamnya merasakan perpindahan dari dunia luar ke ruang yang sakral.</p>
+<figure>
+<svg viewBox="0 0 680 270" role="img" aria-label="Potongan kuil Mesir dari pilon, halaman, aula hypostyle, sampai ruang suci di ujung sumbu"><rect width="680" height="270" fill="#F7F1E3"/><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#141922"/></marker></defs><line x1="20" y1="211" x2="660" y2="211" stroke="#C9A063" stroke-width="2" /><polygon points="40,210 100,210 92,80 48,80" fill="#E2C48F" stroke="#141922" stroke-width="1.2"/><rect x="130" y="120" width="10" height="90" fill="#DCD6C8" stroke="#141922" stroke-width="1"/><rect x="160" y="120" width="10" height="90" fill="#DCD6C8" stroke="#141922" stroke-width="1"/><rect x="190" y="120" width="10" height="90" fill="#DCD6C8" stroke="#141922" stroke-width="1"/><rect x="220" y="120" width="10" height="90" fill="#DCD6C8" stroke="#141922" stroke-width="1"/><circle cx="236" cy="70" r="12" fill="#F2B84B"/><rect x="270" y="100" width="190" height="10" fill="#C9A063" stroke="#141922" stroke-width="1"/><rect x="330" y="80" width="70" height="20" fill="#DCE8F7" stroke="#141922" stroke-width="1"/><rect x="320" y="70" width="90" height="10" fill="#C9A063" stroke="#141922" stroke-width="1"/><rect x="278" y="110" width="10" height="100" fill="#DCD6C8" stroke="#141922" stroke-width="1"/><rect x="300" y="110" width="10" height="100" fill="#DCD6C8" stroke="#141922" stroke-width="1"/><rect x="322" y="110" width="10" height="100" fill="#DCD6C8" stroke="#141922" stroke-width="1"/><rect x="344" y="80" width="10" height="130" fill="#DCD6C8" stroke="#141922" stroke-width="1"/><rect x="366" y="80" width="10" height="130" fill="#DCD6C8" stroke="#141922" stroke-width="1"/><rect x="388" y="80" width="10" height="130" fill="#DCD6C8" stroke="#141922" stroke-width="1"/><rect x="410" y="110" width="10" height="100" fill="#DCD6C8" stroke="#141922" stroke-width="1"/><rect x="432" y="110" width="10" height="100" fill="#DCD6C8" stroke="#141922" stroke-width="1"/><rect x="454" y="110" width="10" height="100" fill="#DCD6C8" stroke="#141922" stroke-width="1"/><polygon points="345,82 385,82 395,150 335,150" fill="#F2B84B" opacity=".35"/><rect x="480" y="140" width="150" height="70" fill="#8C7A62" stroke="#141922" stroke-width="1.2"/><rect x="590" y="170" width="16" height="30" fill="#F2B84B"/><line x1="40" y1="240" x2="630" y2="240" stroke="#1F5FD1" stroke-width="2" marker-end="url(#ar)"/><text x="335" y="260" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="12" font-weight="400" fill="#1F5FD1" text-anchor="middle" >sumbu lurus: makin ke dalam, lantai makin naik, atap makin rendah, ruang makin gelap</text><text x="70" y="26" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="14" font-weight="700" fill="#141922" text-anchor="middle" >Pilon</text><text x="70" y="42" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle" >gerbang</text><text x="190" y="26" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="14" font-weight="700" fill="#141922" text-anchor="middle" >Halaman</text><text x="190" y="42" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle" >terbuka</text><text x="365" y="26" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="14" font-weight="700" fill="#141922" text-anchor="middle" >Aula hypostyle</text><text x="365" y="42" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle" >hutan kolom</text><text x="555" y="26" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="14" font-weight="700" fill="#141922" text-anchor="middle" >Ruang suci</text><text x="555" y="42" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle" >patung dewa</text><line x1="395" y1="90" x2="470" y2="84" stroke="#4A5261" stroke-width="1" /><circle cx="395" cy="90" r="2.5" fill="#141922"/><text x="474" y="88" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="12.5" font-weight="400" fill="#141922" text-anchor="start" >jendela tinggi (clerestory)</text></svg>
+<figcaption>Potongan memanjang kuil Mesir yang disederhanakan. Jendela tinggi di atas kolom tengah aula hypostyle adalah contoh awal clerestory, teknik yang dipakai lagi oleh basilika Romawi dan katedral Gotik. Ilustrasi Octonaut.</figcaption>
+</figure>
+<p>Contoh terbesar adalah Aula Hypostyle Agung di Kuil Karnak, Luxor, yang dibangun di masa Seti I dan diselesaikan Ramses II (sekitar 1290–1220 SM). Luasnya sekitar 5.000 m² dan berisi 134 kolom dalam 16 baris. Dua belas kolom di jalur tengah lebih tinggi dari yang lain, lebih dari 20 m.</p>
+
+<h2>Kolom bermotif tumbuhan</h2>
+<p>Orang Mesir memakai sistem <strong>tiang dan balok</strong>: balok batu diletakkan di atas kolom. Batu sangat kuat menahan tekan, tapi lemah menahan tarik, sehingga balok batu tidak bisa terlalu panjang. Akibatnya kolom harus dipasang rapat. Hutan kolom di Karnak bukan hanya hiasan, tapi juga konsekuensi dari material.</p>
+<p>Kepala kolomnya meniru tumbuhan di tepi Nil, yaitu papirus, teratai (lotus), dan palem. Batang kolom sering diberi ukiran seperti ikatan tali, mengingatkan pada tiang awal yang dibuat dari ikatan batang papirus.</p>
+<figure>
+<svg viewBox="0 0 680 300" role="img" aria-label="Tiga jenis kepala kolom Mesir: papirus mekar, papirus kuncup atau lotus, dan palem"><rect width="680" height="300" fill="#F7F1E3"/><line x1="20" y1="262" x2="660" y2="262" stroke="#C9A063" stroke-width="2" /><rect x="110" y="128" width="40" height="134" fill="#DCD6C8" stroke="#141922" stroke-width="1.2"/><line x1="110" y1="136" x2="150" y2="136" stroke="#141922" stroke-width="1" /><line x1="110" y1="142" x2="150" y2="142" stroke="#141922" stroke-width="1" /><line x1="110" y1="148" x2="150" y2="148" stroke="#141922" stroke-width="1" /><path d="M110,128 C104,108 86,88 80,70 L180,70 C174,88 156,108 150,128 Z" fill="#E2C48F" stroke="#141922" stroke-width="1.2"/><path d="M118.0,126 Q106.0,100 85.0,72" fill="none" stroke="#C9A063" stroke-width="1.5"/><path d="M124.0,126 Q118.0,100 107.5,72" fill="none" stroke="#C9A063" stroke-width="1.5"/><path d="M130.0,126 Q130.0,100 130.0,72" fill="none" stroke="#C9A063" stroke-width="1.5"/><path d="M136.0,126 Q142.0,100 152.5,72" fill="none" stroke="#C9A063" stroke-width="1.5"/><path d="M142.0,126 Q154.0,100 175.0,72" fill="none" stroke="#C9A063" stroke-width="1.5"/><rect x="106" y="58" width="48" height="12" fill="#DCD6C8" stroke="#141922" stroke-width="1.2"/><rect x="320" y="128" width="40" height="134" fill="#DCD6C8" stroke="#141922" stroke-width="1.2"/><line x1="320" y1="136" x2="360" y2="136" stroke="#141922" stroke-width="1" /><line x1="320" y1="142" x2="360" y2="142" stroke="#141922" stroke-width="1" /><line x1="320" y1="148" x2="360" y2="148" stroke="#141922" stroke-width="1" /><path d="M320,128 C302,108 310,78 340,68 C370,78 378,108 360,128 Z" fill="#C9D9B0" stroke="#141922" stroke-width="1.2"/><path d="M331.6,127 Q320.4,96 335.8,72" fill="none" stroke="#7E9A5A" stroke-width="1.5"/><path d="M340.0,127 Q340.0,96 340.0,72" fill="none" stroke="#7E9A5A" stroke-width="1.5"/><path d="M348.4,127 Q359.6,96 344.2,72" fill="none" stroke="#7E9A5A" stroke-width="1.5"/><rect x="322" y="56" width="36" height="12" fill="#DCD6C8" stroke="#141922" stroke-width="1.2"/><rect x="530" y="128" width="40" height="134" fill="#DCD6C8" stroke="#141922" stroke-width="1.2"/><line x1="530" y1="136" x2="570" y2="136" stroke="#141922" stroke-width="1" /><line x1="530" y1="142" x2="570" y2="142" stroke="#141922" stroke-width="1" /><line x1="530" y1="148" x2="570" y2="148" stroke="#141922" stroke-width="1" /><ellipse cx="529" cy="96" rx="7" ry="32" transform="rotate(-39 529 124)" fill="#A9C38A" stroke="#141922" stroke-width="1"/><ellipse cx="536" cy="96" rx="7" ry="32" transform="rotate(-26 536 124)" fill="#A9C38A" stroke="#141922" stroke-width="1"/><ellipse cx="543" cy="96" rx="7" ry="32" transform="rotate(-13 543 124)" fill="#A9C38A" stroke="#141922" stroke-width="1"/><ellipse cx="550" cy="96" rx="7" ry="32" transform="rotate(0 550 124)" fill="#A9C38A" stroke="#141922" stroke-width="1"/><ellipse cx="557" cy="96" rx="7" ry="32" transform="rotate(13 557 124)" fill="#A9C38A" stroke="#141922" stroke-width="1"/><ellipse cx="564" cy="96" rx="7" ry="32" transform="rotate(26 564 124)" fill="#A9C38A" stroke="#141922" stroke-width="1"/><ellipse cx="571" cy="96" rx="7" ry="32" transform="rotate(39 571 124)" fill="#A9C38A" stroke="#141922" stroke-width="1"/><rect x="528" y="56" width="44" height="10" fill="#DCD6C8" stroke="#141922" stroke-width="1.2"/><text x="130" y="30" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle" >Papirus mekar</text><text x="130" y="286" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle" >kepala melebar seperti lonceng</text><text x="340" y="30" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle" >Papirus kuncup / lotus</text><text x="340" y="286" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle" >kepala membulat seperti kuncup</text><text x="550" y="30" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="16" font-weight="700" fill="#141922" text-anchor="middle" >Palem</text><text x="550" y="286" font-family="IBM Plex Sans,system-ui,sans-serif" font-size="12" font-weight="400" fill="#4A5261" text-anchor="middle" >daun palem diikat di puncak</text></svg>
+<figcaption>Tiga kepala kolom Mesir yang paling umum. Kolom papirus mekar dipakai di jalur tengah Karnak, papirus kuncup di deret sampingnya. Ilustrasi Octonaut.</figcaption>
+</figure>
+
+<h2>Pelajaran untuk perancang hari ini</h2>
+<ul>
+<li><strong>Material menentukan bentang.</strong> Balok batu hanya mampu membentang pendek, jadi ruang Mesir penuh kolom. Saat merancang, pilihan material dan sistem struktur selalu membatasi ukuran ruang.</li>
+<li><strong>Urutan ruang membentuk pengalaman.</strong> Gerbang, halaman, aula, lalu ruang inti adalah urutan yang masih dipakai di masjid, istana, dan gedung pemerintahan.</li>
+<li><strong>Orientasi itu disengaja.</strong> Piramida menghadap mata angin, dan banyak kuil diarahkan ke matahari terbit. Menentukan arah utara dan lintasan matahari tetap menjadi langkah pertama membaca tapak.</li>
+<li><strong>Massa tebal di iklim panas.</strong> Dinding batu dan bata yang tebal menyimpan panas siang dan melepasnya di malam hari, cara yang juga dipakai arsitektur tradisional di daerah gurun.</li>
+</ul>
+
+<section class="yt-videos" aria-label="Video">
+<h2>Tonton ringkasannya</h2>
+<p>Video singkat dari seri Sejarah Arsitektur di kanal YouTube Octonaut, masing-masing sekitar 30 detik.</p>
+<div class="shorts"><figure class="yt-video short"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/lfyCUWTOtqg" title="Sejarah Arsitektur #1 Mesir Kuno: rahasia piramida setinggi 146 meter" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Sejarah Arsitektur #1 Mesir Kuno: rahasia piramida setinggi 146 meter · <a href="https://www.youtube.com/watch?v=lfyCUWTOtqg" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure></div>
+</section>
+
+<section class="quiz" aria-label="Cek pemahaman">
+<h2>Cek pemahaman</h2>
+<p>Jawab dulu dalam hati, lalu buka jawabannya.</p>
+<details><summary>Mengapa yang tersisa dari Mesir Kuno hampir semuanya makam dan kuil?</summary><p>Karena makam dan kuil dibangun dari batu untuk bertahan selamanya, sedangkan rumah dan istana dibuat dari bata lumpur yang mudah lapuk.</p></details>
+<details><summary>Siapa Imhotep dan apa karyanya?</summary><p>Penasihat Firaun Djoser yang merancang Piramida Djoser di Saqqara sekitar 2650 SM, piramida berundak dari enam mastaba batu. Ia sering disebut arsitek pertama yang namanya tercatat.</p></details>
+<details><summary>Mengapa aula hypostyle penuh kolom?</summary><p>Karena atapnya ditopang balok batu yang lemah terhadap tarik sehingga bentangnya pendek. Kolom harus dipasang rapat untuk menopang balok-balok itu.</p></details>
+</section>
+
+<aside class="note">Seri ini mendukung unit <a href="/academy/arsitek/#unit-004">N.71ARS00.004.1 Melakukan Integrasi Pengetahuan Perancangan Arsitektur</a> di SKKNI Arsitektur, yang meminta arsitek mengevaluasi unsur budaya, sejarah, teori, dan seni lalu menyintesisnya dalam rancangan. Topik ini juga diuji di modul 5 "Sejarah, teori, dan seni" pada <a href="/academy/arsitek/#tryout">try out STRA</a>.</aside>
+
+<div class="pn"><span></span><a class="next" href="/belajar/sejarah-arsitektur-yunani-kuno/"><small>Bagian 2 →</small>Yunani Kuno</a></div>
+
+<section class="sources">
+<h2>Sumber</h2>
+<ul><li><a href="https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza" rel="noopener">Great Pyramid of Giza</a>, Wikipedia: tinggi asli, sisi alas, kemiringan, jumlah blok, dan rekor bangunan tertinggi.</li><li><a href="https://en.wikipedia.org/wiki/Pyramid_of_Djoser" rel="noopener">Pyramid of Djoser</a>, Wikipedia: Imhotep, enam undakan, dan tinggi sekitar 62 m.</li><li><a href="https://en.wikipedia.org/wiki/Great_Hypostyle_Hall" rel="noopener">Great Hypostyle Hall</a>, Wikipedia: 134 kolom dalam 16 baris, luas sekitar 5.000 m², masa Seti I dan Ramses II.</li><li><a href="https://www.memphis.edu/hypostyle/tour_hall/great_columns.php" rel="noopener">Karnak Great Hypostyle Hall Project</a>, University of Memphis: kolom papirus mekar di jalur tengah dan jendela tinggi.</li><li><a href="https://en.wikipedia.org/wiki/Ancient_Egyptian_architecture" rel="noopener">Ancient Egyptian architecture</a>, Wikipedia: material, susunan kuil, dan jenis kolom.</li><li>Semua ilustrasi digambar Octonaut untuk menjelaskan konsep. Ukuran diambil dari sumber di atas dan dibulatkan.</li></ul>
+</section>
+<div class="more"><a class="fill" href="/academy/arsitek/">Jalur Arsitek</a><a href="/belajar/">Semua artikel</a><a href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener">Kanal YouTube Octonaut</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="https://litebim.octonaut.id/">LiteBIM</a>
+<a href="https://studio.octonaut.id/">Octopus Studio</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk keputusan perizinan, pakai dokumen resmi daerah Anda.</span></div>
+</footer>
+
+</div>
+</body>
+</html>
