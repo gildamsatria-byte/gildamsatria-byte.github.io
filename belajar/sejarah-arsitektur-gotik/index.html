@@ -15,6 +15,10 @@
     var u;
     try { u = new URL(a.href, location.href); } catch (err) { return; }
     var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (u.hostname === 'octonaut.id' && u.pathname === '/kalkulator/' && a.dataset.cta) {
+      gtag('event', 'klik_cta_kalkulator', { posisi: a.dataset.cta, halaman: location.pathname });
+      return;
+    }
     if (!isApp) return;
     gtag('event', 'klik_aplikasi', {
       app_host: u.hostname + u.pathname,
@@ -25,7 +29,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Arsitektur Gotik: sejarah arsitektur bagian 5 · Octonaut</title>
-<meta name="description" content="Sejarah arsitektur Gotik: Saint-Denis dan Abbé Suger, cara kerja lengkung runcing, kubah rusuk, dan flying buttress, potongan katedral, Notre-Dame Paris, perbandingan tinggi katedral, dan Gereja Katedral Jakarta.">
+<meta name="description" content="Arsitektur Gotik: cara kerja lengkung runcing, kubah rusuk, dan flying buttress, dari Saint-Denis dan Notre-Dame sampai Katedral Jakarta.">
 <link rel="canonical" href="https://octonaut.id/belajar/sejarah-arsitektur-gotik/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -37,7 +41,7 @@
 <meta property="og:site_name" content="Octonaut">
 <meta property="og:url" content="https://octonaut.id/belajar/sejarah-arsitektur-gotik/">
 <meta property="og:title" content="Arsitektur Gotik: sejarah arsitektur bagian 5 · Octonaut">
-<meta property="og:description" content="Sejarah arsitektur Gotik: Saint-Denis dan Abbé Suger, cara kerja lengkung runcing, kubah rusuk, dan flying buttress, potongan katedral, Notre-Dame Paris, perbandingan tinggi katedral, dan Gereja Katedral Jakarta.">
+<meta property="og:description" content="Arsitektur Gotik: cara kerja lengkung runcing, kubah rusuk, dan flying buttress, dari Saint-Denis dan Notre-Dame sampai Katedral Jakarta.">
 <meta property="og:image" content="https://octonaut.id/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -46,7 +50,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="../belajar.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Arsitektur Gotik: lengkung runcing, flying buttress, dan katedral penuh cahaya", "description": "Sejarah arsitektur Gotik: Saint-Denis dan Abbé Suger, cara kerja lengkung runcing, kubah rusuk, dan flying buttress, potongan katedral, Notre-Dame Paris, perbandingan tinggi katedral, dan Gereja Katedral Jakarta.", "inLanguage": "id-ID", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/logo.png"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/sejarah-arsitektur-gotik/", "isPartOf": {"@type": "CreativeWorkSeries", "name": "Seri Sejarah Arsitektur Octonaut"}, "about": ["Sejarah arsitektur", "Gotik"], "educationalAlignment": {"@type": "AlignmentObject", "alignmentType": "teaches", "educationalFramework": "SKKNI Arsitektur (Kepmenaker 120/2026)", "targetName": "N.71ARS00.004.1 Melakukan Integrasi Pengetahuan Perancangan Arsitektur", "targetUrl": "https://octonaut.id/academy/arsitek/#unit-004"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Octonaut Academy", "item": "https://octonaut.id/academy/"}, {"@type": "ListItem", "position": 3, "name": "Jalur Arsitek", "item": "https://octonaut.id/academy/arsitek/"}, {"@type": "ListItem", "position": 4, "name": "Arsitektur Gotik: lengkung runcing, flying buttress, dan katedral penuh cahaya", "item": "https://octonaut.id/belajar/sejarah-arsitektur-gotik/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Arsitektur Gotik: lengkung runcing, flying buttress, dan katedral penuh cahaya", "description": "Sejarah arsitektur Gotik: Saint-Denis dan Abbé Suger, cara kerja lengkung runcing, kubah rusuk, dan flying buttress, potongan katedral, Notre-Dame Paris, perbandingan tinggi katedral, dan Gereja Katedral Jakarta.", "inLanguage": "id-ID", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "author": {"@type": "Person", "@id": "https://octonaut.id/penulis/gildam-satria/#person", "name": "Gildam Satria", "honorificPrefix": "Ar.", "honorificSuffix": "S.T., M.T., IPM, IAI", "jobTitle": "Arsitek", "url": "https://octonaut.id/penulis/gildam-satria/", "sameAs": ["https://www.linkedin.com/in/gildam-satria-751ba28b/"], "worksFor": {"@id": "https://octonaut.id/#org"}}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/logo.png"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/sejarah-arsitektur-gotik/", "isPartOf": {"@type": "CreativeWorkSeries", "name": "Seri Sejarah Arsitektur Octonaut"}, "about": ["Sejarah arsitektur", "Gotik"], "educationalAlignment": {"@type": "AlignmentObject", "alignmentType": "teaches", "educationalFramework": "SKKNI Arsitektur (Kepmenaker 120/2026)", "targetName": "N.71ARS00.004.1 Melakukan Integrasi Pengetahuan Perancangan Arsitektur", "targetUrl": "https://octonaut.id/academy/arsitek/#unit-004"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Octonaut Academy", "item": "https://octonaut.id/academy/"}, {"@type": "ListItem", "position": 3, "name": "Jalur Arsitek", "item": "https://octonaut.id/academy/arsitek/"}, {"@type": "ListItem", "position": 4, "name": "Arsitektur Gotik: lengkung runcing, flying buttress, dan katedral penuh cahaya", "item": "https://octonaut.id/belajar/sejarah-arsitektur-gotik/"}]}]}</script>
 </head>
 <body>
 <div class="wrap">
@@ -65,7 +69,7 @@
 <span class="tag" style="align-self:flex-start;color:var(--accent)">SEJARAH ARSITEKTUR · 5/6</span>
 <h1>Arsitektur Gotik: lengkung runcing, flying buttress, dan katedral penuh cahaya</h1>
 <p class="lede">Katedral Gotik terasa seperti sangkar batu yang dipenuhi cahaya berwarna. Rahasianya bukan satu penemuan, tetapi tiga teknik yang dipakai bersama: lengkung runcing, kubah rusuk, dan flying buttress. Artikel ini menjelaskan cara kerjanya dengan potongan bangunan, lalu menelusuri katedral-katedral yang berlomba makin tinggi.</p>
-<div class="meta"><span>Diperbarui 16 Desember 2026</span><span>Bagian 5 dari 6: Gotik, ±1140–1500</span></div>
+<div class="meta"><span>Ditulis oleh <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> · <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">LinkedIn</a></span><span>Diperbarui 16 Desember 2026</span><span>Bagian 5 dari 6: Gotik, ±1140–1500</span></div>
 </section>
 
 <main class="article">
@@ -123,6 +127,7 @@
 <li><strong>Belajar dari kegagalan.</strong> Runtuhnya Beauvais adalah pengingat bahwa setiap sistem struktur punya batas, dan perhitungan harus mendahului ambisi tinggi.</li>
 </ul>
 
+<aside class="cta-kalk" aria-label="Kalkulator lahan"><p><strong>Merancang rumah atau bangunan kecil?</strong> Cek batas luas bangunan (KDB, KLB, KDH, GSB) dan perkiraan biaya bangun lahan Anda di Kalkulator Octonaut, gratis tanpa login.</p><a href="/kalkulator/" data-cta="bawah">Buka kalkulator →</a></aside>
 <section class="yt-videos" aria-label="Video">
 <h2>Tonton ringkasannya</h2>
 <p>Video singkat dari seri Sejarah Arsitektur di kanal YouTube Octonaut, masing-masing sekitar 30 detik.</p>
@@ -141,6 +146,7 @@
 
 <div class="pn"><a class="prev" href="/belajar/sejarah-arsitektur-bizantium-dan-romanesque/"><small>← Bagian 4</small>Bizantium dan Romanesque</a><a class="next" href="/belajar/sejarah-arsitektur-renaisans-sampai-neoklasik/"><small>Bagian 6 →</small>Renaisans sampai Neoklasik</a></div>
 
+<aside class="author-card" aria-label="Tentang penulis"><b>Tentang penulis.</b> <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> adalah arsitek yang menyusun aplikasi dan materi belajar Octonaut. <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">Profil LinkedIn</a>.</aside>
 <section class="sources">
 <h2>Sumber</h2>
 <ul><li><a href="https://en.wikipedia.org/wiki/Gothic_architecture" rel="noopener">Gothic architecture</a>, Wikipedia: asal-usul di Saint-Denis, Abbé Suger, asal nama, dan tiga teknik utama.</li><li><a href="https://en.wikipedia.org/wiki/Notre-Dame_de_Paris" rel="noopener">Notre-Dame de Paris</a>, Wikipedia: masa pembangunan, flying buttress, jendela mawar, kebakaran 2019, dan pembukaan kembali 2024.</li><li><a href="https://en.wikipedia.org/wiki/Beauvais_Cathedral" rel="noopener">Beauvais Cathedral</a>, Wikipedia: tinggi kor dan keruntuhan 1284.</li><li><a href="https://en.wikipedia.org/wiki/Amiens_Cathedral" rel="noopener">Amiens Cathedral</a>, Wikipedia: tinggi nave.</li><li><a href="https://en.wikipedia.org/wiki/Jakarta_Cathedral" rel="noopener">Jakarta Cathedral</a>, Wikipedia: peresmian 1901, gaya neo-Gotik, Dijkmans dan Hulswit.</li><li>Semua ilustrasi digambar Octonaut untuk menjelaskan konsep. Ukuran diambil dari sumber di atas dan dibulatkan.</li></ul>

@@ -15,6 +15,10 @@
     var u;
     try { u = new URL(a.href, location.href); } catch (err) { return; }
     var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (u.hostname === 'octonaut.id' && u.pathname === '/kalkulator/' && a.dataset.cta) {
+      gtag('event', 'klik_cta_kalkulator', { posisi: a.dataset.cta, halaman: location.pathname });
+      return;
+    }
     if (!isApp) return;
     gtag('event', 'klik_aplikasi', {
       app_host: u.hostname + u.pathname,
@@ -46,7 +50,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="../belajar.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Membaca hasil analisis energi dan radiasi matahari dari model IFC", "description": "Cara memakai file IFC untuk perkiraan konsumsi listrik, beban pendinginan, OTTV, radiasi matahari per fasad, dan skenario hemat energi di tahap pra-desain.", "inLanguage": "id-ID", "datePublished": "2026-10-14", "dateModified": "2026-10-14", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/logo.png"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/analisis-energi-model-ifc/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Octonaut Academy", "item": "https://octonaut.id/academy/"}, {"@type": "ListItem", "position": 3, "name": "Artikel umum", "item": "https://octonaut.id/belajar/"}, {"@type": "ListItem", "position": 4, "name": "Membaca hasil analisis energi dan radiasi matahari dari model IFC", "item": "https://octonaut.id/belajar/analisis-energi-model-ifc/"}]}, {"@type": "VideoObject", "@id": "https://www.youtube.com/watch?v=S9oUagGpzOo", "name": "Analisis OTTV, Lintasan Matahari & Pencahayaan di LiteBIM", "description": "Lihat ringkasan analisis, hitung OTTV sesuai SNI 6389 per orientasi fasad, simulasikan lintasan matahari dan radiasi fasad, serta cek pencahayaan alami tiap ruang.", "thumbnailUrl": ["https://i.ytimg.com/vi/S9oUagGpzOo/hqdefault.jpg"], "uploadDate": "2026-11-28T06:43:21-08:00", "duration": "PT3M", "contentUrl": "https://www.youtube.com/watch?v=S9oUagGpzOo", "embedUrl": "https://www.youtube.com/embed/S9oUagGpzOo", "inLanguage": "id", "publisher": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/", "sameAs": ["https://www.youtube.com/@octonautid"]}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Membaca hasil analisis energi dan radiasi matahari dari model IFC", "description": "Cara memakai file IFC untuk perkiraan konsumsi listrik, beban pendinginan, OTTV, radiasi matahari per fasad, dan skenario hemat energi di tahap pra-desain.", "inLanguage": "id-ID", "datePublished": "2026-10-14", "dateModified": "2026-10-14", "author": {"@type": "Person", "@id": "https://octonaut.id/penulis/gildam-satria/#person", "name": "Gildam Satria", "honorificPrefix": "Ar.", "honorificSuffix": "S.T., M.T., IPM, IAI", "jobTitle": "Arsitek", "url": "https://octonaut.id/penulis/gildam-satria/", "sameAs": ["https://www.linkedin.com/in/gildam-satria-751ba28b/"], "worksFor": {"@id": "https://octonaut.id/#org"}}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/logo.png"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/analisis-energi-model-ifc/"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Octonaut Academy", "item": "https://octonaut.id/academy/"}, {"@type": "ListItem", "position": 3, "name": "Artikel umum", "item": "https://octonaut.id/belajar/"}, {"@type": "ListItem", "position": 4, "name": "Membaca hasil analisis energi dan radiasi matahari dari model IFC", "item": "https://octonaut.id/belajar/analisis-energi-model-ifc/"}]}, {"@type": "VideoObject", "@id": "https://www.youtube.com/watch?v=S9oUagGpzOo", "name": "Analisis OTTV, Lintasan Matahari & Pencahayaan di LiteBIM", "description": "Lihat ringkasan analisis, hitung OTTV sesuai SNI 6389 per orientasi fasad, simulasikan lintasan matahari dan radiasi fasad, serta cek pencahayaan alami tiap ruang.", "thumbnailUrl": ["https://i.ytimg.com/vi/S9oUagGpzOo/hqdefault.jpg"], "uploadDate": "2026-11-28T06:43:21-08:00", "duration": "PT3M", "contentUrl": "https://www.youtube.com/watch?v=S9oUagGpzOo", "embedUrl": "https://www.youtube.com/embed/S9oUagGpzOo", "inLanguage": "id", "publisher": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/", "sameAs": ["https://www.youtube.com/@octonautid"]}}]}</script>
 </head>
 <body>
 <div class="wrap">
@@ -65,7 +69,7 @@
 <span class="tag" style="align-self:flex-start;color:var(--accent)">PANDUAN</span>
 <h1>Membaca hasil analisis energi dan radiasi matahari dari model IFC</h1>
 <p class="lede">Dari file IFC ke perkiraan konsumsi listrik, beban pendinginan, dan fasad yang paling panas, lengkap dengan cara membaca skenario hemat energi di tahap pra-desain.</p>
-<div class="meta"><span>Diperbarui 14 Oktober 2026</span></div>
+<div class="meta"><span>Ditulis oleh <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> · <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">LinkedIn</a></span><span>Diperbarui 14 Oktober 2026</span></div>
 </section>
 
 <main class="article">
@@ -121,12 +125,14 @@
 </ul>
 <div class="note">Mulai dengan satu desain, lalu ubah satu parameter dalam satu waktu, misalnya WWR atau jenis kaca. Dengan begitu pengaruh tiap keputusan terlihat jelas.</div>
 
+<aside class="cta-kalk" aria-label="Kalkulator lahan"><p><strong>Merancang rumah atau bangunan kecil?</strong> Cek batas luas bangunan (KDB, KLB, KDH, GSB) dan perkiraan biaya bangun lahan Anda di Kalkulator Octonaut, gratis tanpa login.</p><a href="/kalkulator/" data-cta="bawah">Buka kalkulator →</a></aside>
 <section class="yt-videos" aria-label="Video tutorial">
 <h2>Video tutorial</h2>
 <figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/S9oUagGpzOo" title="Analisis OTTV, Lintasan Matahari &amp; Pencahayaan di LiteBIM" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Analisis OTTV, Lintasan Matahari &amp; Pencahayaan di LiteBIM · <a href="https://www.youtube.com/watch?v=S9oUagGpzOo" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
 </section>
 
 <aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<aside class="author-card" aria-label="Tentang penulis"><b>Tentang penulis.</b> <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> adalah arsitek yang menyusun aplikasi dan materi belajar Octonaut. <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">Profil LinkedIn</a>.</aside>
 <section class="sources">
 <h2>Sumber</h2>
 <ul>
