@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (u.hostname === 'octonaut.id' && u.pathname === '/kalkulator/' && a.dataset.cta) {
+      gtag('event', 'klik_cta_kalkulator', { posisi: a.dataset.cta, halaman: location.pathname });
+      return;
+    }
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ar. Gildam Satria · Penulis Octonaut Academy</title>
+<meta name="description" content="Profil Ar. Gildam Satria, S.T., M.T., IPM, IAI, arsitek penyusun aplikasi dan materi belajar Octonaut, beserta daftar artikelnya.">
+<link rel="canonical" href="https://octonaut.id/penulis/gildam-satria/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="profile">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/penulis/gildam-satria/">
+<meta property="og:title" content="Ar. Gildam Satria · Penulis Octonaut Academy">
+<meta property="og:description" content="Profil Ar. Gildam Satria, S.T., M.T., IPM, IAI, arsitek penyusun aplikasi dan materi belajar Octonaut, beserta daftar artikelnya.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/belajar/belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "ProfilePage", "@id": "https://octonaut.id/penulis/gildam-satria/", "url": "https://octonaut.id/penulis/gildam-satria/", "name": "Ar. Gildam Satria · Penulis Octonaut", "inLanguage": "id-ID", "dateModified": "2026-12-18", "mainEntity": {"@id": "https://octonaut.id/penulis/gildam-satria/#person"}}, {"@type": "Person", "@id": "https://octonaut.id/penulis/gildam-satria/#person", "name": "Gildam Satria", "honorificPrefix": "Ar.", "honorificSuffix": "S.T., M.T., IPM, IAI", "jobTitle": "Arsitek", "url": "https://octonaut.id/penulis/gildam-satria/", "sameAs": ["https://www.linkedin.com/in/gildam-satria-751ba28b/"], "worksFor": {"@id": "https://octonaut.id/#org"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Octonaut Academy", "item": "https://octonaut.id/academy/"}, {"@type": "ListItem", "position": 3, "name": "Ar. Gildam Satria", "item": "https://octonaut.id/penulis/gildam-satria/"}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/academy/">Octonaut Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/academy/">Octonaut Academy</a></div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">PENULIS</span>
+<h1>Ar. Gildam Satria, S.T., M.T., IPM, IAI</h1>
+<p class="lede">Arsitek yang menyusun aplikasi dan materi belajar Octonaut.</p>
+<div class="meta"><span><a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener me">Profil LinkedIn</a></span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+<p>Gildam Satria menulis dan meninjau artikel di Octonaut Academy, dari aturan bangunan seperti KDB dan PBG sampai BIM dan manajemen proyek konstruksi. Setiap artikel mencantumkan peraturan atau standar yang dirujuk di bagian <em>Sumber</em>, supaya pembaca bisa memeriksanya sendiri.</p>
+<h2>Artikel (54)</h2>
+<ul>
+<li><a href="/belajar/pbg-slf-simbg/">Alur PBG dan SLF lewat SIMBG untuk bangunan kecil</a></li>
+<li><a href="/belajar/apa-itu-bim/">Apa itu BIM dan bedanya dengan gambar CAD</a></li>
+<li><a href="/belajar/apa-itu-manajemen-proyek/">Apa itu manajemen proyek: pengertian menurut PMBOK, ISO 21502, PRINCE2, tujuan, dan kriteria sukses</a></li>
+<li><a href="/belajar/sejarah-arsitektur-bizantium-dan-romanesque/">Arsitektur Bizantium dan Romanesque: kubah Hagia Sophia dan gereja setebal benteng</a></li>
+<li><a href="/belajar/sejarah-arsitektur-gotik/">Arsitektur Gotik: lengkung runcing, flying buttress, dan katedral penuh cahaya</a></li>
+<li><a href="/belajar/sejarah-arsitektur-mesir-kuno/">Arsitektur Mesir Kuno: dari mastaba ke piramida dan kuil berkolom</a></li>
+<li><a href="/belajar/sejarah-arsitektur-renaisans-sampai-neoklasik/">Arsitektur Renaisans, Barok, dan Neoklasik: dari kubah Florence sampai gedung berpilar di Indonesia</a></li>
+<li><a href="/belajar/sejarah-arsitektur-romawi-kuno/">Arsitektur Romawi Kuno: lengkung, beton, dan kubah Pantheon</a></li>
+<li><a href="/belajar/sejarah-arsitektur-yunani-kuno/">Arsitektur Yunani Kuno: tiga orde klasik Doric, Ionic, dan Korintia</a></li>
+<li><a href="/belajar/bep-midp-dan-log-perubahan/">BEP paska penunjukan, MIDP, dan log perubahan BEP</a></li>
+<li><a href="/belajar/bim-dan-gis/">BIM dan GIS: bedanya, sistem koordinat, dan memetakan aset gedung</a></li>
+<li><a href="/belajar/beda-imb-dan-pbg/">Beda IMB dan PBG, plus syarat dan cara mengurus PBG rumah</a></li>
+<li><a href="/belajar/biaya-proyek-estimasi-dan-pengendalian/">Biaya proyek: estimasi, pengendalian dengan earned value, dan evaluasi biaya</a></li>
+<li><a href="/belajar/kdb-klb-kdh-gsb/">Cara menghitung KDB, KLB, KDH, dan GSB: contoh perhitungan lahan 10 × 20 m</a></li>
+<li><a href="/belajar/cara-menghitung-rab-rumah/">Cara menghitung RAB rumah dari model BIM</a></li>
+<li><a href="/belajar/clash-detection-dan-bcf/">Clash detection BIM dan issue BCF: koordinasi model antar disiplin</a></li>
+<li><a href="/belajar/common-data-environment-cde/">Common data environment (CDE): satu sumber informasi proyek</a></li>
+<li><a href="/belajar/contoh-rab-rumah-2-lantai/">Contoh RAB rumah 2 lantai 8 × 12 m, dari volume sampai rekap</a></li>
+<li><a href="/belajar/digital-twin-gedung/">Digital twin untuk gedung: apa gunanya setelah bangunan jadi</a></li>
+<li><a href="/belajar/glosarium-bim-perizinan/">Glosarium istilah BIM dan perizinan bangunan</a></li>
+<li><a href="/belajar/harga-bangun-rumah-per-m2/">Harga bangun rumah per m² 2026: kisaran, cara menghitung, dan yang belum termasuk</a></li>
+<li><a href="/belajar/information-requirements-bim/">Information requirements BIM: dari kebutuhan organisasi sampai EIR proyek</a></li>
+<li><a href="/belajar/integrasi-proyek/">Integrasi proyek: rencana terpadu, siklus kendali, pengendalian perubahan, dan penutupan proyek</a></li>
+<li><a href="/belajar/jadwal-4d-dan-last-planner/">Jadwal 4D BIM dan Last Planner: dari time schedule MS Project ke model</a></li>
+<li><a href="/belajar/jadwal-proyek-dan-jalur-kritis/">Jadwal proyek dan jalur kritis (CPM): merencanakan, memantau, dan mengendalikan jadwal</a></li>
+<li><a href="/belajar/kebijakan-dan-pedoman-bim-organisasi/">Kebijakan BIM dan pedoman pelaksanaan untuk organisasi</a></li>
+<li><a href="/belajar/kepemimpinan-proyek/">Kepemimpinan proyek: strategi, komunikasi tim, evaluasi kinerja, konflik, dan keputusan</a></li>
+<li><a href="/belajar/keselamatan-konstruksi-smkk/">Keselamatan konstruksi di tempat kerja: SMKK, identifikasi bahaya, dan hierarki pengendalian</a></li>
+<li><a href="/belajar/keuangan-proyek-dan-arus-kas/">Keuangan proyek: arus kas, termin, uang muka, retensi, jaminan, dan evaluasi kinerja keuangan</a></li>
+<li><a href="/belajar/kurva-s-dan-progres-proyek/">Kurva S proyek: pengertian, cara membuat, dan contoh perhitungan</a></li>
+<li><a href="/belajar/level-of-information-need/">Level of information need: menentukan informasi secukupnya per tahap</a></li>
+<li><a href="/belajar/manajemen-kontrak-konstruksi/">Manajemen kontrak konstruksi: rencana, administrasi, perubahan, klaim, dan serah terima</a></li>
+<li><a href="/belajar/manajemen-lingkungan-proyek/">Manajemen lingkungan proyek: dokumen lingkungan, RKPPL, dampak di lokasi, dan limbah konstruksi</a></li>
+<li><a href="/belajar/analisis-energi-model-ifc/">Membaca hasil analisis energi dan radiasi matahari dari model IFC</a></li>
+<li><a href="/belajar/kontur-dan-cut-fill/">Membaca kontur dan menghitung galian-timbunan untuk tapak kecil</a></li>
+<li><a href="/belajar/mengenal-pmbok/">Mengenal PMBOK Guide: edisi 6, 7, dan 8, prinsip, domain, dan kaitannya dengan SKKNI</a></li>
+<li><a href="/belajar/format-ifc/">Mengenal format IFC dan cara memindahkan model antar-aplikasi</a></li>
+<li><a href="/belajar/bep-pra-kontrak-dan-tabel-kepatuhan-eir/">Menyusun BEP pra kontrak dan tabel kepatuhan EIR saat tender</a></li>
+<li><a href="/belajar/tim-bim-peran-dan-raci/">Menyusun tim BIM proyek: peran, matriks RACI, dan dokumentasi</a></li>
+<li><a href="/belajar/tata-letak-proyek-dan-gudang/">Merencanakan tata letak lokasi proyek dan stok material gudang</a></li>
+<li><a href="/belajar/mutu-proyek-konstruksi/">Mutu proyek konstruksi: rencana mutu, inspeksi dan pengujian, NCR, dan evaluasi</a></li>
+<li><a href="/belajar/pemangku-kepentingan-proyek/">Pemangku kepentingan proyek: identifikasi, matriks kekuasaan–kepentingan, rencana keterlibatan, dan komunikasi</a></li>
+<li><a href="/belajar/pengadaan-proyek-konstruksi/">Pengadaan proyek konstruksi: strategi, pemilihan penyedia, evaluasi penawaran, dan dokumen kontrak</a></li>
+<li><a href="/belajar/penjaminan-mutu-informasi-bim/">Penjaminan mutu informasi BIM: dari cek model sampai audit organisasi</a></li>
+<li><a href="/belajar/peraturan-manajemen-proyek-konstruksi/">Peraturan perundang-undangan dalam manajemen proyek konstruksi: inventarisasi dan penerapannya</a></li>
+<li><a href="/belajar/standar-dan-rujukan-bim/">Peta standar dan rujukan BIM, dan cara memakainya untuk mencari solusi</a></li>
+<li><a href="/belajar/pra-desain-tapak-dan-program-ruang/">Pra-desain: membaca tapak dan menyusun program ruang sebelum menggambar</a></li>
+<li><a href="/belajar/register-risiko-bim/">Register risiko BIM untuk organisasi dan proyek</a></li>
+<li><a href="/belajar/risiko-dan-peluang-proyek/">Risiko dan peluang proyek: identifikasi, analisis, matriks risiko, dan rencana tindakan</a></li>
+<li><a href="/belajar/ruang-lingkup-proyek-dan-wbs/">Ruang lingkup proyek dan WBS: persyaratan, definisi, verifikasi, dan kendali perubahan</a></li>
+<li><a href="/belajar/seri-iso-21500-manajemen-proyek/">Seri ISO 21500 untuk manajemen proyek: ISO 21500, ISO 21502, dan standar pendukungnya</a></li>
+<li><a href="/belajar/sumber-daya-proyek/">Sumber daya proyek: merencanakan tenaga, alat, dan material, perataan sumber daya, dan pemantauan</a></li>
+<li><a href="/belajar/mulai-litebim/">Urutan kerja membuat model rumah dua lantai di LiteBIM</a></li>
+<li><a href="/belajar/bangunan-usaha-kecil/">Yang dicek sebelum mendesain ruko, kantor kecil, showroom, dan restoran</a></li>
+</ul>
+<div class="more"><a class="fill" href="/academy/">Octonaut Academy</a><a href="/kalkulator/">Kalkulator lahan</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="https://litebim.octonaut.id/">LiteBIM</a>
+<a href="https://studio.octonaut.id/">Octopus Studio</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk keputusan perizinan, pakai dokumen resmi daerah Anda.</span></div>
+</footer>
+
+</div>
+</body>
+</html>

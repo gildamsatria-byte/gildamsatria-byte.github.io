@@ -143,3 +143,5 @@ footer .fine{border-top:1px solid var(--dark-rule);padding-top:20px;display:flex
 .pn a:hover{background:#fff;color:var(--accent)}
 @media (max-width:760px){.prose .series ol{grid-template-columns:repeat(2,minmax(0,1fr))}.fact{grid-template-columns:minmax(0,1fr)}.shorts{grid-template-columns:repeat(2,minmax(0,1fr))}.pn a{font-size:19px}}
 .quiz>*+*,.yt-videos>p+.shorts{margin-top:12px}.quiz>h2+p{margin-top:8px}
+.cta-kalk{margin:28px 0;padding:18px 20px;border:1.5px solid var(--accent);border-left-width:6px;background:var(--soft);display:flex;flex-wrap:wrap;align-items:center;gap:14px 20px}.cta-kalk p{margin:0;flex:1 1 300px;font-size:16px;line-height:1.55;color:#123B8C}.cta-kalk a{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;background:var(--accent);color:#F5F8FC;font-weight:600;font-size:15.5px;text-decoration:none}.cta-kalk a:hover{background:var(--accent-d);color:#fff}
+.author-card{margin:40px 0 0;padding:18px 20px;border:1px solid var(--rule2);background:var(--paper);font-size:15.5px;line-height:1.6;color:var(--muted)}.author-card b{color:var(--ink)}

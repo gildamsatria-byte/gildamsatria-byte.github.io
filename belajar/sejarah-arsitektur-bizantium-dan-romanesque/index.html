@@ -15,6 +15,10 @@
     var u;
     try { u = new URL(a.href, location.href); } catch (err) { return; }
     var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (u.hostname === 'octonaut.id' && u.pathname === '/kalkulator/' && a.dataset.cta) {
+      gtag('event', 'klik_cta_kalkulator', { posisi: a.dataset.cta, halaman: location.pathname });
+      return;
+    }
     if (!isApp) return;
     gtag('event', 'klik_aplikasi', {
       app_host: u.hostname + u.pathname,
@@ -24,8 +28,8 @@
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bizantium dan Romanesque: sejarah arsitektur bagian 4 · Octonaut</title>
-<meta name="description" content="Sejarah arsitektur Bizantium dan Romanesque: pendentif dan kubah Hagia Sophia, mosaik emas, denah salib Latin, ciri gereja Romanesque, Katedral dan Menara Pisa, serta pelajaran fondasi dan struktur.">
+<title>Bizantium dan Romanesque: sejarah arsitektur bag. 4</title>
+<meta name="description" content="Arsitektur Bizantium dan Romanesque: pendentif dan kubah Hagia Sophia, mosaik emas, denah salib Latin, sampai Katedral dan Menara Pisa.">
 <link rel="canonical" href="https://octonaut.id/belajar/sejarah-arsitektur-bizantium-dan-romanesque/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -36,8 +40,8 @@
 <meta property="og:locale" content="id_ID">
 <meta property="og:site_name" content="Octonaut">
 <meta property="og:url" content="https://octonaut.id/belajar/sejarah-arsitektur-bizantium-dan-romanesque/">
-<meta property="og:title" content="Bizantium dan Romanesque: sejarah arsitektur bagian 4 · Octonaut">
-<meta property="og:description" content="Sejarah arsitektur Bizantium dan Romanesque: pendentif dan kubah Hagia Sophia, mosaik emas, denah salib Latin, ciri gereja Romanesque, Katedral dan Menara Pisa, serta pelajaran fondasi dan struktur.">
+<meta property="og:title" content="Bizantium dan Romanesque: sejarah arsitektur bag. 4">
+<meta property="og:description" content="Arsitektur Bizantium dan Romanesque: pendentif dan kubah Hagia Sophia, mosaik emas, denah salib Latin, sampai Katedral dan Menara Pisa.">
 <meta property="og:image" content="https://octonaut.id/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -46,7 +50,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="../belajar.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Arsitektur Bizantium dan Romanesque: kubah Hagia Sophia dan gereja setebal benteng", "description": "Sejarah arsitektur Bizantium dan Romanesque: pendentif dan kubah Hagia Sophia, mosaik emas, denah salib Latin, ciri gereja Romanesque, Katedral dan Menara Pisa, serta pelajaran fondasi dan struktur.", "inLanguage": "id-ID", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/logo.png"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/sejarah-arsitektur-bizantium-dan-romanesque/", "isPartOf": {"@type": "CreativeWorkSeries", "name": "Seri Sejarah Arsitektur Octonaut"}, "about": ["Sejarah arsitektur", "Bizantium dan Romanesque"], "educationalAlignment": {"@type": "AlignmentObject", "alignmentType": "teaches", "educationalFramework": "SKKNI Arsitektur (Kepmenaker 120/2026)", "targetName": "N.71ARS00.004.1 Melakukan Integrasi Pengetahuan Perancangan Arsitektur", "targetUrl": "https://octonaut.id/academy/arsitek/#unit-004"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Octonaut Academy", "item": "https://octonaut.id/academy/"}, {"@type": "ListItem", "position": 3, "name": "Jalur Arsitek", "item": "https://octonaut.id/academy/arsitek/"}, {"@type": "ListItem", "position": 4, "name": "Arsitektur Bizantium dan Romanesque: kubah Hagia Sophia dan gereja setebal benteng", "item": "https://octonaut.id/belajar/sejarah-arsitektur-bizantium-dan-romanesque/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Arsitektur Bizantium dan Romanesque: kubah Hagia Sophia dan gereja setebal benteng", "description": "Sejarah arsitektur Bizantium dan Romanesque: pendentif dan kubah Hagia Sophia, mosaik emas, denah salib Latin, ciri gereja Romanesque, Katedral dan Menara Pisa, serta pelajaran fondasi dan struktur.", "inLanguage": "id-ID", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "author": {"@type": "Person", "@id": "https://octonaut.id/penulis/gildam-satria/#person", "name": "Gildam Satria", "honorificPrefix": "Ar.", "honorificSuffix": "S.T., M.T., IPM, IAI", "jobTitle": "Arsitek", "url": "https://octonaut.id/penulis/gildam-satria/", "sameAs": ["https://www.linkedin.com/in/gildam-satria-751ba28b/"], "worksFor": {"@id": "https://octonaut.id/#org"}}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/logo.png"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/sejarah-arsitektur-bizantium-dan-romanesque/", "isPartOf": {"@type": "CreativeWorkSeries", "name": "Seri Sejarah Arsitektur Octonaut"}, "about": ["Sejarah arsitektur", "Bizantium dan Romanesque"], "educationalAlignment": {"@type": "AlignmentObject", "alignmentType": "teaches", "educationalFramework": "SKKNI Arsitektur (Kepmenaker 120/2026)", "targetName": "N.71ARS00.004.1 Melakukan Integrasi Pengetahuan Perancangan Arsitektur", "targetUrl": "https://octonaut.id/academy/arsitek/#unit-004"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Octonaut Academy", "item": "https://octonaut.id/academy/"}, {"@type": "ListItem", "position": 3, "name": "Jalur Arsitek", "item": "https://octonaut.id/academy/arsitek/"}, {"@type": "ListItem", "position": 4, "name": "Arsitektur Bizantium dan Romanesque: kubah Hagia Sophia dan gereja setebal benteng", "item": "https://octonaut.id/belajar/sejarah-arsitektur-bizantium-dan-romanesque/"}]}]}</script>
 </head>
 <body>
 <div class="wrap">
@@ -65,7 +69,7 @@
 <span class="tag" style="align-self:flex-start;color:var(--accent)">SEJARAH ARSITEKTUR · 4/6</span>
 <h1>Arsitektur Bizantium dan Romanesque: kubah Hagia Sophia dan gereja setebal benteng</h1>
 <p class="lede">Setelah Kekaisaran Romawi terbelah, arsitekturnya berkembang ke dua arah. Di timur, Bizantium memasang kubah raksasa di atas ruang persegi dan membanjirinya dengan cahaya. Di barat, gereja Romanesque memakai lengkung bundar dan dinding setebal benteng. Artikel ini membahas keduanya.</p>
-<div class="meta"><span>Diperbarui 16 Desember 2026</span><span>Bagian 4 dari 6: Bizantium dan Romanesque, 330–1453 · ±1000–1150</span></div>
+<div class="meta"><span>Ditulis oleh <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> · <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">LinkedIn</a></span><span>Diperbarui 16 Desember 2026</span><span>Bagian 4 dari 6: Bizantium dan Romanesque, 330–1453 · ±1000–1150</span></div>
 </section>
 
 <main class="article">
@@ -132,6 +136,7 @@
 <li><strong>Tanah adalah bagian dari rancangan.</strong> Kasus Pisa menunjukkan pentingnya penyelidikan tanah dan fondasi yang sesuai sebelum membangun, bukan sesudahnya.</li>
 </ul>
 
+<aside class="cta-kalk" aria-label="Kalkulator lahan"><p><strong>Merancang rumah atau bangunan kecil?</strong> Cek batas luas bangunan (KDB, KLB, KDH, GSB) dan perkiraan biaya bangun lahan Anda di Kalkulator Octonaut, gratis tanpa login.</p><a href="/kalkulator/" data-cta="bawah">Buka kalkulator →</a></aside>
 <section class="yt-videos" aria-label="Video">
 <h2>Tonton ringkasannya</h2>
 <p>2 video singkat dari seri Sejarah Arsitektur di kanal YouTube Octonaut, masing-masing sekitar 30 detik.</p>
@@ -150,6 +155,7 @@
 
 <div class="pn"><a class="prev" href="/belajar/sejarah-arsitektur-romawi-kuno/"><small>← Bagian 3</small>Romawi Kuno</a><a class="next" href="/belajar/sejarah-arsitektur-gotik/"><small>Bagian 5 →</small>Gotik</a></div>
 
+<aside class="author-card" aria-label="Tentang penulis"><b>Tentang penulis.</b> <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> adalah arsitek yang menyusun aplikasi dan materi belajar Octonaut. <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">Profil LinkedIn</a>.</aside>
 <section class="sources">
 <h2>Sumber</h2>
 <ul><li><a href="https://en.wikipedia.org/wiki/Hagia_Sophia" rel="noopener">Hagia Sophia</a>, Wikipedia: masa pembangunan, arsitek, ukuran kubah, keruntuhan 558, dan perubahan fungsi.</li><li><a href="https://www.pbs.org/wgbh/buildingbig/wonder/structure/hagia_sophia.html" rel="noopener">Hagia Sophia</a>, PBS Building Big: diameter kubah dan 40 jendela di kakinya.</li><li><a href="https://www.worldhistory.org/Hagia_Sophia/" rel="noopener">Hagia Sophia</a>, World History Encyclopedia: tinggi kubah sekitar 55 m dan Isidorus Muda.</li><li><a href="https://en.wikipedia.org/wiki/Pendentive" rel="noopener">Pendentive</a>, Wikipedia: pengertian dan sejarah pendentif.</li><li><a href="https://en.wikipedia.org/wiki/Romanesque_architecture" rel="noopener">Romanesque architecture</a>, Wikipedia: ciri, asal nama, dan Katedral Durham.</li><li><a href="https://en.wikipedia.org/wiki/Pisa_Cathedral" rel="noopener">Pisa Cathedral</a>, Wikipedia: Buscheto dan Rainaldo.</li><li><a href="https://en.wikipedia.org/wiki/Leaning_Tower_of_Pisa" rel="noopener">Leaning Tower of Pisa</a>, Wikipedia: masa pembangunan, penyebab miring, dan perbaikan 1993–2001.</li><li>Semua ilustrasi digambar Octonaut untuk menjelaskan konsep. Ukuran diambil dari sumber di atas dan dibulatkan.</li></ul>

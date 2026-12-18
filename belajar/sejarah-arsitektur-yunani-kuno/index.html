@@ -15,6 +15,10 @@
     var u;
     try { u = new URL(a.href, location.href); } catch (err) { return; }
     var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (u.hostname === 'octonaut.id' && u.pathname === '/kalkulator/' && a.dataset.cta) {
+      gtag('event', 'klik_cta_kalkulator', { posisi: a.dataset.cta, halaman: location.pathname });
+      return;
+    }
     if (!isApp) return;
     gtag('event', 'klik_aplikasi', {
       app_host: u.hostname + u.pathname,
@@ -24,8 +28,8 @@
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Arsitektur Yunani Kuno: sejarah arsitektur bagian 2 · Octonaut</title>
-<meta name="description" content="Sejarah arsitektur Yunani Kuno: bagian-bagian orde klasik, ciri Doric, Ionic, dan Korintia dengan tabel perbandingan, Parthenon dan koreksi optisnya, Erechtheion, serta kaitannya dengan rancangan modern.">
+<title>Arsitektur Yunani Kuno: sejarah arsitektur bagian 2</title>
+<meta name="description" content="Arsitektur Yunani Kuno: bagian orde klasik, perbandingan Doric, Ionic, dan Korintia, Parthenon dan koreksi optisnya, serta Erechtheion.">
 <link rel="canonical" href="https://octonaut.id/belajar/sejarah-arsitektur-yunani-kuno/">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -36,8 +40,8 @@
 <meta property="og:locale" content="id_ID">
 <meta property="og:site_name" content="Octonaut">
 <meta property="og:url" content="https://octonaut.id/belajar/sejarah-arsitektur-yunani-kuno/">
-<meta property="og:title" content="Arsitektur Yunani Kuno: sejarah arsitektur bagian 2 · Octonaut">
-<meta property="og:description" content="Sejarah arsitektur Yunani Kuno: bagian-bagian orde klasik, ciri Doric, Ionic, dan Korintia dengan tabel perbandingan, Parthenon dan koreksi optisnya, Erechtheion, serta kaitannya dengan rancangan modern.">
+<meta property="og:title" content="Arsitektur Yunani Kuno: sejarah arsitektur bagian 2">
+<meta property="og:description" content="Arsitektur Yunani Kuno: bagian orde klasik, perbandingan Doric, Ionic, dan Korintia, Parthenon dan koreksi optisnya, serta Erechtheion.">
 <meta property="og:image" content="https://octonaut.id/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -46,7 +50,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="../belajar.css">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Arsitektur Yunani Kuno: tiga orde klasik Doric, Ionic, dan Korintia", "description": "Sejarah arsitektur Yunani Kuno: bagian-bagian orde klasik, ciri Doric, Ionic, dan Korintia dengan tabel perbandingan, Parthenon dan koreksi optisnya, Erechtheion, serta kaitannya dengan rancangan modern.", "inLanguage": "id-ID", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "author": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/"}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/logo.png"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/sejarah-arsitektur-yunani-kuno/", "isPartOf": {"@type": "CreativeWorkSeries", "name": "Seri Sejarah Arsitektur Octonaut"}, "about": ["Sejarah arsitektur", "Yunani Kuno"], "educationalAlignment": {"@type": "AlignmentObject", "alignmentType": "teaches", "educationalFramework": "SKKNI Arsitektur (Kepmenaker 120/2026)", "targetName": "N.71ARS00.004.1 Melakukan Integrasi Pengetahuan Perancangan Arsitektur", "targetUrl": "https://octonaut.id/academy/arsitek/#unit-004"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Octonaut Academy", "item": "https://octonaut.id/academy/"}, {"@type": "ListItem", "position": 3, "name": "Jalur Arsitek", "item": "https://octonaut.id/academy/arsitek/"}, {"@type": "ListItem", "position": 4, "name": "Arsitektur Yunani Kuno: tiga orde klasik Doric, Ionic, dan Korintia", "item": "https://octonaut.id/belajar/sejarah-arsitektur-yunani-kuno/"}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Arsitektur Yunani Kuno: tiga orde klasik Doric, Ionic, dan Korintia", "description": "Sejarah arsitektur Yunani Kuno: bagian-bagian orde klasik, ciri Doric, Ionic, dan Korintia dengan tabel perbandingan, Parthenon dan koreksi optisnya, Erechtheion, serta kaitannya dengan rancangan modern.", "inLanguage": "id-ID", "datePublished": "2026-12-16", "dateModified": "2026-12-16", "author": {"@type": "Person", "@id": "https://octonaut.id/penulis/gildam-satria/#person", "name": "Gildam Satria", "honorificPrefix": "Ar.", "honorificSuffix": "S.T., M.T., IPM, IAI", "jobTitle": "Arsitek", "url": "https://octonaut.id/penulis/gildam-satria/", "sameAs": ["https://www.linkedin.com/in/gildam-satria-751ba28b/"], "worksFor": {"@id": "https://octonaut.id/#org"}}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/logo.png"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/sejarah-arsitektur-yunani-kuno/", "isPartOf": {"@type": "CreativeWorkSeries", "name": "Seri Sejarah Arsitektur Octonaut"}, "about": ["Sejarah arsitektur", "Yunani Kuno"], "educationalAlignment": {"@type": "AlignmentObject", "alignmentType": "teaches", "educationalFramework": "SKKNI Arsitektur (Kepmenaker 120/2026)", "targetName": "N.71ARS00.004.1 Melakukan Integrasi Pengetahuan Perancangan Arsitektur", "targetUrl": "https://octonaut.id/academy/arsitek/#unit-004"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Octonaut Academy", "item": "https://octonaut.id/academy/"}, {"@type": "ListItem", "position": 3, "name": "Jalur Arsitek", "item": "https://octonaut.id/academy/arsitek/"}, {"@type": "ListItem", "position": 4, "name": "Arsitektur Yunani Kuno: tiga orde klasik Doric, Ionic, dan Korintia", "item": "https://octonaut.id/belajar/sejarah-arsitektur-yunani-kuno/"}]}]}</script>
 </head>
 <body>
 <div class="wrap">
@@ -65,7 +69,7 @@
 <span class="tag" style="align-self:flex-start;color:var(--accent)">SEJARAH ARSITEKTUR · 2/6</span>
 <h1>Arsitektur Yunani Kuno: tiga orde klasik Doric, Ionic, dan Korintia</h1>
 <p class="lede">Kuil Yunani tampak sederhana: deretan kolom yang menopang atap berbentuk segitiga. Di baliknya ada sistem proporsi yang sangat teliti, disebut orde. Artikel ini menjelaskan bagian-bagian orde, ciri tiga orde Yunani, dan trik optis Parthenon yang membuatnya tampak lurus sempurna.</p>
-<div class="meta"><span>Diperbarui 16 Desember 2026</span><span>Bagian 2 dari 6: Yunani Kuno, ±700–146 SM</span></div>
+<div class="meta"><span>Ditulis oleh <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> · <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">LinkedIn</a></span><span>Diperbarui 16 Desember 2026</span><span>Bagian 2 dari 6: Yunani Kuno, ±700–146 SM</span></div>
 </section>
 
 <main class="article">
@@ -139,6 +143,7 @@
 <li><strong>Kenali orde di sekitar Anda.</strong> Kolom bank, gedung pengadilan, dan istana di banyak kota memakai salah satu dari tiga orde ini. Kita akan menemuinya lagi di artikel neoklasik.</li>
 </ul>
 
+<aside class="cta-kalk" aria-label="Kalkulator lahan"><p><strong>Merancang rumah atau bangunan kecil?</strong> Cek batas luas bangunan (KDB, KLB, KDH, GSB) dan perkiraan biaya bangun lahan Anda di Kalkulator Octonaut, gratis tanpa login.</p><a href="/kalkulator/" data-cta="bawah">Buka kalkulator →</a></aside>
 <section class="yt-videos" aria-label="Video">
 <h2>Tonton ringkasannya</h2>
 <p>3 video singkat dari seri Sejarah Arsitektur di kanal YouTube Octonaut, masing-masing sekitar 30 detik.</p>
@@ -157,6 +162,7 @@
 
 <div class="pn"><a class="prev" href="/belajar/sejarah-arsitektur-mesir-kuno/"><small>← Bagian 1</small>Mesir Kuno</a><a class="next" href="/belajar/sejarah-arsitektur-romawi-kuno/"><small>Bagian 3 →</small>Romawi Kuno</a></div>
 
+<aside class="author-card" aria-label="Tentang penulis"><b>Tentang penulis.</b> <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> adalah arsitek yang menyusun aplikasi dan materi belajar Octonaut. <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">Profil LinkedIn</a>.</aside>
 <section class="sources">
 <h2>Sumber</h2>
 <ul><li><a href="https://en.wikipedia.org/wiki/Classical_order" rel="noopener">Classical order</a>, Wikipedia: bagian-bagian orde dan perbandingan Doric, Ionic, dan Korintia.</li><li><a href="https://en.wikipedia.org/wiki/Parthenon" rel="noopener">Parthenon</a>, Wikipedia: masa pembangunan, arsitek, ukuran, 8 × 17 kolom, dan koreksi optis.</li><li><a href="https://en.wikipedia.org/wiki/Erechtheion" rel="noopener">Erechtheion</a>, Wikipedia: masa pembangunan, Mnesikles, dan serambi karyatid.</li><li><a href="https://en.wikipedia.org/wiki/Corinthian_order" rel="noopener">Corinthian order</a>, Wikipedia: legenda Kallimakhos menurut Vitruvius, Bassae, dan Monumen Lysikrates.</li><li><a href="https://en.wikipedia.org/wiki/Ancient_Greek_architecture" rel="noopener">Ancient Greek architecture</a>, Wikipedia: fungsi kuil, peralihan dari kayu ke batu, dan asal triglif.</li><li>Semua ilustrasi digambar Octonaut untuk menjelaskan konsep. Ukuran diambil dari sumber di atas dan dibulatkan.</li></ul>
