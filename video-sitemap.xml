@@ -36,6 +36,17 @@
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
+<url>
+    <loc>https://octonaut.id/belajar/cara-menghitung-rab-rumah/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/27R6GgvU3EU/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Hitung Kuantitas dari Model BIM untuk RAB | Seri BIM Manager #08</video:title>
+      <video:description>Hitung Kuantitas dari Model BIM untuk RAB | Seri BIM Manager #08</video:description>
+      <video:player_loc>https://www.youtube.com/embed/27R6GgvU3EU</video:player_loc>
+      <video:publication_date>2026-12-19T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
   <url>
     <loc>https://octonaut.id/belajar/kdb-klb-kdh-gsb/</loc>
     <video:video>
@@ -192,6 +203,17 @@
       <video:player_loc>https://www.youtube.com/embed/FgJdR4q61o0</video:player_loc>
       <video:duration>180</video:duration>
       <video:publication_date>2026-12-02T20:59:25-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+<url>
+    <loc>https://octonaut.id/belajar/digital-twin-gedung/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/AT8lsylzEuk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Serah Terima AIM ISO 19650-3: Model As-Built jadi Data Aset | Seri BIM Manager #06</video:title>
+      <video:description>Serah Terima AIM ISO 19650-3: Model As-Built jadi Data Aset | Seri BIM Manager #06</video:description>
+      <video:player_loc>https://www.youtube.com/embed/AT8lsylzEuk</video:player_loc>
+      <video:publication_date>2026-12-19T00:00:00+07:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -387,6 +409,17 @@
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
+<url>
+    <loc>https://octonaut.id/belajar/jadwal-4d-dan-last-planner/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/qJg_DqLbLho/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Simulasi Jadwal 4D dari Model BIM &amp; Kode WBS | Seri BIM Manager #07</video:title>
+      <video:description>Simulasi Jadwal 4D dari Model BIM &amp; Kode WBS | Seri BIM Manager #07</video:description>
+      <video:player_loc>https://www.youtube.com/embed/qJg_DqLbLho</video:player_loc>
+      <video:publication_date>2026-12-19T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
   <url>
     <loc>https://octonaut.id/belajar/apa-itu-manajemen-proyek/</loc>
     <video:video>
@@ -492,6 +525,17 @@
       <video:player_loc>https://www.youtube.com/embed/GFWdWHJK7_I</video:player_loc>
       <video:duration>120</video:duration>
       <video:publication_date>2026-12-03T08:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+<url>
+    <loc>https://octonaut.id/belajar/kdb-klb-kdh-gsb/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/QInTTsnABso/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Solusi Desain Berbasis Rujukan: KDB, KLB &amp; Biaya Bangun | Seri BIM Manager #11</video:title>
+      <video:description>Solusi Desain Berbasis Rujukan: KDB, KLB &amp; Biaya Bangun | Seri BIM Manager #11</video:description>
+      <video:player_loc>https://www.youtube.com/embed/QInTTsnABso</video:player_loc>
+      <video:publication_date>2026-12-19T00:00:00+07:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -838,6 +882,17 @@
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
+<url>
+    <loc>https://octonaut.id/belajar/common-data-environment-cde/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/9B9ZV0YRvGA/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Rencana &amp; Penjaminan Mutu Informasi BIM menurut ISO 19650 | Seri BIM Manager #09a</video:title>
+      <video:description>Rencana &amp; Penjaminan Mutu Informasi BIM menurut ISO 19650 | Seri BIM Manager #09a</video:description>
+      <video:player_loc>https://www.youtube.com/embed/9B9ZV0YRvGA</video:player_loc>
+      <video:publication_date>2026-12-20T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
   <url>
     <loc>https://octonaut.id/belajar/information-requirements-bim/</loc>
     <video:video>
@@ -857,6 +912,17 @@
       <video:description>Data AIM ISO 19650-3 &amp; Register Aset dari Model IFC | Tutorial Kembar #6.1</video:description>
       <video:player_loc>https://www.youtube.com/embed/FgJdR4q61o0</video:player_loc>
       <video:publication_date>2026-12-12T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+<url>
+    <loc>https://octonaut.id/belajar/information-requirements-bim/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/AT8lsylzEuk/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Serah Terima AIM ISO 19650-3: Model As-Built jadi Data Aset | Seri BIM Manager #06</video:title>
+      <video:description>Serah Terima AIM ISO 19650-3: Model As-Built jadi Data Aset | Seri BIM Manager #06</video:description>
+      <video:player_loc>https://www.youtube.com/embed/AT8lsylzEuk</video:player_loc>
+      <video:publication_date>2026-12-19T00:00:00+07:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -926,6 +992,28 @@
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
+<url>
+    <loc>https://octonaut.id/belajar/penjaminan-mutu-informasi-bim/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/rfRwo9ZoCB0/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Rencana Produksi &amp; Mutu Informasi Model BIM | Seri BIM Manager #09</video:title>
+      <video:description>Rencana Produksi &amp; Mutu Informasi Model BIM | Seri BIM Manager #09</video:description>
+      <video:player_loc>https://www.youtube.com/embed/rfRwo9ZoCB0</video:player_loc>
+      <video:publication_date>2026-12-19T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+<url>
+    <loc>https://octonaut.id/belajar/penjaminan-mutu-informasi-bim/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/9B9ZV0YRvGA/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Rencana &amp; Penjaminan Mutu Informasi BIM menurut ISO 19650 | Seri BIM Manager #09a</video:title>
+      <video:description>Rencana &amp; Penjaminan Mutu Informasi BIM menurut ISO 19650 | Seri BIM Manager #09a</video:description>
+      <video:player_loc>https://www.youtube.com/embed/9B9ZV0YRvGA</video:player_loc>
+      <video:publication_date>2026-12-20T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
   <url>
     <loc>https://octonaut.id/belajar/register-risiko-bim/</loc>
     <video:video>
@@ -971,6 +1059,17 @@
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
+<url>
+    <loc>https://octonaut.id/belajar/standar-dan-rujukan-bim/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/QInTTsnABso/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Solusi Desain Berbasis Rujukan: KDB, KLB &amp; Biaya Bangun | Seri BIM Manager #11</video:title>
+      <video:description>Solusi Desain Berbasis Rujukan: KDB, KLB &amp; Biaya Bangun | Seri BIM Manager #11</video:description>
+      <video:player_loc>https://www.youtube.com/embed/QInTTsnABso</video:player_loc>
+      <video:publication_date>2026-12-19T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
   <url>
     <loc>https://octonaut.id/belajar/tim-bim-peran-dan-raci/</loc>
     <video:video>
@@ -1004,6 +1103,39 @@
       <video:player_loc>https://www.youtube.com/embed/UHH_unYkcM4</video:player_loc>
       <video:duration>180</video:duration>
       <video:publication_date>2026-12-01T21:41:35-08:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+<url>
+    <loc>https://octonaut.id/belajar/tim-bim-peran-dan-raci/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/wv01Iy8qVZ4/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Task Team BIM: Atur Tim Kerja, Peran &amp; Hak Akses | Seri BIM Manager #10</video:title>
+      <video:description>Task Team BIM: Atur Tim Kerja, Peran &amp; Hak Akses | Seri BIM Manager #10</video:description>
+      <video:player_loc>https://www.youtube.com/embed/wv01Iy8qVZ4</video:player_loc>
+      <video:publication_date>2026-12-19T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+<url>
+    <loc>https://octonaut.id/belajar/clash-detection-dan-bcf/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ktC1KXjdWnM/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Federasi Model BIM &amp; Clash Detection ISO 19650 | Seri BIM Manager #05</video:title>
+      <video:description>Federasi Model BIM &amp; Clash Detection ISO 19650 | Seri BIM Manager #05</video:description>
+      <video:player_loc>https://www.youtube.com/embed/ktC1KXjdWnM</video:player_loc>
+      <video:publication_date>2026-12-19T00:00:00+07:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+<url>
+    <loc>https://octonaut.id/belajar/level-of-information-need/</loc>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/9B9ZV0YRvGA/hqdefault.jpg</video:thumbnail_loc>
+      <video:title>Rencana &amp; Penjaminan Mutu Informasi BIM menurut ISO 19650 | Seri BIM Manager #09a</video:title>
+      <video:description>Rencana &amp; Penjaminan Mutu Informasi BIM menurut ISO 19650 | Seri BIM Manager #09a</video:description>
+      <video:player_loc>https://www.youtube.com/embed/9B9ZV0YRvGA</video:player_loc>
+      <video:publication_date>2026-12-20T00:00:00+07:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
