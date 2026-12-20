@@ -6,7 +6,7 @@ Octonaut dirancang untuk bangunan skala kecil (rumah tinggal, ruko, kantor kecil
 
 ## Aplikasi
 
-- [LiteBIM](https://litebim.octonaut.id/): Alat pemodelan BIM ringan di browser: denah 2D dan tampilan 3D bertingkat, analisis indikatif, peta eksisting, RAB otomatis dari model, dan lembar gambar siap cetak.
+- [LiteBIM](https://litebim.octonaut.id/): Alat pemodelan BIM ringan di browser: denah 2D dan model 3D bertingkat dengan render realtime, scan atau foto denah jadi model 3D, atap otomatis, AR/VR, analisis indikatif, peta eksisting, RAB otomatis dari model, dan lembar gambar siap cetak.
 - [Civil](https://civil.octonaut.id/): Perencanaan tapak dan pekerjaan sipil dari data survei: kontur, grading, jalan, drainase, sampai RAB dan laporan.
 - [Octopus Studio](https://studio.octonaut.id/): Ruang kerja arsitek untuk pra-desain, pemodelan, RAB, dan gambar kerja sederhana.
 - [Analisa](https://analisis.octonaut.id/): Analisis pra-desain bangunan dari model IFC: energi dan biaya listrik, kebakaran dan evakuasi, aspek arsitek, serta struktur dan gempa.
