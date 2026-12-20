@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (u.hostname === 'octonaut.id' && u.pathname === '/kalkulator/' && a.dataset.cta) {
+      gtag('event', 'klik_cta_kalkulator', { posisi: a.dataset.cta, halaman: location.pathname });
+      return;
+    }
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ISO 19650-3: informasi aset di tahap operasi · Octonaut</title>
+<meta name="description" content="Panduan ISO 19650-3 untuk tahap operasi gedung: trigger event, penunjukan selama operasi, penerimaan data pemeliharaan, dan siklus pengelolaan AIM.">
+<link rel="canonical" href="https://octonaut.id/belajar/iso-19650-3-tahap-operasional-aset/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/iso-19650-3-tahap-operasional-aset/">
+<meta property="og:title" content="ISO 19650-3: informasi aset di tahap operasi · Octonaut">
+<meta property="og:description" content="Panduan ISO 19650-3 untuk tahap operasi gedung: trigger event, penunjukan selama operasi, penerimaan data pemeliharaan, dan siklus pengelolaan AIM.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "ISO 19650-3: mengelola informasi aset selama gedung beroperasi", "description": "Panduan ISO 19650-3 untuk tahap operasi gedung: trigger event, penunjukan selama operasi, penerimaan data pemeliharaan, dan siklus pengelolaan AIM.", "inLanguage": "id-ID", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "author": {"@type": "Person", "@id": "https://octonaut.id/penulis/gildam-satria/#person", "name": "Gildam Satria", "honorificPrefix": "Ar.", "honorificSuffix": "S.T., M.T., IPM, IAI", "jobTitle": "Arsitek", "url": "https://octonaut.id/penulis/gildam-satria/", "sameAs": ["https://www.linkedin.com/in/gildam-satria-751ba28b/"], "worksFor": {"@id": "https://octonaut.id/#org"}}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/logo.png"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/iso-19650-3-tahap-operasional-aset/", "about": [{"@type": "Thing", "name": "ISO 19650-3"}, {"@type": "Thing", "name": "Asset Information Model (AIM)"}, {"@type": "Thing", "name": "Manajemen fasilitas"}], "isPartOf": {"@id": "https://octonaut.id/#website"}, "video": [{"@type": "VideoObject", "name": "Serah Terima AIM ISO 19650-3: Model As-Built jadi Data Aset | Seri BIM Manager #06", "embedUrl": "https://www.youtube.com/embed/AT8lsylzEuk", "url": "https://www.youtube.com/watch?v=AT8lsylzEuk", "thumbnailUrl": "https://i.ytimg.com/vi/AT8lsylzEuk/hqdefault.jpg", "description": "Serah Terima AIM ISO 19650-3: Model As-Built jadi Data Aset | Seri BIM Manager #06", "uploadDate": "2026-12-19"}, {"@type": "VideoObject", "name": "Data AIM ISO 19650-3 & Register Aset dari Model IFC | Tutorial Kembar #6.1", "embedUrl": "https://www.youtube.com/embed/FgJdR4q61o0", "url": "https://www.youtube.com/watch?v=FgJdR4q61o0", "thumbnailUrl": "https://i.ytimg.com/vi/FgJdR4q61o0/hqdefault.jpg", "description": "Data AIM ISO 19650-3 & Register Aset dari Model IFC | Tutorial Kembar #6.1", "uploadDate": "2026-12-12"}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Octonaut Academy", "item": "https://octonaut.id/academy/"}, {"@type": "ListItem", "position": 3, "name": "Artikel umum", "item": "https://octonaut.id/belajar/"}, {"@type": "ListItem", "position": 4, "name": "ISO 19650-3 tahap operasi aset", "item": "https://octonaut.id/belajar/iso-19650-3-tahap-operasional-aset/"}]}, {"@type": "FAQPage", "@id": "https://octonaut.id/belajar/iso-19650-3-tahap-operasional-aset/#faq", "mainEntity": [{"@type": "Question", "name": "Apa itu ISO 19650-3?", "acceptedAnswer": {"@type": "Answer", "text": "ISO 19650-3:2020 adalah bagian ketiga seri ISO 19650 yang mengatur manajemen informasi selama aset beroperasi. Isinya proses bagi pemilik atau pengelola aset untuk menetapkan kebutuhan informasi, menunjuk penyedia, menerima informasi dari pekerjaan pemeliharaan, dan memperbarui model informasi aset (AIM)."}}, {"@type": "Question", "name": "Apa itu trigger event dalam ISO 19650-3?", "acceptedAnswer": {"@type": "Answer", "text": "Trigger event adalah kejadian selama operasi yang membuat informasi aset perlu dibuat atau diubah. Contohnya perawatan tahunan, perbaikan rutin, kerusakan alat mendadak, banjir, keputusan renovasi, atau pembelian gedung dari pemilik lama."}}, {"@type": "Question", "name": "Apa beda ISO 19650-2 dan ISO 19650-3?", "acceptedAnswer": {"@type": "Answer", "text": "ISO 19650-2 mengatur tahap penyerahan atau proyek, dengan PIM sebagai model informasinya. ISO 19650-3 mengatur tahap operasi, dengan AIM sebagai model informasinya. Keduanya bersambung saat serah terima, ketika informasi dari PIM dipindahkan ke AIM."}}, {"@type": "Question", "name": "Apakah tim pemeliharaan internal juga mengikuti ISO 19650-3?", "acceptedAnswer": {"@type": "Answer", "text": "Ya. Jika pekerjaan dikerjakan tim sendiri, misalnya departemen pemeliharaan, tim itu tetap berperan sebagai pihak yang ditunjuk dan menyerahkan informasinya melalui proses yang sama."}}, {"@type": "Question", "name": "Apakah ISO 19650-3 wajib dipakai di Indonesia?", "acceptedAnswer": {"@type": "Answer", "text": "ISO 19650 adalah standar sukarela. Standar ini berlaku di sebuah gedung jika dirujuk dalam kontrak atau kebijakan pemilik aset. Prosesnya tetap berguna sebagai kerangka kerja meski tidak diwajibkan."}}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/academy/" aria-current="page">Octonaut Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/academy/">Octonaut Academy</a> / <a href="/belajar/">Artikel umum</a></div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">PANDUAN</span>
+<h1>ISO 19650-3: mengelola informasi aset selama gedung beroperasi</h1>
+<p class="lede">Serah terima bukan akhir dari BIM. Gedung dipakai puluhan tahun, dan setiap servis, perbaikan, atau penggantian alat mengubah data asetnya. ISO 19650-3 mengatur bagaimana perubahan itu dicatat supaya model informasi aset (AIM) tetap bisa dipercaya.</p>
+<div class="meta"><span>Ditulis oleh <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> · <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">LinkedIn</a></span><span>Diperbarui 20 Desember 2026</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+
+<div class="note"><strong>Ringkasnya:</strong> ISO 19650-3 dipakai pemilik atau pengelola aset selama gedung beroperasi. Pihak penunjuk menyiapkan dasar sekali (kebutuhan informasi, daftar aset, daftar trigger event, CDE, dan AIM awal). Setelah itu, setiap trigger event menjalankan siklus yang sama: tunjuk penyedia, kerjakan, cek mutu, terima, lalu gabungkan hasilnya ke AIM.</div>
+
+<p><strong>ISO 19650-3:2020</strong> adalah bagian ketiga seri ISO 19650, berjudul <i>Operational phase of the assets</i>. Bagian 1 berisi konsep, bagian 2 mengatur tahap penyerahan (proyek), dan bagian 3 mengatur tahap ketika aset sudah dipakai sesuai fungsinya. Hierarki kebutuhan informasinya sama dengan yang dibahas di <a href="/belajar/information-requirements-bim/">artikel information requirements</a>, tetapi fokusnya bergeser dari PIM ke AIM.</p>
+<p>Pihak penunjuk di tahap ini bisa pemilik gedung, operator yang memegang konsesi jangka panjang, atau perusahaan pengelola aset yang ditunjuk pemilik. Penyedianya adalah kontraktor pemeliharaan, vendor peralatan, atau konsultan. Tim internal, misalnya departemen pemeliharaan sendiri, tetap mengikuti proses yang sama sebagai pihak yang ditunjuk.</p>
+
+<h2>Siklus informasi di tahap operasi</h2>
+<figure>
+<svg viewBox="0 0 680 400" role="img" aria-label="Siklus informasi ISO 19650-3: trigger event memicu penunjukan, mobilisasi, produksi dan cek mutu, lalu penerimaan oleh pihak penunjuk. Informasi yang diterima digabung ke AIM. AIM menerima data dari proyek ISO 19650-2 saat serah terima dan terhubung ke sistem perusahaan seperti CAFM dan ERP."><rect x="0" y="0" width="680" height="400" fill="#FBFBFA"/><defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker><marker id="ahg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#157A56"/></marker></defs><rect x="10" y="40" width="120" height="62" rx="3" fill="#F7E6C2" stroke="#B7791F" stroke-width="1.5"/><text x="70.0" y="69.0" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle">Trigger event</text><text x="70.0" y="88.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">5.1.5 · 5.5.4</text><rect x="145" y="40" width="120" height="62" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="205.0" y="69.0" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle">Penunjukan</text><text x="205.0" y="88.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">5.2 – 5.4</text><rect x="280" y="40" width="120" height="62" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="340.0" y="69.0" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle">Mobilisasi</text><text x="340.0" y="88.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">5.5</text><rect x="415" y="40" width="120" height="62" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="475.0" y="69.0" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle">Produksi</text><text x="475.0" y="88.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">5.6 · cek mutu</text><rect x="550" y="40" width="120" height="62" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="610.0" y="69.0" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="17" font-weight="700" fill="#141922" text-anchor="middle">Penerimaan</text><text x="610.0" y="88.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">5.7</text><line x1="130" y1="71" x2="144" y2="71" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><line x1="265" y1="71" x2="279" y2="71" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><line x1="400" y1="71" x2="414" y2="71" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><line x1="535" y1="71" x2="549" y2="71" stroke="#141922" stroke-width="1.6" marker-end="url(#ah)"/><rect x="14" y="240" width="150" height="66" rx="3" fill="#E8EEF9" stroke="#1F5FD1" stroke-width="1.5"/><text x="89.0" y="271.0" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="middle">Proyek</text><text x="89.0" y="290.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">ISO 19650-2 · PIM</text><rect x="255" y="230" width="170" height="86" rx="3" fill="#157A56" stroke="#157A56" stroke-width="1.5"/><text x="340.0" y="271.0" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="26" font-weight="700" fill="#fff" text-anchor="middle">AIM</text><text x="340.0" y="290.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11.5" font-weight="400" fill="#fff" text-anchor="middle">model informasi aset</text><rect x="516" y="240" width="150" height="66" rx="3" fill="#EEF0F3" stroke="#4A5261" stroke-width="1.5"/><text x="591.0" y="271.0" font-family="Barlow Condensed, Arial Narrow, sans-serif" font-size="18" font-weight="700" fill="#141922" text-anchor="middle">Sistem lain</text><text x="591.0" y="290.0" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">CAFM · ERP · 5.1.10</text><path d="M610 102 C610 180 520 200 427 250" fill="none" stroke="#157A56" stroke-width="1.8" marker-end="url(#ahg)"/><text x="560" y="178" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11.5" font-weight="400" fill="#157A56" text-anchor="middle">agregasi 5.8</text><path d="M300 228 C200 200 70 170 70 106" fill="none" stroke="#141922" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ah)"/><text x="40" y="200" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11.5" font-weight="400" fill="#141922" text-anchor="start">AIM jadi acuan</text><line x1="166" y1="262" x2="252" y2="262" stroke="#157A56" stroke-width="1.8" marker-end="url(#ahg)"/><line x1="252" y1="288" x2="168" y2="288" stroke="#141922" stroke-width="1.4" stroke-dasharray="5 4" marker-end="url(#ah)"/><text x="209" y="254" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11.5" font-weight="400" fill="#157A56" text-anchor="middle">serah terima</text><text x="209" y="304" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">data awal</text><line x1="428" y1="273" x2="512" y2="273" stroke="#4A5261" stroke-width="1.4" stroke-dasharray="5 4" marker-start="url(#ah)" marker-end="url(#ah)"/><text x="470" y="265" font-family="IBM Plex Mono, ui-monospace, monospace" font-size="11.5" font-weight="400" fill="#4A5261" text-anchor="middle">sinkron</text><text x="340" y="360" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="13" font-weight="400" fill="#4A5261" text-anchor="middle">Siklus atas berulang setiap kali ada trigger event, selama aset masih dipakai.</text><text x="340" y="380" font-family="IBM Plex Sans, system-ui, sans-serif" font-size="13" font-weight="400" fill="#4A5261" text-anchor="middle">Persiapan 5.1 dibuat sekali, lalu ditinjau ulang berkala.</text></svg>
+<figcaption>Alur proses klausul 5 ISO 19650-3:2020. Nomor di setiap kotak adalah nomor klausul. Gambar dibuat ulang dengan penyederhanaan, bukan salinan diagram standar.</figcaption>
+</figure>
+<p>Prosesnya mirip ISO 19650-2: ada undangan, tanggapan, penunjukan, mobilisasi, produksi, dan penerimaan. Bedanya ada di dua ujung. Di awal ada <strong>trigger event</strong> yang memicu pekerjaan, dan di akhir ada <strong>agregasi</strong>, yaitu menggabungkan informasi yang sudah diterima ke AIM.</p>
+
+<h2>Hubungan ISO 19650-3 dengan ISO 19650-2</h2>
+<div class="tw"><table><thead><tr><th>Hal</th><th>ISO 19650-2 (penyerahan)</th><th>ISO 19650-3 (operasi)</th></tr></thead><tbody><tr><td>Kapan berlaku</td><td>Selama proyek: desain sampai konstruksi</td><td>Selama aset dipakai, sampai dibongkar</td></tr><tr><td>Pemicu</td><td>Keputusan memulai proyek</td><td>Trigger event: servis terjadwal, kerusakan, kajian aset, dan lainnya</td></tr><tr><td>Model informasi</td><td>PIM (project information model)</td><td>AIM (asset information model)</td></tr><tr><td>Pihak penunjuk</td><td>Pemberi tugas proyek</td><td>Pemilik, operator, atau pengelola aset</td></tr><tr><td>Pola kerja</td><td>Satu rangkaian dari tender sampai serah terima</td><td>Rangkaian kecil yang berulang, sering lewat kontrak jangka panjang</td></tr><tr><td>Hasil akhir</td><td>Informasi diserahkan ke AIM</td><td>Informasi diterima lalu digabung ke AIM</td></tr></tbody></table></div>
+<p>Kedua bagian bersambung di dua titik. Di akhir proyek, informasi yang diminta AIR dipindahkan dari PIM ke AIM saat serah terima. Langkah ini dipraktikkan di video Seri BIM Manager #06 di bawah. Di awal proyek baru, misalnya renovasi, AIM menjadi sumber informasi awal untuk tim proyek. Klausul 4.2 ISO 19650-3 membahas hubungan ini. Jika pekerjaan di tahap operasi berkembang menjadi proyek, ISO 19650-2 dipakai bersama ISO 19650-3, sedangkan skala dan kerumitan pekerjaan menentukan proses mana yang dijalankan.</p>
+
+<h2>Trigger event: pemicu pengelolaan informasi</h2>
+<p>Trigger event adalah kejadian selama aset beroperasi yang membuat informasi aset perlu dibuat, diubah, atau diperiksa. ISO 19650-3 membaginya menurut bisa atau tidaknya kejadian itu diperkirakan, karena hal itu menentukan kapan penyedia bisa ditunjuk.</p>
+<div class="tw"><table><thead><tr><th>Jenis</th><th>Contoh</th><th>Kapan penyedia ditunjuk</th></tr></thead><tbody><tr><td>Terjadwal</td><td>Perawatan tahunan, kajian aset strategis, perbaikan rutin lewat kontrak panggil (call-off)</td><td>Jauh sebelum kejadian, misalnya lewat kontrak pemeliharaan tahunan</td></tr><tr><td>Keputusan membuat proyek</td><td>Renovasi lantai, perluasan, penggantian sistem besar</td><td>Tergantung skala: proyek besar memakai ISO 19650-2, pekerjaan kecil cukup ISO 19650-3</td></tr><tr><td>Jarang dan tak terduga</td><td>Peralatan rusak mendadak, kecelakaan, banjir besar</td><td>Setelah kejadian, karena tidak layak menyiapkan penunjukan tetap untuk semuanya</td></tr><tr><td>Perpindahan kepemilikan</td><td>Gedung dibeli dari pemilik lama</td><td>Informasi dipertukarkan sebagai bagian dari transaksi</td></tr></tbody></table></div>
+<p>Di klausul 5.1.5, pihak penunjuk mendaftar trigger event yang bisa diperkirakan untuk setiap kelompok aset, beserta informasi yang harus diperbarui setiap kali kejadian itu terjadi. Di klausul 5.5.4, tim yang ditunjuk menjaga sumber dayanya tetap siap sampai kejadian itu datang, misalnya teknisi siaga dan akses CDE yang sudah aktif.</p>
+<div class="note">Mulailah dari daftar pendek. Untuk satu gedung kantor, lima sampai sepuluh trigger event yang paling sering terjadi biasanya sudah mencakup sebagian besar perubahan data aset.</div>
+
+<h2>Menyiapkan dasar: penilaian dan kebutuhan (5.1)</h2>
+<p>Sebelum pekerjaan pertama ditunjuk, pihak penunjuk menyiapkan fondasi pengelolaan informasi. Langkah ini dikerjakan sekali di awal, lalu ditinjau ulang ketika kebutuhan organisasi berubah.</p>
+<div class="tw"><table><thead><tr><th>Klausul</th><th>Yang disiapkan pihak penunjuk</th><th>Contoh di gedung kantor</th></tr></thead><tbody><tr><td>5.1.1</td><td>Orang yang menjalankan fungsi manajemen informasi</td><td>Manajer informasi aset di tim facility management</td></tr><tr><td>5.1.2 – 5.1.4</td><td>OIR, daftar aset yang informasinya dikelola, dan AIR</td><td>Hanya aset yang dirawat atau bernilai: pompa, AC, lift, genset, panel</td></tr><tr><td>5.1.5</td><td>Daftar trigger event yang bisa diperkirakan</td><td>Servis bulanan AC, uji genset, penggantian lampu, kerusakan pompa</td></tr><tr><td>5.1.6 – 5.1.7</td><td>Standar informasi aset, metode, dan prosedur produksinya</td><td>Kode aset, penamaan, format IFC atau tabel COBie, foto wajib</td></tr><tr><td>5.1.8</td><td>Informasi rujukan dan sumber daya bersama</td><td>Register aset, denah ruang, template laporan servis</td></tr><tr><td>5.1.9 – 5.1.10</td><td>CDE untuk informasi aset dan tautan ke sistem perusahaan</td><td>CDE terhubung ke aplikasi CAFM/CMMS dan sistem keuangan</td></tr><tr><td>5.1.11 – 5.1.12</td><td>AIM awal dan proses untuk memeliharanya</td><td>AIM dari serah terima, atau hasil survei untuk gedung lama</td></tr><tr><td>5.1.13</td><td>Protokol informasi aset</td><td>Klausul kontrak soal hak pakai informasi, kerahasiaan, dan kewajiban penyedia</td></tr></tbody></table></div>
+<p>Klausul 5.1.10 sering terlewat. AIM jarang berdiri sendiri, karena data aset juga dipakai di aplikasi pemeliharaan, sistem keuangan, atau sistem pengadaan. Tautan antar sistem menentukan data mana yang menjadi sumber utama, supaya tidak ada dua versi data aset yang saling bertentangan. Ruang data bersamanya dijelaskan di artikel <a href="/belajar/common-data-environment-cde/">common data environment</a>.</p>
+
+<h2>Penunjukan selama operasi (5.2 sampai 5.5)</h2>
+<ol class="steps">
+<li><b>Tentukan jenis kegiatan (5.2.1)</b>Putuskan siapa yang menghasilkan informasi untuk trigger event itu, misalnya tim internal, kontrak pemeliharaan jangka panjang, atau penyedia yang ditunjuk setelah kejadian.</li>
+<li><b>Susun EIR dan paket undangan (5.2.2 – 5.2.5)</b>Tulis informasi yang diminta, sertakan rujukan seperti register aset dan template laporan, dan tetapkan kriteria penilaian tanggapan.</li>
+<li><b>Tanggapan penyedia (5.3)</b>Penyedia menunjuk penanggung jawab informasi, menyusun BEP pra penunjukan, menilai kemampuan dan kapasitas tim, rencana mobilisasi, dan register risiko. Bentuknya sama dengan <a href="/belajar/bep-pra-kontrak-dan-tabel-kepatuhan-eir/">BEP pra kontrak di tahap tender</a>.</li>
+<li><b>Penunjukan (5.4)</b>BEP dikonfirmasi, matriks tanggung jawab rinci dibuat, EIR diturunkan ke anggota tim, lalu TIDP dan MIDP disusun. Cara menyusunnya dibahas di <a href="/belajar/bep-midp-dan-log-perubahan/">BEP paska penunjukan dan MIDP</a>.</li>
+<li><b>Mobilisasi (5.5)</b>Siapkan orang, perangkat, dan akses CDE, uji metode produksi informasi, lalu jaga kesiapan sampai trigger event terjadi.</li>
+</ol>
+<p>Dalam praktik, kontrak pemeliharaan tahunan menjalankan langkah-langkah ini sekali di awal kontrak. Setelah itu, setiap kejadian servis atau perbaikan hanya mengulang bagian produksi, penerimaan, dan agregasi. Untuk kejadian mendadak seperti banjir, penunjukan dilakukan setelah kejadian, jadi EIR dan template yang sudah siap sejak awal akan sangat mempercepat pekerjaan.</p>
+
+<h2>Menerima informasi dari pekerjaan pemeliharaan (5.6 dan 5.7)</h2>
+<p>Penyedia menghasilkan informasi di CDE (5.6.2), memeriksa mutunya (5.6.3), mereviu dan menyetujuinya untuk dibagikan (5.6.4), mereviu model informasinya (5.6.5), lalu mengotorisasi penyerahannya ke pihak penunjuk (5.6.6). Urutannya sama dengan gerbang status di artikel <a href="/belajar/penjaminan-mutu-informasi-bim/">penjaminan mutu informasi BIM</a>.</p>
+<p>Pihak penunjuk kemudian menerima kiriman itu (5.7.1), lalu mereviu dan memutuskan menerima atau menolaknya (5.7.2). Untuk satu pekerjaan penggantian alat, paket informasinya kira-kira seperti ini:</p>
+<div class="tw"><table><thead><tr><th>Informasi</th><th>Contoh isi</th><th>Diperiksa terhadap</th></tr></thead><tbody><tr><td>Identitas aset</td><td>Kode aset lama dan baru, lokasi (lantai, ruang)</td><td>Register aset di AIM</td></tr><tr><td>Data teknis</td><td>Pabrikan, tipe, nomor seri, kapasitas</td><td>Atribut wajib di AIR atau EIR</td></tr><tr><td>Tanggal dan garansi</td><td>Tanggal pasang, masa garansi, umur layan</td><td>Format tanggal dan satuan di standar informasi</td></tr><tr><td>Dokumen pendukung</td><td>Berita acara uji, foto sebelum dan sesudah, manual</td><td>Daftar dokumen wajib di EIR</td></tr><tr><td>Jadwal perawatan</td><td>Interval servis dari pabrikan</td><td>Rencana perawatan yang berlaku</td></tr></tbody></table></div>
+<p>Jika ada yang tidak sesuai, misalnya kode aset tidak cocok dengan register atau nomor seri kosong, paket dikembalikan dengan catatan yang jelas. Menerima data yang belum lengkap memang lebih cepat, tetapi kekurangannya akan pindah ke AIM dan sulit dilacak kemudian.</p>
+<p>Atribut apa yang wajib diserahkan sebaiknya ditetapkan secukupnya. Pendekatannya dijelaskan di <a href="/belajar/level-of-information-need/">level of information need</a>.</p>
+
+<h2>Agregasi ke AIM dan pemeliharaan AIM (5.8)</h2>
+<p>Informasi yang sudah diterima digabung ke AIM (5.8.1). Data aset yang diganti tidak dihapus begitu saja. Simpan sebagai riwayat, supaya pengelola masih bisa melihat kapan alat lama dipasang dan mengapa diganti. Setelah itu perubahan disinkronkan ke sistem perusahaan yang terhubung.</p>
+<p>AIM juga ditinjau berkala dan terus dipelihara (5.8.2). Bandingkan isinya dengan AIR, catat atribut yang sering kosong atau tidak pernah dipakai, lalu perbaiki AIR, daftar trigger event, atau template laporan. Dengan begitu siklusnya ikut membaik dari waktu ke waktu.</p>
+<div class="note warn">AIM yang tidak diperbarui lebih berbahaya daripada tidak ada AIM, karena orang tetap memakainya dan mengambil keputusan dari data yang sudah usang.</div>
+<p>Kalau AIM sudah terhubung dengan pembacaan sensor dan catatan inspeksi, hasilnya mendekati <a href="/belajar/digital-twin-gedung/">digital twin gedung</a>.</p>
+
+<h2>Contoh alur: pompa air bersih rusak di gedung kantor 5 lantai</h2>
+<ol class="steps">
+<li><b>Trigger event</b>Pompa transfer air bersih di ruang pompa basement berhenti bekerja. Kerusakan alat sudah masuk daftar trigger event di 5.1.5.</li>
+<li><b>Penunjukan</b>Pekerjaan diberikan ke kontraktor pemeliharaan MEP yang sudah memegang kontrak tahunan, jadi tidak ada tender baru.</li>
+<li><b>Produksi</b>Teknisi mengganti pompa, lalu mengisi template laporan di CDE: kode aset, pabrikan, tipe, nomor seri, kapasitas, tanggal pasang, garansi, dan foto.</li>
+<li><b>Cek mutu dan otorisasi</b>Koordinator kontraktor memeriksa kelengkapan isian terhadap EIR sebelum mengirimkannya.</li>
+<li><b>Penerimaan</b>Manajer informasi aset mencocokkan kode aset dengan register. Nomor seri ternyata kosong, jadi paket dikembalikan dan diterima setelah dilengkapi.</li>
+<li><b>Agregasi</b>Data pompa baru masuk AIM, data pompa lama disimpan sebagai riwayat, dan jadwal servis di aplikasi pemeliharaan diperbarui.</li>
+</ol>
+
+<h2>Kesalahan yang sering terjadi</h2>
+<ul>
+<li><strong>AIM berhenti di hari serah terima.</strong> Data as-built diserahkan rapi, tetapi tidak ada proses untuk memperbaruinya, sehingga setahun kemudian isinya sudah tidak sesuai.</li>
+<li><strong>Kontrak pemeliharaan tanpa EIR.</strong> Kontraktor hanya diwajibkan bekerja, bukan menyerahkan informasi, sehingga data aset baru tidak pernah masuk.</li>
+<li><strong>Semua aset diperlakukan sama.</strong> Meminta data lengkap untuk setiap stop kontak membuat AIR berat dan jarang dipenuhi. Pilih aset yang memang dirawat atau bernilai.</li>
+<li><strong>Dua sumber data.</strong> Register di aplikasi pemeliharaan dan AIM diperbarui terpisah, lalu saling bertentangan.</li>
+</ul>
+
+<div class="note">Penjelasan di artikel ini ditulis dengan kata sendiri. Nomor dan judul klausul mengikuti daftar isi ISO 19650-3:2020. Untuk penerapan di kontrak, baca teks standarnya secara utuh.</div>
+
+<div class="note">Di <a href="/bim-academy/">Jalur BIM Octonaut Academy</a>, artikel ini menjadi materi unit SKKNI BIM <a href="/bim-academy/#unit-001">menentukan information requirements BIM organisasi</a> (M.71BIM02.001.01), bagian dari <a href="/bim-academy/#jalur-manajer-madya">jalur manajer BIM madya</a>.</div>
+
+<h2>Pertanyaan yang sering muncul</h2>
+<h3>Apa itu ISO 19650-3?</h3>
+<p>ISO 19650-3:2020 adalah bagian ketiga seri ISO 19650 yang mengatur manajemen informasi selama aset beroperasi. Isinya proses bagi pemilik atau pengelola aset untuk menetapkan kebutuhan informasi, menunjuk penyedia, menerima informasi dari pekerjaan pemeliharaan, dan memperbarui model informasi aset (AIM).</p>
+<h3>Apa itu trigger event dalam ISO 19650-3?</h3>
+<p>Trigger event adalah kejadian selama operasi yang membuat informasi aset perlu dibuat atau diubah. Contohnya perawatan tahunan, perbaikan rutin, kerusakan alat mendadak, banjir, keputusan renovasi, atau pembelian gedung dari pemilik lama.</p>
+<h3>Apa beda ISO 19650-2 dan ISO 19650-3?</h3>
+<p>ISO 19650-2 mengatur tahap penyerahan atau proyek, dengan PIM sebagai model informasinya. ISO 19650-3 mengatur tahap operasi, dengan AIM sebagai model informasinya. Keduanya bersambung saat serah terima, ketika informasi dari PIM dipindahkan ke AIM.</p>
+<h3>Apakah tim pemeliharaan internal juga mengikuti ISO 19650-3?</h3>
+<p>Ya. Jika pekerjaan dikerjakan tim sendiri, misalnya departemen pemeliharaan, tim itu tetap berperan sebagai pihak yang ditunjuk dan menyerahkan informasinya melalui proses yang sama.</p>
+<h3>Apakah ISO 19650-3 wajib dipakai di Indonesia?</h3>
+<p>ISO 19650 adalah standar sukarela. Standar ini berlaku di sebuah gedung jika dirujuk dalam kontrak atau kebijakan pemilik aset. Prosesnya tetap berguna sebagai kerangka kerja meski tidak diwajibkan.</p>
+
+<aside class="cta-kalk" aria-label="Kalkulator lahan"><p><strong>Merancang rumah atau bangunan kecil?</strong> Cek batas luas bangunan (KDB, KLB, KDH, GSB) dan perkiraan biaya bangun lahan Anda di Kalkulator Octonaut, gratis tanpa login.</p><a href="/kalkulator/" data-cta="bawah">Buka kalkulator →</a></aside>
+<section class="yt-videos" aria-label="Video tutorial">
+<h2>Video tutorial</h2>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/AT8lsylzEuk" title="Serah Terima AIM ISO 19650-3: Model As-Built jadi Data Aset | Seri BIM Manager #06" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Serah Terima AIM ISO 19650-3: Model As-Built jadi Data Aset | Seri BIM Manager #06 · <a href="https://www.youtube.com/watch?v=AT8lsylzEuk" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+<figure class="yt-video"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/FgJdR4q61o0" title="Data AIM ISO 19650-3 &amp; Register Aset dari Model IFC | Tutorial Kembar #6.1" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Data AIM ISO 19650-3 &amp; Register Aset dari Model IFC | Tutorial Kembar #6.1 · <a href="https://www.youtube.com/watch?v=FgJdR4q61o0" target="_blank" rel="noopener">Tonton di YouTube</a></figcaption></figure>
+</section>
+
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<aside class="author-card" aria-label="Tentang penulis"><b>Tentang penulis.</b> <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> adalah arsitek yang menyusun aplikasi dan materi belajar Octonaut. <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">Profil LinkedIn</a>.</aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul><li><a href="https://webstore.ansi.org/preview-pages/ISO/preview_ISO+19650-3-2020.pdf" target="_blank" rel="noopener">ISO 19650-3:2020, <i>Part 3: Operational phase of the assets</i></a>, halaman pratinjau: daftar isi klausul 4 dan 5 serta jenis trigger event di bagian pendahuluan.</li><li><a href="https://committee.iso.org/sites/tc59/home/news/content-left-area/news-and-updates/new-standard-for-more-efficient.html" target="_blank" rel="noopener">ISO/TC 59, <i>New standard for more efficient operation of assets and facilities</i></a> (Agustus 2020): tujuan dan pengguna ISO 19650-3.</li><li>ISO 19650-1:2018, <i>Organization and digitization of information about buildings and civil engineering works, including BIM: Information management using BIM, Part 1: Concepts and principles</i>.</li><li>ISO 19650-2:2018, <i>Part 2: Delivery phase of the assets</i>.</li><li>Keputusan Menteri Ketenagakerjaan Nomor 3 Tahun 2023 tentang SKKNI bidang Building Information Modelling. Ringkasan unit ada di <a href="/bim-academy/">Jalur BIM Octonaut Academy</a>.</li></ul>
+</section>
+<div class="more"><a class="fill" href="/belajar/">Semua artikel</a><a href="/belajar/information-requirements-bim/">Information requirements BIM: dari kebutuhan organisasi sampai EIR proyek</a><a href="/belajar/digital-twin-gedung/">Digital twin untuk gedung: apa gunanya setelah bangunan jadi</a><a href="/belajar/common-data-environment-cde/">Common data environment (CDE): satu sumber informasi proyek</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="https://litebim.octonaut.id/">LiteBIM</a>
+<a href="https://kolab.octonaut.id/">Kolab</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk keputusan perizinan, pakai dokumen resmi daerah Anda.</span></div>
+</footer>
+
+</div>
+</body>
+</html>
