@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (u.hostname === 'octonaut.id' && u.pathname === '/kalkulator/' && a.dataset.cta) {
+      gtag('event', 'klik_cta_kalkulator', { posisi: a.dataset.cta, halaman: location.pathname });
+      return;
+    }
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Keselamatan jiwa dalam rancangan: evakuasi dan kebakaran</title>
+<meta name="description" content="Cara arsitek memeriksa keselamatan jiwa: beban hunian, jumlah eksit, jarak tempuh, lebar jalan keluar, tangga kebakaran, dan proteksi aktif dan pasif.">
+<link rel="canonical" href="https://octonaut.id/belajar/keselamatan-jiwa-dalam-rancangan/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/keselamatan-jiwa-dalam-rancangan/">
+<meta property="og:title" content="Keselamatan jiwa dalam rancangan: evakuasi dan kebakaran">
+<meta property="og:description" content="Cara arsitek memeriksa keselamatan jiwa: beban hunian, jumlah eksit, jarak tempuh, lebar jalan keluar, tangga kebakaran, dan proteksi aktif dan pasif.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Keselamatan jiwa dalam rancangan: jalur evakuasi, tangga kebakaran, dan proteksi kebakaran", "description": "Cara arsitek memeriksa keselamatan jiwa: beban hunian, jumlah eksit, jarak tempuh, lebar jalan keluar, tangga kebakaran, dan proteksi aktif dan pasif.", "inLanguage": "id-ID", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "author": {"@type": "Person", "@id": "https://octonaut.id/penulis/gildam-satria/#person", "name": "Gildam Satria", "honorificPrefix": "Ar.", "honorificSuffix": "S.T., M.T., IPM, IAI", "jobTitle": "Arsitek", "url": "https://octonaut.id/penulis/gildam-satria/", "sameAs": ["https://www.linkedin.com/in/gildam-satria-751ba28b/"], "worksFor": {"@id": "https://octonaut.id/#org"}}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/logo.png"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/keselamatan-jiwa-dalam-rancangan/", "about": [{"@type": "Thing", "name": "SKKNI Arsitektur unit 008 Mengevaluasi Integrasi Aspek Keselamatan Jiwa pada Rancangan Arsitektur"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Berapa jarak tempuh maksimum ke tangga darurat?", "acceptedAnswer": {"@type": "Answer", "text": "Tergantung fungsi bangunan dan ada tidaknya sprinkler. Contohnya, untuk perkantoran baru sekitar 61 m tanpa sprinkler dan 91 m dengan sprinkler. Cek tabel di Permen PU No. 26/PRT/M/2008 dan SNI 03-1746-2000 untuk fungsi bangunan Anda."}}, {"@type": "Question", "name": "Berapa lebar minimum jalan keluar?", "acceptedAnswer": {"@type": "Answer", "text": "Permen PU No. 26/PRT/M/2008 menetapkan lebar sarana jalan ke luar tidak kurang dari 915 mm. Lebar yang dibutuhkan bisa lebih besar, dihitung dari beban hunian dikali faktor kapasitas per orang."}}, {"@type": "Question", "name": "Kapan pintu harus membuka ke arah luar?", "acceptedAnswer": {"@type": "Answer", "text": "Pintu pada jalur keluar harus membuka searah jalan keluar bila melayani beban hunian 50 orang atau lebih (Permen PU No. 26/PRT/M/2008 butir 3.7.1.2)."}}, {"@type": "Question", "name": "Berapa ketahanan api dinding tangga kebakaran?", "acceptedAnswer": {"@type": "Answer", "text": "Minimal 1 jam bila tangga menghubungkan tiga lantai atau kurang, dan 2 jam bila menghubungkan empat lantai atau lebih (butir 3.5.1), dengan pintu tahan api yang menutup sendiri."}}, {"@type": "Question", "name": "Apakah rumah tinggal wajib punya tangga darurat?", "acceptedAnswer": {"@type": "Answer", "text": "Ketentuan jarak tempuh dan jumlah eksit untuk rumah tinggal satu atau dua keluarga tidak disyaratkan seketat bangunan umum. Tetap rancang jalur keluar yang jelas, jendela yang bisa dibuka, dan jangan memasang teralis mati di semua bukaan."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Octonaut Academy", "item": "https://octonaut.id/academy/"}, {"@type": "ListItem", "position": 3, "name": "Jalur Arsitek", "item": "https://octonaut.id/academy/arsitek/"}, {"@type": "ListItem", "position": 4, "name": "Keselamatan jiwa dalam rancangan: jalur evakuasi, tangga kebakaran, dan proteksi kebakaran", "item": "https://octonaut.id/belajar/keselamatan-jiwa-dalam-rancangan/"}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/academy/" aria-current="page">Octonaut Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/academy/">Octonaut Academy</a> / <a href="/academy/arsitek/">Jalur Arsitek</a> / <a href="/academy/arsitek/#unit-008">Unit 008</a></div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">SKKNI ARSITEK · UNIT 008</span>
+<h1>Keselamatan jiwa dalam rancangan: jalur evakuasi, tangga kebakaran, dan proteksi kebakaran</h1>
+<p class="lede">Saat kebakaran, orang harus bisa keluar sebelum asap dan panas menutup jalannya. Sebagian besar syarat untuk itu adalah keputusan arsitektur: letak dan jumlah tangga, panjang koridor, lebar pintu, dan arah bukaannya. Artikel ini membahas urutan memeriksanya.</p>
+<div class="meta"><span>Ditulis oleh <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> · <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">LinkedIn</a></span><span>Diperbarui 20 Desember 2026</span><span>Unit SKKNI N.71ARS00.008.1</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+
+<div class="note"><strong>Ringkasnya:</strong> mulai dari fungsi bangunan dan beban hunian. Dari situ tentukan jumlah eksit, letakkan eksit berjauhan, periksa jarak tempuh dan ujung buntu, hitung lebar jalan keluar, lalu pastikan tangga kebakaran terlindung dan proteksi aktif serta pasif sudah masuk rancangan. Angka persisnya diambil dari <a href="https://peraturan.bpk.go.id/Details/104475/permen-pupr-no-26-prtm2008" target="_blank" rel="noopener">Permen PU No. 26/PRT/M/2008</a> dan SNI terkait sesuai fungsi bangunan.</div>
+
+<p><a href="https://peraturan.bpk.go.id/Details/161846/pp-no-16-tahun-2021" target="_blank" rel="noopener">PP No. 16 Tahun 2021 tentang Bangunan Gedung</a> menempatkan kemampuan bangunan mencegah dan menanggulangi bahaya kebakaran sebagai bagian dari persyaratan keselamatan. Persyaratan teknisnya dijabarkan dalam Permen PU No. 26/PRT/M/2008 tentang persyaratan teknis sistem proteksi kebakaran pada bangunan gedung dan lingkungan, serta SNI seperti SNI 03-1746-2000 tentang sarana jalan ke luar. Unit 008 SKKNI Arsitektur meminta arsitek menyiapkan dan memverifikasi integrasi sistem keselamatan jiwa dan kesesuaiannya dengan peraturan.</p>
+<div class="note warn">Angka di artikel ini adalah contoh untuk memahami cara memeriksa. Selalu pakai tabel di dokumen peraturan dan SNI yang berlaku untuk fungsi bangunan Anda, dan diskusikan dengan perencana proteksi kebakaran.</div>
+
+<h2>1. Fungsi bangunan dan beban hunian</h2>
+<p>Persyaratan evakuasi bergantung pada fungsi bangunan (hunian, pertemuan, pendidikan, perdagangan, perkantoran, dan seterusnya) dan jumlah orang di dalamnya. Jumlah orang yang dipakai untuk merancang disebut <strong>beban hunian</strong>, dihitung dari luas lantai dibagi faktor beban hunian.</p>
+<div class="tw"><table>
+<thead><tr><th>Fungsi (contoh)</th><th class="n">Faktor beban hunian</th></tr></thead>
+<tbody>
+<tr><td>Ruang pertemuan padat tanpa kursi tetap</td><td class="n">0,65 m² per orang</td></tr>
+<tr><td>Ruang kelas</td><td class="n">1,9 m² per orang</td></tr>
+<tr><td>Perdagangan, lantai setinggi jalan</td><td class="n">2,8 m² per orang</td></tr>
+<tr><td>Perkantoran (bisnis)</td><td class="n">9,3 m² per orang</td></tr>
+<tr><td>Hotel dan apartemen</td><td class="n">18,6 m² per orang</td></tr>
+</tbody></table></div>
+<p>Contoh: lantai kantor seluas 1.200 m² punya beban hunian 1.200 ÷ 9,3 ≈ 129 orang. Angka ini dipakai untuk menghitung jumlah dan lebar eksit di langkah berikutnya.</p>
+
+<h2>2. Jumlah eksit dan letaknya</h2>
+<p>Prinsip dasarnya, setiap lantai punya paling sedikit dua eksit, kecuali pada kondisi tertentu yang diizinkan memakai satu jalan keluar. NFPA 101, yang juga dikutip sebagai acuan di SKKNI Arsitektur, meminta tiga eksit untuk beban hunian 501 sampai 1.000 orang dan empat eksit di atas 1.000 orang.</p>
+<p>Letak eksit sama pentingnya dengan jumlahnya. Dua eksit yang berdekatan bisa tertutup oleh satu sumber api. Karena itu jarak antara dua eksit minimal setengah dari diagonal terpanjang lantai atau ruang yang dilayani, dan boleh sepertiga diagonal bila bangunan diproteksi sprinkler otomatis.</p>
+<figure>
+<svg viewBox="0 0 680 300" role="img" aria-label="Denah lantai kantor dengan dua tangga eksit di ujung yang berjauhan, koridor tengah, ujung buntu di sisi kiri, dan garis putus-putus jarak tempuh dari titik terjauh ruangan ke pintu tangga">
+<rect x="0" y="0" width="680" height="300" fill="#FBFBFA"/>
+<rect x="40" y="40" width="600" height="220" fill="#fff" stroke="#141922" stroke-width="2"/>
+<rect x="40" y="135" width="600" height="30" fill="#EEF1F4"/>
+<line x1="40" y1="135" x2="640" y2="135" stroke="#141922" stroke-width="1.5"/>
+<line x1="40" y1="165" x2="640" y2="165" stroke="#141922" stroke-width="1.5"/>
+<rect x="150" y="40" width="70" height="95" fill="#E3F0E6" stroke="#2E6B3C" stroke-width="2"/>
+<rect x="570" y="165" width="70" height="95" fill="#E3F0E6" stroke="#2E6B3C" stroke-width="2"/>
+<line x1="270" y1="40" x2="270" y2="135" stroke="#141922"/><line x1="420" y1="40" x2="420" y2="135" stroke="#141922"/>
+<line x1="220" y1="165" x2="220" y2="260" stroke="#141922"/><line x1="400" y1="165" x2="400" y2="260" stroke="#141922"/>
+<rect x="40" y="135" width="110" height="30" fill="#F7E6C2"/>
+<path d="M330 60 L330 150 L605 150 L605 165" fill="none" stroke="#1F5FD1" stroke-width="2.5" stroke-dasharray="7 5"/>
+<circle cx="330" cy="60" r="5" fill="#1F5FD1"/>
+<line x1="185" y1="135" x2="605" y2="165" stroke="#9A6212" stroke-width="1.5" stroke-dasharray="2 4"/>
+<g font-family="IBM Plex Sans, sans-serif" font-size="13" fill="#141922">
+<text x="185" y="84" text-anchor="middle" fill="#2E6B3C" font-weight="600">Tangga A</text>
+<text x="185" y="102" text-anchor="middle" fill="#2E6B3C">eksit</text>
+<text x="605" y="210" text-anchor="middle" fill="#2E6B3C" font-weight="600">Tangga B</text>
+<text x="605" y="228" text-anchor="middle" fill="#2E6B3C">eksit</text>
+<text x="95" y="155" text-anchor="middle" fill="#6B4A08" font-size="12">ujung buntu</text>
+<text x="340" y="56" fill="#123B8C" font-size="12">titik terjauh</text>
+<text x="450" y="145" fill="#123B8C" font-size="12">jarak tempuh</text>
+<text x="300" y="190" fill="#6B4A08" font-size="12">jarak antar eksit</text>
+<text x="340" y="285" text-anchor="middle" font-size="12" fill="#4A5261">koridor akses eksit di tengah denah</text>
+</g>
+</svg>
+<figcaption>Jarak tempuh diukur sepanjang jalur yang benar-benar dilalui, dari titik terjauh ke pintu eksit. Dua eksit diletakkan berjauhan agar satu sumber api tidak menutup keduanya. Ujung buntu adalah bagian koridor yang hanya punya satu arah keluar.</figcaption>
+</figure>
+
+<h2>3. Jarak tempuh dan ujung buntu</h2>
+<p><strong>Jarak tempuh</strong> adalah panjang jalur yang dilalui orang dari titik terjauh di lantai sampai ke pintu eksit. <strong>Ujung buntu</strong> adalah bagian koridor yang hanya punya satu arah keluar, sehingga orang yang salah belok harus berbalik. Batasnya berbeda per fungsi bangunan dan lebih longgar bila ada sprinkler.</p>
+<div class="tw"><table>
+<thead><tr><th>Fungsi (bangunan baru)</th><th class="n">Jarak tempuh maks. tanpa / dengan sprinkler</th><th class="n">Ujung buntu maks. tanpa / dengan sprinkler</th></tr></thead>
+<tbody>
+<tr><td>Pertemuan</td><td class="n">61 / 76 m</td><td class="n">6,1 m</td></tr>
+<tr><td>Pendidikan</td><td class="n">45 / 61 m</td><td class="n">6,1 / 15 m</td></tr>
+<tr><td>Perdagangan</td><td class="n">45 / 76 m</td><td class="n">6,1 / 15 m</td></tr>
+<tr><td>Perkantoran (bisnis)</td><td class="n">61 / 91 m</td><td class="n">6,1 / 15 m</td></tr>
+<tr><td>Hotel dan apartemen</td><td class="n">53 / 99 m</td><td class="n">10,7 / 15 m</td></tr>
+</tbody></table></div>
+<p>Angka di tabel diambil dari modul sarana penyelamatan Program Studi Arsitektur ITB yang merujuk Permen PU No. 26/PRT/M/2008 dan NFPA 101. Rumah tinggal satu atau dua keluarga tidak disyaratkan. Cocokkan dengan tabel asli sebelum dipakai di proyek.</p>
+
+<h2>4. Lebar jalan keluar dan arah pintu</h2>
+<p>Permen PU No. 26/PRT/M/2008 butir 3.10.3.3.1 menetapkan lebar sarana jalan ke luar tidak kurang dari 915 mm. Lebar ini adalah batas bawah. Lebar yang dibutuhkan dihitung dari beban hunian dikali faktor kapasitas: untuk kebanyakan fungsi, 7,6 mm per orang untuk tangga dan 5 mm per orang untuk jalur datar dan ram.</p>
+<p>Pada contoh kantor 129 orang, tangga perlu lebar 129 × 7,6 ≈ 980 mm, jadi lebih dari batas minimum 915 mm. Karena ada dua tangga, kapasitasnya dibagi, tetapi setiap tangga tetap tidak boleh lebih sempit dari batas minimum dan aturan lebar tangga lainnya.</p>
+<p>Pintu pada jalur keluar harus membuka searah jalan keluar bila melayani 50 orang atau lebih (butir 3.7.1.2). Pintu yang membuka ke dalam akan terdorong tertutup oleh orang yang berdesakan.</p>
+
+<h2>5. Tangga kebakaran dan koridor terlindung</h2>
+<p>Tangga yang menjadi eksit harus terlindung dari api dan asap, sehingga aman dipakai turun sampai ke luar bangunan. Beberapa ketentuan Permen PU No. 26/PRT/M/2008 yang langsung memengaruhi denah:</p>
+<ul>
+<li>Dinding pemisah eksit punya tingkat ketahanan api (TKA) minimal 1 jam bila eksit menghubungkan tiga lantai atau kurang, dan 2 jam bila menghubungkan empat lantai atau lebih (butir 3.5.1).</li>
+<li>Bukaan di dinding pemisah eksit dilindungi pintu tahan api yang menutup sendiri (butir 3.5.1 dan 3.7.4).</li>
+<li>Koridor akses eksit yang melayani lebih dari 30 orang dipisahkan dengan dinding TKA 1 jam (butir 3.4).</li>
+<li>Bangunan dengan lantai lebih dari 20 m di atas tanah, atau besmen lebih dari 10 m di bawahnya, memerlukan saf pemadam kebakaran untuk petugas (butir 2.4.3.1).</li>
+</ul>
+<p>Konsekuensinya bagi arsitek: shaft MEP, pintu ruang panel, dan bukaan lain tidak boleh sembarangan menembus dinding tangga kebakaran. Ini sering bertabrakan dengan keinginan memusatkan semua utilitas di inti bangunan.</p>
+
+<h2>6. Proteksi pasif dan aktif</h2>
+<div class="tw"><table>
+<thead><tr><th>Jenis</th><th>Contoh</th><th>Keputusan arsitektur yang terkait</th></tr></thead>
+<tbody>
+<tr><td>Pasif</td><td>Kompartemen kebakaran, dinding dan lantai tahan api, pintu tahan api, penutup tembusan</td><td>Pembagian lantai menjadi kompartemen, material, detail tembusan pipa dan kabel</td></tr>
+<tr><td>Aktif</td><td>APAR, hidran, sprinkler, detektor dan alarm, pencahayaan darurat, tanda eksit</td><td>Letak kotak hidran dan APAR, ruang pompa dan tangki, koordinasi sprinkler dengan plafon</td></tr>
+<tr><td>Akses pemadam</td><td>Jalan masuk mobil pemadam, hidran halaman, lif dan saf pemadam</td><td>Tata letak tapak, lebar jalan masuk, posisi bukaan akses di fasad</td></tr>
+</tbody></table></div>
+<p>Jalur evakuasi juga harus bisa dipakai penyandang disabilitas. Persyaratan kemudahan bangunan gedung, termasuk aksesibilitas, diatur dalam Permen PUPR No. 14/PRT/M/2017.</p>
+
+<h2>Daftar periksa sebelum gambar diterbitkan</h2>
+<ol class="steps">
+<li>Fungsi bangunan dan beban hunian tiap lantai sudah dihitung dan dicatat.</li>
+<li>Jumlah eksit memenuhi beban hunian, dan jarak antar eksit cukup jauh.</li>
+<li>Jarak tempuh dari titik terjauh dan panjang ujung buntu sudah diukur sepanjang jalur nyata.</li>
+<li>Lebar tangga, koridor, dan pintu memenuhi kapasitas dan batas minimum.</li>
+<li>Pintu pada jalur keluar membuka searah evakuasi.</li>
+<li>Dinding dan pintu tangga kebakaran punya TKA yang disyaratkan, tanpa tembusan yang tidak terlindung.</li>
+<li>Proteksi aktif sudah dikoordinasikan dengan plafon, dinding, dan ruang utilitas.</li>
+</ol>
+<div class="note"><strong>Latihan.</strong> Pakai contoh kantor 1.200 m² di atas. Gambar denah sederhana 30 × 40 m dengan dua tangga, ukur jarak tempuh dari sudut terjauh, lalu periksa apakah memenuhi batas tanpa sprinkler. Bila tidak, coba geser letak tangga sebelum menambah tangga ketiga.</div>
+
+<section class="quiz faq" aria-label="Pertanyaan umum">
+<h2>Pertanyaan yang sering diajukan</h2>
+<details><summary>Berapa jarak tempuh maksimum ke tangga darurat?</summary><p>Tergantung fungsi bangunan dan ada tidaknya sprinkler. Contohnya, untuk perkantoran baru sekitar 61 m tanpa sprinkler dan 91 m dengan sprinkler. Cek tabel di Permen PU No. 26/PRT/M/2008 dan SNI 03-1746-2000 untuk fungsi bangunan Anda.</p></details>
+<details><summary>Berapa lebar minimum jalan keluar?</summary><p>Permen PU No. 26/PRT/M/2008 menetapkan lebar sarana jalan ke luar tidak kurang dari 915 mm. Lebar yang dibutuhkan bisa lebih besar, dihitung dari beban hunian dikali faktor kapasitas per orang.</p></details>
+<details><summary>Kapan pintu harus membuka ke arah luar?</summary><p>Pintu pada jalur keluar harus membuka searah jalan keluar bila melayani beban hunian 50 orang atau lebih (Permen PU No. 26/PRT/M/2008 butir 3.7.1.2).</p></details>
+<details><summary>Berapa ketahanan api dinding tangga kebakaran?</summary><p>Minimal 1 jam bila tangga menghubungkan tiga lantai atau kurang, dan 2 jam bila menghubungkan empat lantai atau lebih (butir 3.5.1), dengan pintu tahan api yang menutup sendiri.</p></details>
+<details><summary>Apakah rumah tinggal wajib punya tangga darurat?</summary><p>Ketentuan jarak tempuh dan jumlah eksit untuk rumah tinggal satu atau dua keluarga tidak disyaratkan seketat bangunan umum. Tetap rancang jalur keluar yang jelas, jendela yang bisa dibuka, dan jangan memasang teralis mati di semua bukaan.</p></details>
+</section>
+
+<aside class="note">Artikel ini mendukung unit <a href="/academy/arsitek/#unit-008">N.71ARS00.008.1 Mengevaluasi Integrasi Aspek Keselamatan Jiwa pada Rancangan Arsitektur</a> di SKKNI bidang Arsitektur (<a href="https://jdih.kemnaker.go.id/peraturan/detail/3037/keputusan-menteri-ketenagakerjaan-nomor-120-tahun-2026" target="_blank" rel="noopener">Kepmenaker No. 120 Tahun 2026</a>). Materi ringkas, latihan, video, dan rujukan unit ada di <a href="/academy/arsitek/">Jalur Arsitek</a>. Octonaut Academy adalah media belajar mandiri, bukan pelatihan atau sertifikasi resmi.</aside>
+
+<aside class="cta-kalk" aria-label="Kalkulator lahan"><p><strong>Merancang rumah atau bangunan kecil?</strong> Cek batas luas bangunan (KDB, KLB, KDH, GSB) dan perkiraan biaya bangun lahan Anda di Kalkulator Octonaut, gratis tanpa login.</p><a href="/kalkulator/" data-cta="bawah">Buka kalkulator →</a></aside>
+
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<aside class="author-card" aria-label="Tentang penulis"><b>Tentang penulis.</b> <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> adalah arsitek yang menyusun aplikasi dan materi belajar Octonaut. <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">Profil LinkedIn</a>.</aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul>
+<li><a href="https://peraturan.bpk.go.id/Details/161846/pp-no-16-tahun-2021" target="_blank" rel="noopener">PP No. 16 Tahun 2021 tentang Bangunan Gedung</a>, persyaratan keselamatan bangunan gedung (JDIH BPK).</li>
+<li><a href="https://peraturan.bpk.go.id/Details/104475/permen-pupr-no-26-prtm2008" target="_blank" rel="noopener">Permen PU No. 26/PRT/M/2008</a> tentang Persyaratan Teknis Sistem Proteksi Kebakaran pada Bangunan Gedung dan Lingkungan, butir 2.4.3.1, 3.4, 3.5.1, 3.7.1.2, dan 3.10.3 (JDIH BPK).</li>
+<li><a href="https://multisite.itb.ac.id/prodi-arsitektur-fix/wp-content/uploads/sites/162/2016/08/Modul-sarana-penyelamatan-with-cover.pdf" target="_blank" rel="noopener">Modul Sarana Penyelamatan Jiwa</a>, Program Studi Arsitektur ITB: tabel faktor beban hunian, jarak tempuh, ujung buntu, jumlah eksit, dan jarak antar eksit (merujuk Permen PU 26/2008, SNI 03-1746-2000, NFPA 101, dan IBC). Salinan daring modul ini hasil pindaian, jadi angkanya perlu dicocokkan dengan dokumen asli.</li>
+<li>SNI 03-1746-2000 Tata cara perencanaan dan pemasangan sarana jalan ke luar untuk penyelamatan terhadap bahaya kebakaran pada bangunan gedung.</li>
+<li>NFPA 101 Life Safety Code: jumlah eksit menurut beban hunian dan faktor kapasitas lebar jalan keluar.</li>
+<li>Permen PUPR No. 14/PRT/M/2017 tentang Persyaratan Kemudahan Bangunan Gedung.</li>
+<li><a href="https://jdih.kemnaker.go.id/peraturan/detail/3037/keputusan-menteri-ketenagakerjaan-nomor-120-tahun-2026" target="_blank" rel="noopener">Kepmenaker No. 120 Tahun 2026</a> (SKKNI bidang Arsitektur), unit N.71ARS00.008.1.</li>
+</ul>
+</section>
+<div class="more"><a class="fill" href="/academy/arsitek/#unit-008">Unit 008 di Jalur Arsitek</a><a href="/belajar/">Semua artikel</a><a href="https://projectsim.octonaut.id/arsitek/?level=ars-api1">Simulasi keselamatan kebakaran di ArsitekSim</a><a href="/belajar/pbg-slf-simbg/">Alur PBG dan SLF</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="https://litebim.octonaut.id/">LiteBIM</a>
+<a href="https://studio.octonaut.id/">Octopus Studio</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk keputusan proyek, pakai peraturan, SNI, dan dokumen kontrak yang berlaku.</span></div>
+</footer>
+
+</div>
+</body>
+</html>

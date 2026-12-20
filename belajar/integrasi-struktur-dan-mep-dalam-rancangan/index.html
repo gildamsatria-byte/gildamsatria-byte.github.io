@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (u.hostname === 'octonaut.id' && u.pathname === '/kalkulator/' && a.dataset.cta) {
+      gtag('event', 'klik_cta_kalkulator', { posisi: a.dataset.cta, halaman: location.pathname });
+      return;
+    }
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Integrasi struktur dan MEP dalam rancangan arsitektur</title>
+<meta name="description" content="Yang diperiksa arsitek saat menyatukan struktur dan MEP: grid dan bentang, tinggi balok, zona plafon, shaft, ruang utilitas, dan daftar periksa per tahap.">
+<link rel="canonical" href="https://octonaut.id/belajar/integrasi-struktur-dan-mep-dalam-rancangan/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/integrasi-struktur-dan-mep-dalam-rancangan/">
+<meta property="og:title" content="Integrasi struktur dan MEP dalam rancangan arsitektur">
+<meta property="og:description" content="Yang diperiksa arsitek saat menyatukan struktur dan MEP: grid dan bentang, tinggi balok, zona plafon, shaft, ruang utilitas, dan daftar periksa per tahap.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Integrasi struktur dan MEP dalam rancangan arsitektur: grid, zona plafon, shaft, dan ruang utilitas", "description": "Yang diperiksa arsitek saat menyatukan struktur dan MEP: grid dan bentang, tinggi balok, zona plafon, shaft, ruang utilitas, dan daftar periksa per tahap.", "inLanguage": "id-ID", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "author": {"@type": "Person", "@id": "https://octonaut.id/penulis/gildam-satria/#person", "name": "Gildam Satria", "honorificPrefix": "Ar.", "honorificSuffix": "S.T., M.T., IPM, IAI", "jobTitle": "Arsitek", "url": "https://octonaut.id/penulis/gildam-satria/", "sameAs": ["https://www.linkedin.com/in/gildam-satria-751ba28b/"], "worksFor": {"@id": "https://octonaut.id/#org"}}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/logo.png"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/integrasi-struktur-dan-mep-dalam-rancangan/", "about": [{"@type": "Thing", "name": "SKKNI Arsitektur unit 006 Mengevaluasi Integrasi Sistem Struktur pada Rancangan Arsitektur"}, {"@type": "Thing", "name": "SKKNI Arsitektur unit 007 Mengevaluasi Integrasi Sistem Mekanikal, Elektrikal, dan Plambing pada Rancangan Arsitektur"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Berapa perkiraan tinggi balok untuk bentang 6 meter?", "acceptedAnswer": {"@type": "Answer", "text": "Untuk perkiraan pra rancangan, banyak praktisi memakai sepersepuluh sampai seperduabelas bentang, jadi sekitar 50 sampai 60 cm. Dimensi akhirnya ditetapkan perencana struktur dari hitungan beban dan gempa."}}, {"@type": "Question", "name": "Siapa yang menentukan ukuran kolom dan balok?", "acceptedAnswer": {"@type": "Answer", "text": "Perencana struktur. Arsitek memberi masukan soal grid, bentang, dan batas tinggi, lalu memverifikasi bahwa hasil hitungan cocok dengan rancangan arsitektur, sesuai unit 006 SKKNI Arsitektur."}}, {"@type": "Question", "name": "Mengapa toilet antarlantai sebaiknya bertumpuk?", "acceptedAnswer": {"@type": "Answer", "text": "Agar pipa air kotor turun lurus lewat shaft. Toilet yang bergeser membuat pipa berjalan mendatar di plafon lantai bawah dengan kemiringan, sehingga zona plafon makin tinggi dan risiko bocor bertambah."}}, {"@type": "Question", "name": "Apakah clash detection cukup untuk memverifikasi integrasi MEP?", "acceptedAnswer": {"@type": "Answer", "text": "Belum. Clash detection menemukan elemen yang bertabrakan, tetapi tidak menemukan ruang yang kurang untuk perawatan atau kemiringan pipa yang tidak tercapai. Pemeriksaan visual dan diskusi dengan perencana MEP tetap perlu."}}, {"@type": "Question", "name": "Apa itu zona plafon?", "acceptedAnswer": {"@type": "Answer", "text": "Rongga antara plafon dan pelat di atasnya, tempat balok, saluran AC, pipa, kabel, dan sprinkler lewat. Tingginya menentukan selisih antara tinggi bersih ruang dan tinggi lantai ke lantai."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Octonaut Academy", "item": "https://octonaut.id/academy/"}, {"@type": "ListItem", "position": 3, "name": "Jalur Arsitek", "item": "https://octonaut.id/academy/arsitek/"}, {"@type": "ListItem", "position": 4, "name": "Integrasi struktur dan MEP dalam rancangan arsitektur: grid, zona plafon, shaft, dan ruang utilitas", "item": "https://octonaut.id/belajar/integrasi-struktur-dan-mep-dalam-rancangan/"}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/academy/" aria-current="page">Octonaut Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/academy/">Octonaut Academy</a> / <a href="/academy/arsitek/">Jalur Arsitek</a> / <a href="/academy/arsitek/#unit-006">Unit 006</a> · <a href="/academy/arsitek/#unit-007">Unit 007</a></div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">SKKNI ARSITEK · UNIT 006 · 007</span>
+<h1>Integrasi struktur dan MEP dalam rancangan arsitektur: grid, zona plafon, shaft, dan ruang utilitas</h1>
+<p class="lede">Kolom yang jatuh di tengah pintu, balok yang memotong tinggi plafon, atau pipa air kotor yang tidak punya ruang untuk miring biasanya baru ketahuan di lapangan. Artikel ini membahas apa yang perlu diperiksa arsitek sejak pra rancangan agar struktur dan MEP benar-benar menyatu dengan rancangan.</p>
+<div class="meta"><span>Ditulis oleh <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> · <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">LinkedIn</a></span><span>Diperbarui 20 Desember 2026</span><span>Unit SKKNI N.71ARS00.006.1 · N.71ARS00.007.1</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+
+<div class="note"><strong>Ringkasnya:</strong> arsitek tidak menghitung struktur atau MEP, tetapi bertanggung jawab memastikan keduanya muat dan cocok dengan rancangan. Tetapkan grid dan bentang sejak pra rancangan, sediakan zona plafon yang cukup untuk balok dan saluran, siapkan shaft dan ruang utilitas sebelum denah dikunci, lalu verifikasi hasilnya lewat model gabungan sebelum gambar kerja terbit.</div>
+
+<p>Unit 006 dan 007 SKKNI Arsitektur punya pola yang sama: menyiapkan lalu memverifikasi kesesuaian sistem struktur (006) dan sistem mekanikal, elektrikal, dan plambing (007) dengan rancangan arsitektur. Kata kuncinya adalah kesesuaian. Ukuran balok ditetapkan perencana struktur dan diameter pipa ditetapkan perencana MEP, tetapi arsitek yang harus memastikan semua itu tidak merusak fungsi ruang.</p>
+
+<h2>Struktur: grid, bentang, dan tinggi balok</h2>
+<p>Grid kolom adalah keputusan struktur pertama yang memengaruhi denah. Grid yang teratur membuat balok seragam dan murah, dan memudahkan semua disiplin berbicara dengan acuan yang sama (as A, B, C dan 1, 2, 3).</p>
+<p>Untuk pra rancangan, arsitek perlu perkiraan tinggi balok agar bisa menghitung tinggi lantai ke lantai. Banyak praktisi memakai perkiraan kasar tinggi balok beton bertulang sekitar sepersepuluh sampai seperduabelas bentang. Ini kebiasaan praktik, bukan aturan. Sebagai pembanding, SNI 2847:2019 memberi tinggi minimum balok yang lendutannya tidak perlu dihitung: bentang ÷ 16 untuk balok di atas dua tumpuan sederhana, ÷ 18,5 bila satu ujung menerus, ÷ 21 bila kedua ujung menerus, dan ÷ 8 untuk kantilever.</p>
+<div class="tw"><table>
+<thead><tr><th class="n">Bentang</th><th class="n">Perkiraan kasar (÷ 12)</th><th class="n">Perkiraan kasar (÷ 10)</th></tr></thead>
+<tbody>
+<tr><td class="n">4 m</td><td class="n">± 35 cm</td><td class="n">± 40 cm</td></tr>
+<tr><td class="n">5 m</td><td class="n">± 40 cm</td><td class="n">± 50 cm</td></tr>
+<tr><td class="n">6 m</td><td class="n">± 50 cm</td><td class="n">± 60 cm</td></tr>
+<tr><td class="n">8 m</td><td class="n">± 65 cm</td><td class="n">± 80 cm</td></tr>
+</tbody></table></div>
+<p>Angka ini hanya untuk memperkirakan ruang. Dimensi yang dipakai di gambar kerja adalah hasil hitungan perencana struktur berdasarkan beban (SNI 1727:2020), gempa (SNI 1726:2019), dan beton (SNI 2847:2019).</p>
+<h3>Yang diperiksa arsitek pada struktur</h3>
+<ul>
+<li><strong>Kolom terhadap denah.</strong> Kolom tidak jatuh di tengah pintu, jendela, atau ruang, dan ukurannya sudah tergambar, bukan masih titik.</li>
+<li><strong>Balok terhadap bukaan dan plafon.</strong> Balok di atas jendela tinggi atau pintu besar tidak memotong bukaan, dan tinggi bersih ruang tetap tercapai.</li>
+<li><strong>Tangga, void, dan bukaan pelat.</strong> Lubang di pelat perlu balok tepi. Pastikan perencana struktur tahu ukuran dan posisinya.</li>
+<li><strong>Dilatasi.</strong> Bangunan panjang atau berbentuk L dan U sering dipisah menjadi beberapa massa struktur. Celah dilatasi memengaruhi denah, fasad, dan detail atap.</li>
+<li><strong>Beban khusus.</strong> Tangki air di atap, taman atap, kolam, atau ruang arsip yang berat harus diberitahukan sejak awal.</li>
+</ul>
+
+<h2>Zona plafon: tempat bertemunya struktur dan MEP</h2>
+<p>Tinggi lantai ke lantai adalah jumlah tinggi bersih ruang dan semua lapisan di atasnya: plafon dan rangkanya, saluran MEP, ruang bebas untuk pemasangan, dan balok beserta pelat. Kesalahan paling umum adalah menetapkan tinggi lantai ke lantai dari tinggi bersih saja.</p>
+<figure>
+<svg viewBox="0 0 680 350" role="img" aria-label="Potongan ruang yang menunjukkan susunan tinggi dari lantai: tinggi bersih 280 cm, plafon dan rangka 10 cm, ducting AC 30 cm, ruang bebas 10 cm, balok termasuk pelat 55 cm, total sekitar 385 cm">
+<rect x="0" y="0" width="680" height="350" fill="#FBFBFA"/>
+<rect x="40" y="21" width="460" height="9" fill="#9AA3B0"/>
+<rect x="240" y="30" width="70" height="32" fill="#9AA3B0"/>
+<rect x="90" y="70" width="360" height="22.5" fill="#C9DAF7" stroke="#1F5FD1" stroke-width="1.5"/>
+<rect x="40" y="92.5" width="460" height="7.5" fill="#F7E6C2" stroke="#9A6212" stroke-width="1"/>
+<rect x="40" y="310" width="460" height="10" fill="#9AA3B0"/>
+<line x1="160" y1="102" x2="160" y2="308" stroke="#141922" stroke-width="1.5" marker-start="url(#a1)" marker-end="url(#a1)"/>
+<defs><marker id="a1" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#141922"/></marker></defs>
+<g font-family="IBM Plex Sans, sans-serif" font-size="13" fill="#141922">
+<text x="170" y="210">tinggi bersih ruang</text>
+<text x="275" y="50" text-anchor="middle" fill="#fff" font-size="12">balok</text>
+<text x="270" y="85" text-anchor="middle" fill="#123B8C">ducting AC</text>
+</g>
+<g font-family="IBM Plex Mono, monospace" font-size="12" fill="#141922">
+<line x1="515" y1="21" x2="515" y2="320" stroke="#4A5261" stroke-width="1"/>
+<line x1="510" y1="21" x2="520" y2="21" stroke="#4A5261"/><line x1="510" y1="62.5" x2="520" y2="62.5" stroke="#4A5261"/><line x1="510" y1="70" x2="520" y2="70" stroke="#4A5261"/><line x1="510" y1="92.5" x2="520" y2="92.5" stroke="#4A5261"/><line x1="510" y1="100" x2="520" y2="100" stroke="#4A5261"/><line x1="510" y1="310" x2="520" y2="310" stroke="#4A5261"/>
+<text x="528" y="46">balok + pelat 55</text>
+<text x="528" y="66">ruang bebas 10</text>
+<text x="528" y="84">ducting 30</text>
+<text x="528" y="101">plafon 10</text>
+<text x="528" y="210">tinggi bersih 280</text>
+<text x="40" y="340">tinggi lantai ke lantai ≈ 280 + 10 + 30 + 10 + 55 = 385 cm</text>
+</g>
+</svg>
+<figcaption>Contoh susunan tinggi bila ducting AC lewat di bawah balok. Angka dalam sentimeter dan hanya perumpamaan. Ukuran balok dan ducting yang sebenarnya ditetapkan perencana struktur dan MEP.</figcaption>
+</figure>
+<p>Ada beberapa cara mengurangi tinggi zona plafon bila tinggi bangunan dibatasi: saluran dilewatkan di antara balok, balok diberi lubang (sleeve) yang direncanakan perencana struktur, atau balok dibuat lebih pendek dan lebih lebar. Setiap pilihan harus disepakati bersama, karena mengubah biaya dan cara kerja di lapangan.</p>
+
+<h2>MEP: ruang yang harus disediakan arsitek</h2>
+<p>Sistem MEP butuh ruang, dan ruang itu harus ada di denah sebelum denah dikunci. Mintalah perkiraan kebutuhan ruang dari perencana MEP sejak pra rancangan.</p>
+<div class="tw"><table>
+<thead><tr><th>Sistem</th><th>Ruang yang diputuskan arsitek</th><th>Yang ditanyakan ke perencana MEP</th></tr></thead>
+<tbody>
+<tr><td>Air bersih</td><td>Tangki bawah dan atas, ruang pompa, shaft pipa</td><td>Volume tangki, ukuran ruang pompa, jumlah riser</td></tr>
+<tr><td>Air kotor dan air bekas</td><td>Letak toilet dan dapur, shaft, akses ke septik atau IPAL</td><td>Kemiringan dan diameter pipa, posisi pipa ven</td></tr>
+<tr><td>Listrik</td><td>Ruang panel, ruang genset, shaft kabel</td><td>Ukuran panel dan genset, jalur kabel utama</td></tr>
+<tr><td>Tata udara</td><td>Posisi unit luar, jalur pipa refrigeran, ruang AHU bila ada</td><td>Ukuran ducting, jalur pembuangan kondensat</td></tr>
+<tr><td>Proteksi kebakaran</td><td>Ruang pompa kebakaran, tangki, kotak hidran</td><td>Posisi sprinkler dan hidran terhadap plafon dan dinding</td></tr>
+</tbody></table></div>
+<h3>Yang diperiksa arsitek pada MEP</h3>
+<ul>
+<li><strong>Toilet bertumpuk.</strong> Toilet dan kamar mandi antarlantai sebaiknya bertumpuk agar pipa turun lurus. Toilet yang bergeser membuat pipa air kotor berjalan mendatar di plafon lantai bawah, dan pipa mendatar perlu kemiringan.</li>
+<li><strong>Kemiringan pipa.</strong> Pipa air kotor mengalir dengan gravitasi. Makin panjang jalur mendatarnya, makin besar ruang plafon yang dimakan. Acuan sistem plambing adalah SNI 8153:2015.</li>
+<li><strong>Titik terhadap furnitur.</strong> Titik lampu, stopkontak, sakelar, sanitair, dan kisi AC harus cocok dengan tata letak furnitur dan fungsi ruang.</li>
+<li><strong>Akses perawatan.</strong> Pintu shaft, lubang periksa plafon, dan jalan menuju unit luar AC harus bisa dicapai tanpa membongkar finishing.</li>
+<li><strong>Bunyi dan getaran.</strong> Ruang pompa dan genset jauh dari ruang tidur atau ruang rapat, atau diberi peredam.</li>
+</ul>
+
+<h2>Memverifikasi: dari gambar tumpang ke model gabungan</h2>
+<p>Verifikasi dilakukan bertahap, mengikuti kedalaman rancangan:</p>
+<div class="tw"><table>
+<thead><tr><th>Tahap</th><th>Yang diverifikasi</th></tr></thead>
+<tbody>
+<tr><td>Pra rancangan</td><td>Grid, perkiraan tinggi balok, tinggi lantai ke lantai, letak shaft dan ruang utilitas</td></tr>
+<tr><td>Pengembangan rancangan</td><td>Dimensi kolom dan balok hasil hitungan, zona plafon per ruang, jalur utama MEP</td></tr>
+<tr><td>Gambar kerja</td><td>Lubang dan sleeve di balok dan pelat, posisi titik MEP, detail tembusan dinding</td></tr>
+</tbody></table></div>
+<p>Cara paling cepat untuk tahap pengembangan dan gambar kerja adalah menggabungkan model arsitektur, struktur, dan MEP dalam format terbuka seperti IFC, lalu menjalankan clash detection. Hasilnya dibahas di rapat koordinasi dan dicatat sebagai issue dengan penanggung jawab dan tenggat. Caranya dijelaskan di artikel <a href="/belajar/clash-detection-dan-bcf/">clash detection dan BCF</a>. Clash detection menemukan tabrakan, tetapi tidak menemukan ruang yang kurang, misalnya shaft yang terlalu sempit untuk dirawat. Itu tetap harus diperiksa dengan mata.</p>
+<div class="note"><strong>Latihan.</strong> Untuk rumah dua lantai dengan bentang 5 m, tetapkan tinggi bersih lantai dasar 2,8 m. Perkirakan tinggi balok, tambahkan zona plafon untuk lampu dan pipa air kotor dari kamar mandi atas, lalu hitung tinggi lantai ke lantai yang Anda butuhkan.</div>
+
+<section class="quiz faq" aria-label="Pertanyaan umum">
+<h2>Pertanyaan yang sering diajukan</h2>
+<details><summary>Berapa perkiraan tinggi balok untuk bentang 6 meter?</summary><p>Untuk perkiraan pra rancangan, banyak praktisi memakai sepersepuluh sampai seperduabelas bentang, jadi sekitar 50 sampai 60 cm. Dimensi akhirnya ditetapkan perencana struktur dari hitungan beban dan gempa.</p></details>
+<details><summary>Siapa yang menentukan ukuran kolom dan balok?</summary><p>Perencana struktur. Arsitek memberi masukan soal grid, bentang, dan batas tinggi, lalu memverifikasi bahwa hasil hitungan cocok dengan rancangan arsitektur, sesuai unit 006 SKKNI Arsitektur.</p></details>
+<details><summary>Mengapa toilet antarlantai sebaiknya bertumpuk?</summary><p>Agar pipa air kotor turun lurus lewat shaft. Toilet yang bergeser membuat pipa berjalan mendatar di plafon lantai bawah dengan kemiringan, sehingga zona plafon makin tinggi dan risiko bocor bertambah.</p></details>
+<details><summary>Apakah clash detection cukup untuk memverifikasi integrasi MEP?</summary><p>Belum. Clash detection menemukan elemen yang bertabrakan, tetapi tidak menemukan ruang yang kurang untuk perawatan atau kemiringan pipa yang tidak tercapai. Pemeriksaan visual dan diskusi dengan perencana MEP tetap perlu.</p></details>
+<details><summary>Apa itu zona plafon?</summary><p>Rongga antara plafon dan pelat di atasnya, tempat balok, saluran AC, pipa, kabel, dan sprinkler lewat. Tingginya menentukan selisih antara tinggi bersih ruang dan tinggi lantai ke lantai.</p></details>
+</section>
+
+<aside class="note">Artikel ini mendukung unit <a href="/academy/arsitek/#unit-006">N.71ARS00.006.1 Mengevaluasi Integrasi Sistem Struktur pada Rancangan Arsitektur</a>; <a href="/academy/arsitek/#unit-007">N.71ARS00.007.1 Mengevaluasi Integrasi Sistem Mekanikal, Elektrikal, dan Plambing pada Rancangan Arsitektur</a> di SKKNI bidang Arsitektur (<a href="https://jdih.kemnaker.go.id/peraturan/detail/3037/keputusan-menteri-ketenagakerjaan-nomor-120-tahun-2026" target="_blank" rel="noopener">Kepmenaker No. 120 Tahun 2026</a>). Materi ringkas, latihan, video, dan rujukan unit ada di <a href="/academy/arsitek/">Jalur Arsitek</a>. Octonaut Academy adalah media belajar mandiri, bukan pelatihan atau sertifikasi resmi.</aside>
+
+<aside class="cta-kalk" aria-label="Kalkulator lahan"><p><strong>Merancang rumah atau bangunan kecil?</strong> Cek batas luas bangunan (KDB, KLB, KDH, GSB) dan perkiraan biaya bangun lahan Anda di Kalkulator Octonaut, gratis tanpa login.</p><a href="/kalkulator/" data-cta="bawah">Buka kalkulator →</a></aside>
+
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<aside class="author-card" aria-label="Tentang penulis"><b>Tentang penulis.</b> <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> adalah arsitek yang menyusun aplikasi dan materi belajar Octonaut. <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">Profil LinkedIn</a>.</aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul>
+<li><a href="https://jdih.kemnaker.go.id/peraturan/detail/3037/keputusan-menteri-ketenagakerjaan-nomor-120-tahun-2026" target="_blank" rel="noopener">Kepmenaker No. 120 Tahun 2026</a> (SKKNI bidang Arsitektur), unit N.71ARS00.006.1 dan N.71ARS00.007.1.</li>
+<li>SNI 2847:2019 Persyaratan beton struktural untuk bangunan gedung, tabel tinggi minimum balok nonprategang (mengadopsi ACI 318-14).</li>
+<li>SNI 1726:2019 Tata cara perencanaan ketahanan gempa untuk struktur bangunan gedung dan nongedung; SNI 1727:2020 Beban desain minimum dan kriteria terkait untuk bangunan gedung dan struktur lain.</li>
+<li>SNI 8153:2015 Sistem plambing pada bangunan gedung.</li>
+<li>Perkiraan tinggi balok sepersepuluh sampai seperduabelas bentang dan contoh susunan zona plafon adalah kebiasaan praktik yang disusun Octonaut, bukan ketentuan SNI.</li>
+</ul>
+</section>
+<div class="more"><a class="fill" href="/academy/arsitek/#unit-006">Unit 006 di Jalur Arsitek</a><a href="/belajar/">Semua artikel</a><a href="/belajar/clash-detection-dan-bcf/">Clash detection dan BCF</a><a href="/belajar/format-ifc/">Mengenal format IFC</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="https://litebim.octonaut.id/">LiteBIM</a>
+<a href="https://studio.octonaut.id/">Octopus Studio</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk keputusan proyek, pakai peraturan, SNI, dan dokumen kontrak yang berlaku.</span></div>
+</footer>
+
+</div>
+</body>
+</html>
