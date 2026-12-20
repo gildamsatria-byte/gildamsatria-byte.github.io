@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (u.hostname === 'octonaut.id' && u.pathname === '/kalkulator/' && a.dataset.cta) {
+      gtag('event', 'klik_cta_kalkulator', { posisi: a.dataset.cta, halaman: location.pathname });
+      return;
+    }
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gambar kerja arsitektur: isi set, skala, dan penomoran</title>
+<meta name="description" content="Isi satu set gambar kerja arsitektur, skala yang lazim, penomoran lembar, kop gambar, konvensi garis dan notasi, revisi, dan daftar periksa sebelum terbit.">
+<link rel="canonical" href="https://octonaut.id/belajar/gambar-kerja-arsitektur/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/gambar-kerja-arsitektur/">
+<meta property="og:title" content="Gambar kerja arsitektur: isi set, skala, dan penomoran">
+<meta property="og:description" content="Isi satu set gambar kerja arsitektur, skala yang lazim, penomoran lembar, kop gambar, konvensi garis dan notasi, revisi, dan daftar periksa sebelum terbit.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Gambar kerja arsitektur: isi satu set gambar, skala, penomoran lembar, dan revisi", "description": "Isi satu set gambar kerja arsitektur, skala yang lazim, penomoran lembar, kop gambar, konvensi garis dan notasi, revisi, dan daftar periksa sebelum terbit.", "inLanguage": "id-ID", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "author": {"@type": "Person", "@id": "https://octonaut.id/penulis/gildam-satria/#person", "name": "Gildam Satria", "honorificPrefix": "Ar.", "honorificSuffix": "S.T., M.T., IPM, IAI", "jobTitle": "Arsitek", "url": "https://octonaut.id/penulis/gildam-satria/", "sameAs": ["https://www.linkedin.com/in/gildam-satria-751ba28b/"], "worksFor": {"@id": "https://octonaut.id/#org"}}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/logo.png"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/gambar-kerja-arsitektur/", "about": [{"@type": "Thing", "name": "SKKNI Arsitektur unit 012 Membuat Gambar Arsitektur"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Berapa skala gambar kerja rumah tinggal?", "acceptedAnswer": {"@type": "Answer", "text": "Denah, tampak, dan potongan biasanya 1:100 atau 1:50. Untuk rumah kecil, 1:50 sering lebih jelas. Pembesaran toilet dan tangga 1:50 sampai 1:20, dan detail 1:10 sampai 1:2."}}, {"@type": "Question", "name": "Apa beda gambar pra rancangan dan gambar kerja?", "acceptedAnswer": {"@type": "Answer", "text": "Gambar pra rancangan menunjukkan tata ruang dan bentuk untuk disetujui pemberi tugas. Gambar kerja memuat ukuran, material, detail, dan jadwal yang cukup untuk dibangun, ditenderkan, dan diajukan untuk PBG."}}, {"@type": "Question", "name": "Siapa yang boleh menandatangani gambar kerja?", "acceptedAnswer": {"@type": "Answer", "text": "Menurut PP 15/2021 Pasal 9 ayat (3), tahap gambar kerja memerlukan lisensi arsitek. Juru gambar boleh menggambar, tetapi tanggung jawab dokumen ada pada arsitek berlisensi."}}, {"@type": "Question", "name": "Apa itu shop drawing?", "acceptedAnswer": {"@type": "Answer", "text": "Gambar kerja pelaksanaan yang dibuat kontraktor untuk menunjukkan cara sebuah pekerjaan akan dibuat dan dipasang. Arsitek memeriksanya selama pengawasan berkala (PP 15/2021 Pasal 15 ayat (3))."}}, {"@type": "Question", "name": "Apa itu gambar as built?", "acceptedAnswer": {"@type": "Answer", "text": "Gambar yang menunjukkan kondisi bangunan sesuai yang benar-benar terbangun, termasuk perubahan selama konstruksi. Dipakai untuk serah terima, perawatan, dan renovasi berikutnya."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Octonaut Academy", "item": "https://octonaut.id/academy/"}, {"@type": "ListItem", "position": 3, "name": "Jalur Arsitek", "item": "https://octonaut.id/academy/arsitek/"}, {"@type": "ListItem", "position": 4, "name": "Gambar kerja arsitektur: isi satu set gambar, skala, penomoran lembar, dan revisi", "item": "https://octonaut.id/belajar/gambar-kerja-arsitektur/"}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/academy/" aria-current="page">Octonaut Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/academy/">Octonaut Academy</a> / <a href="/academy/arsitek/">Jalur Arsitek</a> / <a href="/academy/arsitek/#unit-012">Unit 012</a></div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">SKKNI ARSITEK · UNIT 012</span>
+<h1>Gambar kerja arsitektur: isi satu set gambar, skala, penomoran lembar, dan revisi</h1>
+<p class="lede">Gambar kerja adalah bahasa antara arsitek dan pelaksana. Kontraktor membangun apa yang tergambar, bukan apa yang dimaksud. Artikel ini membahas isi satu set gambar kerja arsitektur dan kebiasaan yang membuatnya mudah dibaca, apa pun aplikasi gambarnya.</p>
+<div class="meta"><span>Ditulis oleh <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> · <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">LinkedIn</a></span><span>Diperbarui 20 Desember 2026</span><span>Unit SKKNI N.71ARS00.012.1</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+
+<div class="note"><strong>Ringkasnya:</strong> satu set gambar kerja berisi gambar umum (daftar lembar, situasi, rencana tapak), denah, tampak, potongan, pembesaran, detail, dan jadwal. Pilih skala yang cukup untuk informasi yang ingin disampaikan, beri nomor lembar yang konsisten, isi kop gambar dengan lengkap, dan kelola revisi dengan nomor dan tanda yang jelas.</div>
+
+<p>Unit 012 SKKNI Arsitektur meminta arsitek atau juru gambar menyiapkan, menggambar, dan mendokumentasikan gambar arsitektur. Menurut <a href="https://peraturan.bpk.go.id/Details/161845/pp-no-15-tahun-2021" target="_blank" rel="noopener">PP No. 15 Tahun 2021</a> Pasal 9, gambar kerja adalah tahap keempat perancangan bangunan gedung, sesudah pengembangan rancangan. Tahap ini memerlukan lisensi arsitek (Pasal 9 ayat (3)), karena gambar kerja dipakai untuk PBG, tender, dan pelaksanaan. Untuk PBG, dokumen rencana teknis arsitektur memuat antara lain gambar situasi, rencana tapak, denah, potongan, tampak, dan detail, sesuai <a href="https://peraturan.bpk.go.id/Details/161846/pp-no-16-tahun-2021" target="_blank" rel="noopener">PP No. 16 Tahun 2021 tentang Bangunan Gedung</a>.</p>
+
+<h2>Isi satu set gambar kerja arsitektur</h2>
+<div class="tw"><table>
+<thead><tr><th>Kelompok</th><th>Gambar</th><th class="n">Skala yang lazim</th></tr></thead>
+<tbody>
+<tr><td>Umum</td><td>Sampul, daftar lembar, catatan umum, legenda simbol dan material</td><td class="n">tanpa skala</td></tr>
+<tr><td>Tapak</td><td>Situasi, rencana tapak, rencana pagar dan perkerasan</td><td class="n">1:500 sampai 1:200</td></tr>
+<tr><td>Denah</td><td>Denah tiap lantai, denah atap, rencana plafon, rencana lantai (pola dan finishing)</td><td class="n">1:100 atau 1:50</td></tr>
+<tr><td>Tampak dan potongan</td><td>Empat tampak, potongan memanjang dan melintang</td><td class="n">1:100 atau 1:50</td></tr>
+<tr><td>Pembesaran</td><td>Denah dan tampak dalam toilet, dapur, tangga, ruang khusus</td><td class="n">1:50 sampai 1:20</td></tr>
+<tr><td>Detail</td><td>Potongan dinding, kusen, tangga dan railing, atap dan talang, sambungan material</td><td class="n">1:10 sampai 1:2</td></tr>
+<tr><td>Jadwal</td><td>Jadwal pintu dan jendela, jadwal finishing ruang, jadwal sanitair</td><td class="n">tabel</td></tr>
+</tbody></table></div>
+<p>Skala di atas mengikuti deret skala yang dianjurkan ISO 5455 (1:1, 1:2, 1:5, 1:10, 1:20, 1:50, 1:100, 1:200, 1:500, dan seterusnya). Untuk rumah tinggal kecil, denah 1:50 sering lebih jelas daripada 1:100 karena semua ukuran dan notasi muat tanpa berdesakan. Patokannya sederhana: pilih skala terkecil yang masih membuat setiap informasi terbaca.</p>
+
+<h2>Penomoran lembar</h2>
+<p>Nomor lembar memudahkan orang di lapangan menemukan gambar dari rujukan di lembar lain. Salah satu cara yang banyak dipakai adalah kode disiplin diikuti nomor seri:</p>
+<div class="tw"><table>
+<thead><tr><th>Seri</th><th>Isi</th></tr></thead>
+<tbody>
+<tr><td>A-000</td><td>Umum: sampul, daftar lembar, catatan, legenda</td></tr>
+<tr><td>A-100</td><td>Tapak dan denah</td></tr>
+<tr><td>A-200</td><td>Tampak</td></tr>
+<tr><td>A-300</td><td>Potongan</td></tr>
+<tr><td>A-400</td><td>Pembesaran</td></tr>
+<tr><td>A-500</td><td>Detail</td></tr>
+<tr><td>A-600</td><td>Jadwal</td></tr>
+</tbody></table></div>
+<p>Disiplin lain memakai huruf lain, misalnya S untuk struktur, M untuk mekanikal, E untuk elektrikal, dan P untuk plambing. Pola persisnya bebas, asal konsisten di seluruh proyek dan disepakati semua disiplin.</p>
+
+<h2>Kop gambar</h2>
+<p>Kop gambar (title block) adalah identitas setiap lembar. Isi minimalnya:</p>
+<ul>
+<li>Nama proyek, lokasi, dan pemberi tugas.</li>
+<li>Nama biro atau arsitek penanggung jawab, beserta ruang tanda tangan.</li>
+<li>Judul gambar, nomor lembar, dan skala.</li>
+<li>Tanggal terbit, nomor revisi, dan status (misalnya untuk persetujuan, untuk PBG, untuk tender, atau untuk konstruksi).</li>
+<li>Paraf penggambar dan pemeriksa.</li>
+</ul>
+<p>Status penting karena gambar yang sama bisa terbit beberapa kali. Pelaksana hanya boleh membangun dari gambar berstatus untuk konstruksi.</p>
+
+<h2>Konvensi yang membuat gambar mudah dibaca</h2>
+<ul>
+<li><strong>Tebal garis.</strong> Elemen yang terpotong digambar paling tebal, elemen yang terlihat lebih tipis, dan garis bantu paling tipis. Prinsip umum gambar teknik ini dijabarkan dalam seri ISO 128.</li>
+<li><strong>Grid dan as.</strong> Gunakan grid yang sama dengan gambar struktur, dengan penamaan yang sama.</li>
+<li><strong>Peil.</strong> Tetapkan satu titik ±0,00 (biasanya lantai dasar) dan tulis peil setiap lantai, teras, dan halaman terhadap titik itu.</li>
+<li><strong>Ukuran.</strong> Ukuran berantai ke as, ukuran bukaan, dan ukuran total. Jangan menyuruh pelaksana menjumlahkan sendiri.</li>
+<li><strong>Penanda.</strong> Nomor ruang, kode pintu dan jendela, simbol potongan, dan penanda detail yang merujuk ke nomor lembar.</li>
+<li><strong>Arsiran dan legenda.</strong> Setiap arsiran material punya arti di legenda.</li>
+</ul>
+
+<h2>Revisi dan dokumentasi</h2>
+<p>Gambar kerja hampir pasti direvisi. Yang membuatnya aman adalah jejak revisi yang jelas:</p>
+<ol class="steps">
+<li>Beri tanda awan di bagian yang berubah dan segitiga bernomor revisi.</li>
+<li>Catat di tabel revisi pada kop: nomor, tanggal, uraian singkat perubahan.</li>
+<li>Terbitkan ulang lembar yang berubah dengan surat pengantar (transmittal) yang menyebut lembar dan revisinya.</li>
+<li>Arsipkan setiap terbitan sebagai PDF bertanggal, jangan hanya menyimpan berkas kerja terakhir.</li>
+</ol>
+<p>Selama konstruksi, pelaksana membuat gambar kerja pelaksanaan (shop drawing) yang diperiksa arsitek, dan di akhir proyek arsitek dapat meminta gambar sesuai terbangun (as built drawing). Keduanya disebut sebagai hak arsitek dalam pengawasan berkala di PP 15/2021 Pasal 15 ayat (3).</p>
+
+<h2>Daftar periksa sebelum terbit</h2>
+<ol class="steps">
+<li>Semua lembar di daftar lembar ada, dan semua lembar yang ada tercantum di daftar.</li>
+<li>Setiap penanda potongan dan detail merujuk ke lembar yang benar.</li>
+<li>Grid, peil, dan nama lantai sama dengan gambar struktur dan MEP.</li>
+<li>Kode pintu dan jendela di denah cocok dengan jadwal pintu dan jendela.</li>
+<li>Ukuran berantai dijumlahkan sama dengan ukuran total.</li>
+<li>Kop gambar lengkap, status dan revisi benar, dan sudah diparaf pemeriksa.</li>
+</ol>
+<p>Bila gambar dibuat dari model BIM, sebagian pemeriksaan ini lebih mudah karena denah, tampak, potongan, dan jadwal berasal dari model yang sama. Tetapi notasi, ukuran, dan kelengkapan lembar tetap harus diperiksa seperti gambar biasa. Contoh urutan kerjanya ada di artikel <a href="/belajar/mulai-litebim/">membuat model rumah dua lantai</a>.</p>
+<div class="note"><strong>Latihan.</strong> Susun daftar lembar gambar kerja arsitektur untuk rumah dua lantai: nomor lembar, judul, dan skala. Lalu buat jadwal pintu dan jendela yang kodenya cocok dengan denah Anda.</div>
+
+<section class="quiz faq" aria-label="Pertanyaan umum">
+<h2>Pertanyaan yang sering diajukan</h2>
+<details><summary>Berapa skala gambar kerja rumah tinggal?</summary><p>Denah, tampak, dan potongan biasanya 1:100 atau 1:50. Untuk rumah kecil, 1:50 sering lebih jelas. Pembesaran toilet dan tangga 1:50 sampai 1:20, dan detail 1:10 sampai 1:2.</p></details>
+<details><summary>Apa beda gambar pra rancangan dan gambar kerja?</summary><p>Gambar pra rancangan menunjukkan tata ruang dan bentuk untuk disetujui pemberi tugas. Gambar kerja memuat ukuran, material, detail, dan jadwal yang cukup untuk dibangun, ditenderkan, dan diajukan untuk PBG.</p></details>
+<details><summary>Siapa yang boleh menandatangani gambar kerja?</summary><p>Menurut PP 15/2021 Pasal 9 ayat (3), tahap gambar kerja memerlukan lisensi arsitek. Juru gambar boleh menggambar, tetapi tanggung jawab dokumen ada pada arsitek berlisensi.</p></details>
+<details><summary>Apa itu shop drawing?</summary><p>Gambar kerja pelaksanaan yang dibuat kontraktor untuk menunjukkan cara sebuah pekerjaan akan dibuat dan dipasang. Arsitek memeriksanya selama pengawasan berkala (PP 15/2021 Pasal 15 ayat (3)).</p></details>
+<details><summary>Apa itu gambar as built?</summary><p>Gambar yang menunjukkan kondisi bangunan sesuai yang benar-benar terbangun, termasuk perubahan selama konstruksi. Dipakai untuk serah terima, perawatan, dan renovasi berikutnya.</p></details>
+</section>
+
+<aside class="note">Artikel ini mendukung unit <a href="/academy/arsitek/#unit-012">N.71ARS00.012.1 Membuat Gambar Arsitektur</a> di SKKNI bidang Arsitektur (<a href="https://jdih.kemnaker.go.id/peraturan/detail/3037/keputusan-menteri-ketenagakerjaan-nomor-120-tahun-2026" target="_blank" rel="noopener">Kepmenaker No. 120 Tahun 2026</a>). Materi ringkas, latihan, video, dan rujukan unit ada di <a href="/academy/arsitek/">Jalur Arsitek</a>. Octonaut Academy adalah media belajar mandiri, bukan pelatihan atau sertifikasi resmi.</aside>
+
+<aside class="cta-kalk" aria-label="Kalkulator lahan"><p><strong>Merancang rumah atau bangunan kecil?</strong> Cek batas luas bangunan (KDB, KLB, KDH, GSB) dan perkiraan biaya bangun lahan Anda di Kalkulator Octonaut, gratis tanpa login.</p><a href="/kalkulator/" data-cta="bawah">Buka kalkulator →</a></aside>
+
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<aside class="author-card" aria-label="Tentang penulis"><b>Tentang penulis.</b> <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> adalah arsitek yang menyusun aplikasi dan materi belajar Octonaut. <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">Profil LinkedIn</a>.</aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul>
+<li><a href="https://peraturan.bpk.go.id/Details/161845/pp-no-15-tahun-2021" target="_blank" rel="noopener">PP No. 15 Tahun 2021</a>, Pasal 9 dan Pasal 15 (JDIH BPK).</li>
+<li><a href="https://peraturan.bpk.go.id/Details/161846/pp-no-16-tahun-2021" target="_blank" rel="noopener">PP No. 16 Tahun 2021 tentang Bangunan Gedung</a>. Daftar dokumen rencana teknis arsitektur untuk PBG (situasi, rencana tapak, denah, potongan, tampak, detail) juga dirangkum dalam materi sosialisasi PBG dan SLF.</li>
+<li>ISO 5455 Technical drawings: Scales. ISO 128 (seri) Technical product documentation: General principles of representation. ISO 7519 Technical drawings: Construction drawings.</li>
+<li><a href="https://jdih.kemnaker.go.id/peraturan/detail/3037/keputusan-menteri-ketenagakerjaan-nomor-120-tahun-2026" target="_blank" rel="noopener">Kepmenaker No. 120 Tahun 2026</a> (SKKNI bidang Arsitektur), unit N.71ARS00.012.1.</li>
+<li>Pola penomoran lembar dan daftar periksa adalah susunan Octonaut dari praktik umum, bukan ketentuan peraturan.</li>
+</ul>
+</section>
+<div class="more"><a class="fill" href="/academy/arsitek/#unit-012">Unit 012 di Jalur Arsitek</a><a href="/belajar/">Semua artikel</a><a href="/belajar/mulai-litebim/">Membuat model rumah dua lantai</a><a href="/belajar/pbg-slf-simbg/">Alur PBG dan SLF</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="https://litebim.octonaut.id/">LiteBIM</a>
+<a href="https://studio.octonaut.id/">Octopus Studio</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk keputusan proyek, pakai peraturan, SNI, dan dokumen kontrak yang berlaku.</span></div>
+</footer>
+
+</div>
+</body>
+</html>

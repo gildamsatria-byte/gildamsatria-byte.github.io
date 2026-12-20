@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (u.hostname === 'octonaut.id' && u.pathname === '/kalkulator/' && a.dataset.cta) {
+      gtag('event', 'klik_cta_kalkulator', { posisi: a.dataset.cta, halaman: location.pathname });
+      return;
+    }
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mengelola proyek arsitektur: tahapan, kontrak, imbalan</title>
+<meta name="description" content="Cara arsitek mengelola proyek: menilai risiko sebelum menerima, tahapan layanan PP 15/2021, isi perjanjian kerja, imbalan jasa, dan tim multidisiplin.">
+<link rel="canonical" href="https://octonaut.id/belajar/mengelola-proyek-arsitektur/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/mengelola-proyek-arsitektur/">
+<meta property="og:title" content="Mengelola proyek arsitektur: tahapan, kontrak, imbalan">
+<meta property="og:description" content="Cara arsitek mengelola proyek: menilai risiko sebelum menerima, tahapan layanan PP 15/2021, isi perjanjian kerja, imbalan jasa, dan tim multidisiplin.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Mengelola proyek arsitektur: menilai proyek, tahapan layanan, perjanjian kerja, dan imbalan jasa", "description": "Cara arsitek mengelola proyek: menilai risiko sebelum menerima, tahapan layanan PP 15/2021, isi perjanjian kerja, imbalan jasa, dan tim multidisiplin.", "inLanguage": "id-ID", "datePublished": "2026-12-20", "dateModified": "2026-12-20", "author": {"@type": "Person", "@id": "https://octonaut.id/penulis/gildam-satria/#person", "name": "Gildam Satria", "honorificPrefix": "Ar.", "honorificSuffix": "S.T., M.T., IPM, IAI", "jobTitle": "Arsitek", "url": "https://octonaut.id/penulis/gildam-satria/", "sameAs": ["https://www.linkedin.com/in/gildam-satria-751ba28b/"], "worksFor": {"@id": "https://octonaut.id/#org"}}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/logo.png"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/mengelola-proyek-arsitektur/", "about": [{"@type": "Thing", "name": "SKKNI Arsitektur unit 002 Mengelola Proyek Arsitektur"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Apakah arsitek wajib memiliki STRA?", "acceptedAnswer": {"@type": "Answer", "text": "Ya. PP 15/2021 Pasal 30 ayat (1) mewajibkan setiap orang yang melakukan praktik arsitek memiliki Surat Tanda Registrasi Arsitek (STRA). STRA diterbitkan Dewan Arsitek Indonesia dan berlaku lima tahun (Pasal 32 ayat (5))."}}, {"@type": "Question", "name": "Apa beda STRA dan lisensi arsitek?", "acceptedAnswer": {"@type": "Answer", "text": "STRA adalah tanda registrasi untuk berpraktik. Lisensi adalah bukti tertulis sebagai penanggung jawab praktik arsitek dalam penyelenggaraan PBG atau perizinan lain (PP 15/2021 Pasal 1 angka 6). Lisensi diperlukan untuk tahap gambar kerja, pengadaan pelaksana, pengawasan berkala, dan evaluasi pasca huni."}}, {"@type": "Question", "name": "Berapa imbalan jasa arsitek?", "acceptedAnswer": {"@type": "Answer", "text": "UU 6/2017 dan PP 15/2021 tidak menetapkan angka. Imbalan disepakati dalam perjanjian kerja, bisa berupa persentase biaya konstruksi, tarif per m², borongan per tahap, atau tarif waktu. Tanyakan pedoman organisasi profesi yang berlaku ke IAI daerah Anda."}}, {"@type": "Question", "name": "Apa saja yang wajib tertulis dalam perjanjian kerja arsitek?", "acceptedAnswer": {"@type": "Answer", "text": "PP 15/2021 mewajibkan jenis layanan dan tahapan kerja (Pasal 3 ayat (2)), keterlibatan arsitek dalam pengadaan pelaksana (Pasal 14 ayat (4)), dan jenis dokumen atau risalah pengawasan berkala (Pasal 15 ayat (6)). Imbalan, jadwal, dan batas revisi sebaiknya juga ditulis."}}, {"@type": "Question", "name": "Apakah evaluasi pasca huni termasuk layanan standar arsitek?", "acceptedAnswer": {"@type": "Answer", "text": "Tidak otomatis. PP 15/2021 Pasal 9 ayat (2) menyebut evaluasi pasca huni dapat ditambahkan melalui perjanjian kerja khusus."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Octonaut Academy", "item": "https://octonaut.id/academy/"}, {"@type": "ListItem", "position": 3, "name": "Jalur Arsitek", "item": "https://octonaut.id/academy/arsitek/"}, {"@type": "ListItem", "position": 4, "name": "Mengelola proyek arsitektur: menilai proyek, tahapan layanan, perjanjian kerja, dan imbalan jasa", "item": "https://octonaut.id/belajar/mengelola-proyek-arsitektur/"}]}]}</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/academy/" aria-current="page">Octonaut Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/academy/">Octonaut Academy</a> / <a href="/academy/arsitek/">Jalur Arsitek</a> / <a href="/academy/arsitek/#unit-002">Unit 002</a></div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">SKKNI ARSITEK · UNIT 002</span>
+<h1>Mengelola proyek arsitektur: menilai proyek, tahapan layanan, perjanjian kerja, dan imbalan jasa</h1>
+<p class="lede">Banyak masalah proyek arsitektur bukan soal desain, tetapi soal lingkup yang kabur, revisi tanpa batas, dan imbalan yang tidak jelas. Artikel ini membahas cara mengelola proyek dari sisi arsitek: sebelum menerima pekerjaan, saat menyusun perjanjian kerja, sampai saat memimpin tim multidisiplin.</p>
+<div class="meta"><span>Ditulis oleh <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> · <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">LinkedIn</a></span><span>Diperbarui 20 Desember 2026</span><span>Unit SKKNI N.71ARS00.002.3</span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+
+<div class="note"><strong>Ringkasnya:</strong> nilai dulu potensi dan risiko proyek sebelum menerimanya. Tuliskan jenis layanan dan tahapannya di perjanjian kerja, karena itu diwajibkan PP 15/2021. Ikat imbalan jasa ke tahapan dan persetujuan pemberi tugas. Di proyek multidisiplin, tetapkan siapa memutuskan apa, dan catat setiap perubahan permintaan sebelum dikerjakan.</div>
+
+<p>Unit 002 SKKNI Arsitektur meminta arsitek mampu mengevaluasi potensi dan risiko proyek, memberikan layanan praktik arsitek berdasarkan kontrak, dan mengelola organisasi proyek multidisiplin. Ketiganya punya dasar hukum yang jelas: <a href="https://peraturan.bpk.go.id/Details/37643/uu-no-6-tahun-2017" target="_blank" rel="noopener">UU No. 6 Tahun 2017 tentang Arsitek</a> mengatur hak dan kewajiban arsitek dan pengguna jasa, sedangkan <a href="https://peraturan.bpk.go.id/Details/161845/pp-no-15-tahun-2021" target="_blank" rel="noopener">PP No. 15 Tahun 2021</a> mengatur standar kinerja dan tahapan layanannya.</p>
+
+<h2>1. Menilai proyek sebelum menerimanya</h2>
+<p>Keputusan terpenting sering diambil sebelum kontrak ditandatangani. Proyek yang anggarannya tidak masuk akal atau lahannya bermasalah akan menghabiskan waktu tim, berapa pun bagusnya rancangan. Pakai daftar berikut sebagai penilaian awal.</p>
+<div class="tw"><table>
+<thead><tr><th>Aspek</th><th>Yang ditanyakan</th><th>Tanda perlu hati-hati</th></tr></thead>
+<tbody>
+<tr><td>Pemberi tugas</td><td>Siapa yang memutuskan? Apa kebutuhan utamanya?</td><td>Pengambil keputusan berganti-ganti atau tidak pernah hadir.</td></tr>
+<tr><td>Lahan dan aturan</td><td>Status kepemilikan, KRK, fungsi yang diizinkan, KDB, KLB, KDH, GSB.</td><td>Sertifikat belum jelas atau fungsi yang diminta tidak sesuai tata ruang.</td></tr>
+<tr><td>Anggaran</td><td>Berapa dana untuk konstruksi dan berapa luas yang diinginkan?</td><td>Anggaran per m² jauh di bawah harga pasar setempat.</td></tr>
+<tr><td>Jadwal</td><td>Kapan bangunan harus dipakai? Apakah ada tenggat izin?</td><td>Waktu rancang dipadatkan sampai tidak ada ruang untuk koordinasi.</td></tr>
+<tr><td>Tim dan kewenangan</td><td>Apakah tim punya keahlian dan lisensi yang dibutuhkan?</td><td>Proyek butuh gambar kerja atau pengawasan berkala, tetapi belum ada arsitek berlisensi.</td></tr>
+<tr><td>Disiplin lain</td><td>Siapa perencana struktur, MEP, dan biaya? Siapa yang mengontrak mereka?</td><td>Pemberi tugas berharap arsitek "sekalian" mengerjakan semua disiplin tanpa biaya tambahan.</td></tr>
+</tbody></table></div>
+<p>Hasil penilaian ini tidak harus berupa ya atau tidak. Sering hasilnya adalah syarat: misalnya proyek diterima setelah pemberi tugas melengkapi data lahan, atau lingkup dibatasi sampai pra rancangan dulu. Untuk menilai peluang dan dampak risiko, pakai matriks risiko seperti di artikel <a href="/belajar/risiko-dan-peluang-proyek/">risiko dan peluang proyek</a>.</p>
+
+<h2>2. Lingkup layanan dan tahapannya</h2>
+<p>PP 15/2021 Pasal 2 ayat (3) menyebut enam lingkup layanan praktik arsitek: studi awal arsitektur, perancangan bangunan gedung dan lingkungannya, pelestarian, perancangan tata bangunan dan lingkungannya, penyusunan dokumen perencanaan teknis, dan pengawasan aspek arsitektur. Untuk perancangan bangunan gedung, Pasal 9 ayat (1) membaginya menjadi enam tahap. Evaluasi pasca huni bisa ditambahkan lewat perjanjian kerja khusus (Pasal 9 ayat (2)).</p>
+<div class="tw"><table>
+<thead><tr><th>Tahap (PP 15/2021)</th><th>Keluaran yang lazim</th><th>Keputusan pemberi tugas</th></tr></thead>
+<tbody>
+<tr><td>Studi awal (identifikasi dan kesimpulan)</td><td>Data lahan, aturan, kebutuhan ruang, kelayakan awal</td><td>Lanjut atau tidak, dan lingkup layanan</td></tr>
+<tr><td>Konsep rancangan</td><td>Program ruang, zonasi, gagasan massa</td><td>Arah rancangan</td></tr>
+<tr><td>Pra rancangan</td><td>Denah, tampak, potongan skematik, perkiraan biaya</td><td>Tata ruang dan luas</td></tr>
+<tr><td>Pengembangan rancangan</td><td>Sistem struktur, MEP, material, perkiraan biaya yang lebih rinci</td><td>Material dan sistem bangunan</td></tr>
+<tr><td>Gambar kerja</td><td>Set gambar kerja, spesifikasi teknis, daftar kuantitas</td><td>Dokumen untuk izin dan tender</td></tr>
+<tr><td>Pengadaan pelaksana konstruksi</td><td>Bantuan penjelasan dan evaluasi penawaran (sesuai perjanjian)</td><td>Pilihan kontraktor</td></tr>
+<tr><td>Pengawasan berkala</td><td>Catatan pengawasan, keputusan atas masalah lapangan</td><td>Persetujuan perubahan selama konstruksi</td></tr>
+</tbody></table></div>
+<p>Kolom keluaran dan keputusan di atas adalah susunan Octonaut dari praktik umum, bukan kutipan pasal. Yang ditegaskan PP 15/2021 adalah tolok ukurnya: sasaran tiap tahap terpenuhi lewat "mutu kedalaman informasi" dalam dokumen hasil kerja (Pasal 5 ayat (1)). Jadi setiap tahap sebaiknya ditutup dengan dokumen yang disetujui pemberi tugas sebelum tahap berikutnya dimulai.</p>
+<p>Ingat juga soal kewenangan. Tahap gambar kerja, pengadaan pelaksana, pengawasan berkala, dan evaluasi pasca huni memerlukan lisensi arsitek (Pasal 9 ayat (3)). Studi awal sampai pengembangan rancangan bisa dikerjakan tim, tetapi dokumen yang dipakai untuk PBG harus ditandatangani arsitek yang berwenang.</p>
+
+<h2>3. Isi perjanjian kerja</h2>
+<p>UU 6/2017 menyebut perjanjian kerja berkali-kali sebagai pegangan kedua pihak. Arsitek berhak menerima imbalan hasil kerja sesuai perjanjian kerja (Pasal 21 huruf d) dan wajib menyelesaikan pekerjaan sesuai perjanjian kerja (Pasal 22 huruf b). Pengguna jasa berhak mendapat layanan sesuai perjanjian (Pasal 24), dan wajib memberi data yang lengkap dan benar serta membayar imbalan jasa sesuai perjanjian (Pasal 25).</p>
+<p>PP 15/2021 menambahkan beberapa hal yang wajib tertulis: jenis layanan dan tahapan kerja (Pasal 3 ayat (2)), keterlibatan arsitek dalam pengadaan pelaksana (Pasal 14 ayat (4)), dan jenis dokumen atau risalah rapat pengawasan berkala (Pasal 15 ayat (6)). Di luar itu, daftar berikut adalah isi yang biasanya membuat proyek lebih tenang:</p>
+<ol class="steps">
+<li><strong>Para pihak dan wakilnya.</strong> Siapa yang berwenang menyetujui gambar atas nama pemberi tugas.</li>
+<li><strong>Lingkup dan tahapan.</strong> Tahap mana yang dikerjakan, dan apa yang tidak termasuk (misalnya interior, lansekap, atau perhitungan struktur).</li>
+<li><strong>Keluaran tiap tahap.</strong> Jenis gambar, skala, format berkas, dan jumlah salinan.</li>
+<li><strong>Jadwal dan titik persetujuan.</strong> Berapa lama pemberi tugas punya waktu untuk menyetujui sebelum jadwal bergeser.</li>
+<li><strong>Revisi.</strong> Berapa putaran revisi yang termasuk di tiap tahap, dan bagaimana perubahan besar dihitung.</li>
+<li><strong>Imbalan dan termin.</strong> Besar imbalan, cara menghitungnya, dan pembayaran yang diikat ke tahapan.</li>
+<li><strong>Pengawasan berkala.</strong> Frekuensi kunjungan dan bentuk laporannya.</li>
+<li><strong>Hak atas karya.</strong> UU 6/2017 Pasal 21 huruf c memberi arsitek hak kekayaan intelektual atas karyanya. Tuliskan apa yang boleh dilakukan pemberi tugas dengan gambar, misalnya membangun sekali di lahan itu.</li>
+<li><strong>Penghentian dan sengketa.</strong> Apa yang dibayar bila proyek berhenti di tengah jalan, dan cara menyelesaikan perselisihan.</li>
+</ol>
+
+<h2>4. Imbalan jasa</h2>
+<p>UU 6/2017 dan PP 15/2021 tidak menetapkan angka imbalan jasa. Besarnya disepakati dalam perjanjian kerja. Ada empat cara menghitung yang umum dipakai:</p>
+<div class="tw"><table>
+<thead><tr><th>Cara</th><th>Cocok untuk</th><th>Yang perlu diwaspadai</th></tr></thead>
+<tbody>
+<tr><td>Persentase dari biaya konstruksi</td><td>Proyek dengan anggaran konstruksi yang jelas</td><td>Tuliskan biaya mana yang dipakai: perkiraan saat kontrak atau nilai kontrak pelaksana.</td></tr>
+<tr><td>Tarif per m² luas lantai</td><td>Rumah tinggal dan bangunan sederhana</td><td>Sepakati definisi luas (apakah teras, carport, dan balkon dihitung).</td></tr>
+<tr><td>Borongan (lumsum) per tahap</td><td>Lingkup yang sudah sangat jelas</td><td>Perubahan lingkup harus dihitung terpisah.</td></tr>
+<tr><td>Tarif waktu (orang-jam atau orang-bulan)</td><td>Studi awal, konsultasi, atau lingkup yang belum jelas</td><td>Perlu catatan waktu yang rapi dan batas atas yang disepakati.</td></tr>
+</tbody></table></div>
+<p>Apa pun caranya, ikat pembayaran ke tahapan: misalnya uang muka saat kontrak, lalu termin setiap kali dokumen sebuah tahap disetujui. Dengan begitu pemberi tugas membayar untuk hasil yang sudah dilihat, dan arsitek tidak menanggung pekerjaan berbulan-bulan tanpa pembayaran. Ikatan Arsitek Indonesia sebagai organisasi profesi menyusun pedoman hubungan kerja arsitek dengan pengguna jasa. Tanyakan versi yang berlaku ke IAI daerah Anda sebelum menyusun penawaran.</p>
+
+<h2>5. Mengelola tim multidisiplin</h2>
+<p>Pada bangunan yang lebih besar dari rumah tinggal, arsitek biasanya menjadi koordinator perancangan. Tugasnya bukan mengerjakan semua disiplin, tetapi memastikan semua disiplin bekerja dari dasar yang sama.</p>
+<div class="tw"><table>
+<thead><tr><th>Yang ditetapkan</th><th>Contoh</th></tr></thead>
+<tbody>
+<tr><td>Siapa memutuskan apa</td><td>Arsitek memutuskan tata ruang dan material; perencana struktur memutuskan dimensi kolom dan balok; pemberi tugas memutuskan anggaran.</td></tr>
+<tr><td>Dasar bersama</td><td>Grid, peil lantai, nama lantai, titik nol koordinat, dan format berkas (misalnya IFC) yang sama.</td></tr>
+<tr><td>Jadwal koordinasi</td><td>Rapat rutin, misalnya dua mingguan, dengan notulen yang mencatat keputusan, penanggung jawab, dan tenggat.</td></tr>
+<tr><td>Pertukaran dokumen</td><td>Satu folder atau CDE bersama, penamaan berkas yang seragam, dan status dokumen (draf, untuk koordinasi, disetujui).</td></tr>
+</tbody></table></div>
+<p>Matriks tanggung jawab seperti RACI membantu di sini. Lihat contohnya di artikel <a href="/belajar/tim-bim-peran-dan-raci/">tim BIM, peran, dan RACI</a> dan cara kerja folder bersama di artikel <a href="/belajar/common-data-environment-cde/">common data environment</a>.</p>
+
+<h2>6. Mengendalikan perubahan permintaan</h2>
+<p>Perubahan permintaan adalah hal biasa. Yang membuat proyek rugi adalah perubahan yang langsung dikerjakan tanpa dicatat. Biasakan alur sederhana ini:</p>
+<ol class="steps">
+<li>Catat permintaan perubahan: tanggal, siapa yang meminta, dan apa yang diminta.</li>
+<li>Nilai dampaknya terhadap gambar yang sudah disetujui, biaya konstruksi, jadwal, dan imbalan jasa.</li>
+<li>Kirim penilaian itu ke pemberi tugas dan minta persetujuan tertulis.</li>
+<li>Kerjakan setelah disetujui, lalu beri nomor revisi pada gambar yang berubah.</li>
+</ol>
+<div class="note"><strong>Latihan.</strong> Ambil satu proyek rumah tinggal (nyata atau rekaan). Tuliskan penilaian awal enam aspek di atas, pilih cara menghitung imbalan jasa yang paling cocok beserta alasannya, lalu susun jadwal termin pembayaran yang diikat ke tahapan PP 15/2021.</div>
+
+<section class="quiz faq" aria-label="Pertanyaan umum">
+<h2>Pertanyaan yang sering diajukan</h2>
+<details><summary>Apakah arsitek wajib memiliki STRA?</summary><p>Ya. PP 15/2021 Pasal 30 ayat (1) mewajibkan setiap orang yang melakukan praktik arsitek memiliki Surat Tanda Registrasi Arsitek (STRA). STRA diterbitkan Dewan Arsitek Indonesia dan berlaku lima tahun (Pasal 32 ayat (5)).</p></details>
+<details><summary>Apa beda STRA dan lisensi arsitek?</summary><p>STRA adalah tanda registrasi untuk berpraktik. Lisensi adalah bukti tertulis sebagai penanggung jawab praktik arsitek dalam penyelenggaraan PBG atau perizinan lain (PP 15/2021 Pasal 1 angka 6). Lisensi diperlukan untuk tahap gambar kerja, pengadaan pelaksana, pengawasan berkala, dan evaluasi pasca huni.</p></details>
+<details><summary>Berapa imbalan jasa arsitek?</summary><p>UU 6/2017 dan PP 15/2021 tidak menetapkan angka. Imbalan disepakati dalam perjanjian kerja, bisa berupa persentase biaya konstruksi, tarif per m², borongan per tahap, atau tarif waktu. Tanyakan pedoman organisasi profesi yang berlaku ke IAI daerah Anda.</p></details>
+<details><summary>Apa saja yang wajib tertulis dalam perjanjian kerja arsitek?</summary><p>PP 15/2021 mewajibkan jenis layanan dan tahapan kerja (Pasal 3 ayat (2)), keterlibatan arsitek dalam pengadaan pelaksana (Pasal 14 ayat (4)), dan jenis dokumen atau risalah pengawasan berkala (Pasal 15 ayat (6)). Imbalan, jadwal, dan batas revisi sebaiknya juga ditulis.</p></details>
+<details><summary>Apakah evaluasi pasca huni termasuk layanan standar arsitek?</summary><p>Tidak otomatis. PP 15/2021 Pasal 9 ayat (2) menyebut evaluasi pasca huni dapat ditambahkan melalui perjanjian kerja khusus.</p></details>
+</section>
+
+<aside class="note">Artikel ini mendukung unit <a href="/academy/arsitek/#unit-002">N.71ARS00.002.3 Mengelola Proyek Arsitektur</a> di SKKNI bidang Arsitektur (<a href="https://jdih.kemnaker.go.id/peraturan/detail/3037/keputusan-menteri-ketenagakerjaan-nomor-120-tahun-2026" target="_blank" rel="noopener">Kepmenaker No. 120 Tahun 2026</a>). Materi ringkas, latihan, video, dan rujukan unit ada di <a href="/academy/arsitek/">Jalur Arsitek</a>. Octonaut Academy adalah media belajar mandiri, bukan pelatihan atau sertifikasi resmi.</aside>
+
+<aside class="cta-kalk" aria-label="Kalkulator lahan"><p><strong>Merancang rumah atau bangunan kecil?</strong> Cek batas luas bangunan (KDB, KLB, KDH, GSB) dan perkiraan biaya bangun lahan Anda di Kalkulator Octonaut, gratis tanpa login.</p><a href="/kalkulator/" data-cta="bawah">Buka kalkulator →</a></aside>
+
+<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat tutorial langkah demi langkah aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton tutorial lengkap di YouTube <small>@octonautid</small></span></a></aside>
+<aside class="author-card" aria-label="Tentang penulis"><b>Tentang penulis.</b> <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> adalah arsitek yang menyusun aplikasi dan materi belajar Octonaut. <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">Profil LinkedIn</a>.</aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul>
+<li><a href="https://peraturan.bpk.go.id/Details/37643/uu-no-6-tahun-2017" target="_blank" rel="noopener">UU No. 6 Tahun 2017 tentang Arsitek</a>, Pasal 4, 21, 22, 24, dan 25 (JDIH BPK).</li>
+<li><a href="https://peraturan.bpk.go.id/Details/161845/pp-no-15-tahun-2021" target="_blank" rel="noopener">PP No. 15 Tahun 2021</a> tentang Peraturan Pelaksanaan UU Arsitek, Pasal 1, 2, 3, 5, 9, 14, 15, 30, dan 32 (JDIH BPK). Teks per pasal juga bisa dibaca di <a href="https://pasal.id/peraturan/pp/pp-no-15-tahun-2021" target="_blank" rel="noopener">pasal.id</a>.</li>
+<li><a href="https://jdih.kemnaker.go.id/peraturan/detail/3037/keputusan-menteri-ketenagakerjaan-nomor-120-tahun-2026" target="_blank" rel="noopener">Kepmenaker No. 120 Tahun 2026</a> (SKKNI bidang Arsitektur), unit N.71ARS00.002.3 Mengelola Proyek Arsitektur.</li>
+<li>Kolom keluaran tiap tahap, cara menghitung imbalan, dan daftar isi perjanjian adalah susunan Octonaut dari praktik umum, bukan kutipan peraturan.</li>
+</ul>
+</section>
+<div class="more"><a class="fill" href="/academy/arsitek/#unit-002">Unit 002 di Jalur Arsitek</a><a href="/belajar/">Semua artikel</a><a href="/belajar/risiko-dan-peluang-proyek/">Risiko dan peluang proyek</a><a href="/belajar/manajemen-kontrak-konstruksi/">Manajemen kontrak konstruksi</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="https://litebim.octonaut.id/">LiteBIM</a>
+<a href="https://studio.octonaut.id/">Octopus Studio</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk keputusan proyek, pakai peraturan, SNI, dan dokumen kontrak yang berlaku.</span></div>
+</footer>
+
+</div>
+</body>
+</html>
