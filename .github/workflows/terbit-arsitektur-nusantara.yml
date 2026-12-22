@@ -1,0 +1,48 @@
+name: Terbitkan seri Arsitektur Nusantara
+
+# Menerbitkan artikel seri Arsitektur Nusantara sesuai jadwal di
+# _terjadwal/nusantara/publish.py (tanggal di zona Asia/Jakarta).
+# Jalan setiap hari pukul 00.01 WIB, dengan cadangan pukul 06.00 WIB.
+on:
+  schedule:
+    - cron: '1 17 * * *'
+    - cron: '0 23 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: terbit-arsitektur-nusantara
+  cancel-in-progress: false
+
+jobs:
+  terbit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Terbitkan artikel yang sudah jadwalnya
+        run: python3 _terjadwal/nusantara/publish.py
+      - name: Commit dan push bila ada perubahan
+        id: push
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then
+            echo "Tidak ada artikel baru."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A belajar sitemap.xml llms.txt academy/arsitek/index.html
+          git commit -m "Terbitkan seri Arsitektur Nusantara $(TZ=Asia/Jakarta date +%F)"
+          git push
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+      - name: Minta GitHub Pages membangun ulang situs
+        if: steps.push.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Permintaan build Pages gagal; situs dibangun pada push berikutnya."
