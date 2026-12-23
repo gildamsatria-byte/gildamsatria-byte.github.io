@@ -21,29 +21,29 @@ TOTAL = 24
 
 SCHEDULE = [
     ('arsitektur-nusantara', '2026-12-23'),
-    ('rumah-joglo', '2026-12-28'),
-    ('rumah-panggung', '2026-12-31'),
-    ('rumah-gadang', '2027-01-04'),
-    ('tongkonan', '2027-01-07'),
-    ('maclaine-pont-dan-karsten', '2027-01-11'),
-    ('rumah-kayu-tahan-gempa', '2027-01-14'),
-    ('rumah-adat-nias', '2027-01-18'),
-    ('sejarah-arsitektur-indonesia', '2027-01-21'),
-    ('mbaru-niang-wae-rebo', '2027-01-25'),
-    ('atap-dan-tritisan-rumah-tropis', '2027-01-28'),
-    ('rumah-honai', '2027-02-01'),
-    ('soejoedi-dan-gedung-dpr-mpr', '2027-02-04'),
-    ('masjid-agung-demak-dan-atap-tumpang', '2027-02-08'),
-    ('friedrich-silaban-dan-masjid-istiqlal', '2027-02-11'),
-    ('rumah-betang-dan-lamin', '2027-02-15'),
-    ('ventilasi-silang', '2027-02-18'),
-    ('rumah-adat-bugis', '2027-02-22'),
-    ('model-rumah-joglo-di-litebim', '2027-02-25'),
-    ('rumah-bali-asta-kosala-kosali', '2027-03-01'),
-    ('rumah-bambu-dan-kayu', '2027-03-04'),
-    ('mangunwijaya-dan-kampung-kali-code', '2027-03-08'),
-    ('rumah-tropis-tipe-36', '2027-03-11'),
-    ('hbim-dan-cagar-budaya', '2027-03-15'),
+    ('rumah-joglo', '2026-12-24'),
+    ('rumah-panggung', '2026-12-25'),
+    ('rumah-gadang', '2026-12-26'),
+    ('tongkonan', '2026-12-27'),
+    ('maclaine-pont-dan-karsten', '2026-12-28'),
+    ('rumah-kayu-tahan-gempa', '2026-12-29'),
+    ('rumah-adat-nias', '2026-12-30'),
+    ('sejarah-arsitektur-indonesia', '2026-12-31'),
+    ('mbaru-niang-wae-rebo', '2027-01-01'),
+    ('atap-dan-tritisan-rumah-tropis', '2027-01-02'),
+    ('rumah-honai', '2027-01-03'),
+    ('soejoedi-dan-gedung-dpr-mpr', '2027-01-04'),
+    ('masjid-agung-demak-dan-atap-tumpang', '2027-01-05'),
+    ('friedrich-silaban-dan-masjid-istiqlal', '2027-01-06'),
+    ('rumah-betang-dan-lamin', '2027-01-07'),
+    ('ventilasi-silang', '2027-01-08'),
+    ('rumah-adat-bugis', '2027-01-09'),
+    ('model-rumah-joglo-di-litebim', '2027-01-10'),
+    ('rumah-bali-asta-kosala-kosali', '2027-01-11'),
+    ('rumah-bambu-dan-kayu', '2027-01-12'),
+    ('mangunwijaya-dan-kampung-kali-code', '2027-01-13'),
+    ('rumah-tropis-tipe-36', '2027-01-14'),
+    ('hbim-dan-cagar-budaya', '2027-01-15'),
 ]
 assert len(SCHEDULE) == TOTAL
 HUB = 'arsitektur-nusantara'
@@ -114,11 +114,11 @@ def hub_list(arts, live):
         a = arts[slug]
         items.append(f'<li><a href="/belajar/{slug}/">{esc(a["h1"])}</a></li>')
     rest = TOTAL - len(live)
-    tail = (f'<p>{rest} bagian lagi terbit setiap Senin dan Kamis. Daftar ini bertambah setiap kali bagian baru terbit.</p>'
+    tail = (f'<p>{rest} bagian lagi terbit setiap hari. Daftar ini bertambah setiap kali bagian baru terbit.</p>'
             if rest else '')
     if not items:
         return ('<section aria-label="Daftar seri"><h2>Daftar bagian seri</h2>'
-                f'<p>Ini bagian pertama dari {TOTAL} bagian seri Arsitektur Nusantara. Bagian berikutnya terbit setiap Senin dan Kamis, mulai dari rumah joglo.</p></section>')
+                f'<p>Ini bagian pertama dari {TOTAL} bagian seri Arsitektur Nusantara. Bagian berikutnya terbit setiap hari, mulai besok dengan rumah joglo.</p></section>')
     return '<section aria-label="Daftar seri"><h2>Daftar bagian seri</h2><ol>' + ''.join(items) + '</ol>' + tail + '</section>'
 
 
@@ -287,7 +287,7 @@ def update_index(arts, live):
         for s, _ in SCHEDULE if s in live)
     block = (f'{start}\n<section class="group" id="arsitektur-nusantara">\n<h2>Seri Arsitektur Nusantara</h2>\n'
              f'<p>Rumah adat, prinsip rumah tropis, dan tokoh arsitek Indonesia dibaca dari sudut arsitek: struktur, ukuran, iklim, dan pelajarannya untuk merancang hari ini. '
-             f'{len(live)} dari {TOTAL} bagian sudah terbit, bagian baru setiap Senin dan Kamis. Bagian dari <a href="/academy/arsitek/">Jalur Arsitek</a>.</p>\n'
+             f'{len(live)} dari {TOTAL} bagian sudah terbit, bagian baru setiap hari. Bagian dari <a href="/academy/arsitek/">Jalur Arsitek</a>.</p>\n'
              f'<div class="posts">\n{cards}</div>\n</section>\n{end}')
 
     def fn(s):
