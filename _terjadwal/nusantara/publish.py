@@ -48,6 +48,36 @@ SCHEDULE = [
 assert len(SCHEDULE) == TOTAL
 HUB = 'arsitektur-nusantara'
 
+# Short YouTube pasangan tiap artikel (urutan = nomor bagian), playlist seri.
+PLAYLIST = 'https://www.youtube.com/playlist?list=PLBp3xUXX9Ec0'
+VIDEOS = [
+    ('WEijhdFV7oQ', '2026-12-22T18:45:15-08:00', 'Kenapa Rumah Adat Beratap Besar & Berkaki? 5 Cirinya'),
+    ('1qJWrp2MWDs', '2026-12-22T18:47:45-08:00', 'Rahasia Struktur Rumah Joglo: Soko Guru & Tumpang Sari'),
+    ('t2GCvdiAUIM', '2026-12-22T19:27:26-08:00', 'Kenapa Rumah Adat Pakai Panggung? 5 Alasannya'),
+    ('Y2e-_v6dlxc', '2026-12-22T19:28:05-08:00', 'Di Balik Atap Rumah Gadang: 5 Rahasia Strukturnya'),
+    ('JMAM0mBmRFI', '2026-12-22T19:30:29-08:00', 'Kenapa Atap Tongkonan Seperti Perahu? Rumah Toraja'),
+    ('ADIcPQiL__0', '2026-12-22T19:29:04-08:00', 'Atap Adat, Teknik Modern: Aula ITB & Pasar Gede Solo'),
+    ('SFUZuitBBhk', '2026-12-22T19:29:37-08:00', 'Rumah Kayu Kebal Gempa? 5 Pelajaran dan Batasnya'),
+    ('yHTsdSGvBdw', '2026-12-22T19:30:57-08:00', 'Kenapa Tiang Rumah Nias Dipasang Miring? 5 Kuncinya'),
+    ('sFrb11xzOl4', '2026-12-22T19:31:26-08:00', 'Dari Rumah Tiang sampai Istiqlal: 5 Masa Arsitektur Indonesia'),
+    ('OJZ3qxNNb5s', '2026-12-22T19:32:15-08:00', 'Rumah Kerucut 5 Lantai? Mbaru Niang Wae Rebo'),
+    ('nnDVsGXuH4k', '2026-12-22T19:32:44-08:00', 'Rumah Tropis Mulai dari Atap: Cara Hitung Tritisan'),
+    ('7Zlb3AwPMAI', '2026-12-22T19:33:10-08:00', 'Rumah Tanpa Jendela di Pegunungan? Honai Papua'),
+    ('YRsIUCWhmHA', '2026-12-22T19:33:41-08:00', 'Atap Gedung DPR Tanpa Tiang? Ide dari Cetakan Serabi'),
+    ('4fK79zZLR_c', '2026-12-22T19:34:37-08:00', 'Masjid Tanpa Kubah, Atapnya Bersusun: Masjid Agung Demak'),
+    ('LOzSpNUknwI', '2026-12-22T19:35:04-08:00', 'Masjid Raksasa Tanpa AC? Gagasan Silaban di Istiqlal'),
+    ('FWuIx7worus', '2026-12-22T19:35:30-08:00', 'Satu Rumah untuk Satu Kampung? Rumah Betang & Lamin'),
+    ('ZJT-DcYSJyU', '2026-12-22T19:35:56-08:00', 'Rumah Adat Sejuk Tanpa Mesin? 5 Kunci Ventilasi Silang'),
+    ('fIsbWTCA52Q', '2026-12-22T19:36:47-08:00', 'Rumah yang Bisa Pindah Alamat? Rumah Adat Bugis'),
+    ('SanMJ0WNnYw', '2026-12-22T19:37:17-08:00', 'Cara Memodelkan Rumah Joglo di LiteBIM: Soko Guru sampai RAB'),
+    ('LVqBpwAaJzY', '2026-12-22T19:37:47-08:00', 'Rumah Bali Diukur Pakai Tubuh? Asta Kosala Kosali'),
+    ('jREWXPxvP30', '2026-12-22T20:32:10-08:00', 'Rumah Bambu Pasti Cepat Rusak? 5 Kunci agar Awet'),
+    ('1keMrCdxdLo', '2026-12-22T20:32:42-08:00', 'Kampung Tepi Kali Raih Aga Khan? Mangunwijaya & Kali Code'),
+    ('B2JkCrByJdg', '2026-12-22T20:33:27-08:00', 'Rumah Tipe 36 Bisa Tetap Sejuk? 5 Prinsip Rumah Nusantara'),
+    ('mkDw9ojS-XQ', '2026-12-22T20:33:59-08:00', 'Bangunan Lama Diukur Jadi BIM? HBIM & Cagar Budaya'),
+]
+assert len(VIDEOS) == TOTAL
+
 UNITS = {
     '003': ('N.71ARS00.003.3', 'Melakukan Proses Perancangan Arsitektur'),
     '004': ('N.71ARS00.004.1', 'Melakukan Integrasi Pengetahuan Perancangan Arsitektur'),
@@ -144,6 +174,15 @@ def render(a, arts, live, gtag):
             {"@type": "ListItem", "position": 3, "name": "Arsitektur Nusantara", "item": f"{SITE}/belajar/{HUB}/"},
             {"@type": "ListItem", "position": 4, "name": a['h1'], "item": url}]},
     ]
+    vid, vup, vtitle = VIDEOS[a['no'] - 1]
+    graph.append({"@type": "VideoObject", "@id": f"https://www.youtube.com/watch?v={vid}", "name": vtitle,
+                  "description": f"Short 30 detik seri Arsitektur Nusantara bagian {a['no']}: {vtitle}. Pasangan artikel di octonaut.id.",
+                  "thumbnailUrl": [f"https://i.ytimg.com/vi/{vid}/hqdefault.jpg"], "uploadDate": vup, "duration": "PT30S",
+                  "contentUrl": f"https://www.youtube.com/watch?v={vid}", "embedUrl": f"https://www.youtube.com/embed/{vid}",
+                  "inLanguage": "id", "publisher": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/", "sameAs": ["https://www.youtube.com/@octonautid"]}})
+    video_html = (f'<section class="yt-videos" aria-label="Video singkat">\n<h2>Video singkat</h2>\n'
+                  f'<figure class="yt-video short"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/{vid}" title="{esc(vtitle)}" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>'
+                  f'<figcaption>{esc(vtitle)} · <a href="https://www.youtube.com/watch?v={vid}" target="_blank" rel="noopener">Tonton di YouTube</a> · <a href="{PLAYLIST}" target="_blank" rel="noopener">Semua 24 video seri ini</a></figcaption></figure>\n</section>')
     ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False).replace('</', '<\\/')
     facts = ''.join(f'<div><b>{esc(n)}</b><span>{esc(t)}</span></div>' for n, t in a['facts'])
     quiz = '\n'.join(f'<details><summary>{q}</summary><p>{ans}</p></details>' for q, ans in a['quiz'])
@@ -238,7 +277,9 @@ def render(a, arts, live, gtag):
 
 <aside class="cta-kalk" aria-label="Kalkulator lahan"><p><strong>Merancang rumah atau bangunan kecil?</strong> Cek batas luas bangunan (KDB, KLB, KDH, GSB) dan perkiraan biaya bangun lahan Anda di Kalkulator Octonaut, gratis tanpa login.</p><a href="/kalkulator/" data-cta="bawah">Buka kalkulator →</a></aside>
 
-<aside class="yt-cta"><p>Lebih mudah dengan video? Lihat video singkat arsitektur dan tutorial aplikasi Octonaut di YouTube.</p><a class="yt" href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Tonton di YouTube <small>@octonautid</small></span></a></aside>
+{video_html}
+
+<aside class="yt-cta"><p>Lebih mudah dengan video? Tonton ke-24 video singkat seri Arsitektur Nusantara dalam satu playlist di YouTube.</p><a class="yt" href="{PLAYLIST}" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Buka playlist <small>@octonautid</small></span></a></aside>
 <aside class="author-card" aria-label="Tentang penulis"><b>Tentang penulis.</b> <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> adalah arsitek yang menyusun aplikasi dan materi belajar Octonaut. <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">Profil LinkedIn</a>.</aside>
 <section class="sources">
 <h2>Sumber</h2>
