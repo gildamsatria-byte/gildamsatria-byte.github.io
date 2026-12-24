@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (u.hostname === 'octonaut.id' && u.pathname === '/kalkulator/' && a.dataset.cta) {
+      gtag('event', 'klik_cta_kalkulator', { posisi: a.dataset.cta, halaman: location.pathname });
+      return;
+    }
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rumah Panggung: Alasan Teknis, Kolong, dan Penerapannya · Octonaut</title>
+<meta name="description" content="Rumah panggung dari kursi arsitek: kenapa lantai diangkat, fungsi kolong, tinggi kolong, pondasi umpak, kekurangannya, dan cara memakainya di lahan banjir.">
+<link rel="canonical" href="https://octonaut.id/belajar/rumah-panggung/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/rumah-panggung/">
+<meta property="og:title" content="Rumah Panggung: Alasan Teknis, Kolong, dan Penerapannya · Octonaut">
+<meta property="og:description" content="Rumah panggung dari kursi arsitek: kenapa lantai diangkat, fungsi kolong, tinggi kolong, pondasi umpak, kekurangannya, dan cara memakainya di lahan banjir.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta property="article:published_time" content="2026-12-25">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Rumah panggung: kenapa lantai diangkat, apa guna kolong, dan kapan cocok dipakai hari ini", "description": "Rumah panggung dari kursi arsitek: kenapa lantai diangkat, fungsi kolong, tinggi kolong, pondasi umpak, kekurangannya, dan cara memakainya di lahan banjir.", "inLanguage": "id-ID", "datePublished": "2026-12-25", "dateModified": "2026-12-25", "author": {"@type": "Person", "@id": "https://octonaut.id/penulis/gildam-satria/#person", "name": "Gildam Satria", "honorificPrefix": "Ar.", "honorificSuffix": "S.T., M.T., IPM, IAI", "jobTitle": "Arsitek", "url": "https://octonaut.id/penulis/gildam-satria/", "sameAs": ["https://www.linkedin.com/in/gildam-satria-751ba28b/"], "worksFor": {"@id": "https://octonaut.id/#org"}}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/logo.png"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/rumah-panggung/", "isPartOf": {"@type": "CreativeWorkSeries", "name": "Seri Arsitektur Nusantara"}, "about": [{"@type": "Thing", "name": "Arsitektur nusantara"}, {"@type": "Thing", "name": "SKKNI Arsitektur unit 009 Mengevaluasi Integrasi Sistem Kinerja Lingkungan pada Rancangan Arsitektur"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Apa kelebihan rumah panggung?", "acceptedAnswer": {"@type": "Answer", "text": "Rumah panggung terhindar dari genangan, lantainya jauh dari tanah lembap, udara bisa mengalir di bawah lantai, dan rumah bisa berdiri di lereng atau rawa tanpa banyak mengubah tanah. Kolongnya juga bisa dipakai sebagai gudang, ruang kerja, atau parkir."}}, {"@type": "Question", "name": "Berapa tinggi kolong rumah panggung yang ideal?", "acceptedAnswer": {"@type": "Answer", "text": "Tidak ada satu angka. Contoh tradisional berkisar dari sekitar 75-100 cm pada rumah Kaili sampai 1-2 m pada Rumah Gadang. Tentukan dari muka banjir tertinggi dan fungsi kolongnya."}}, {"@type": "Question", "name": "Apa kekurangan rumah panggung?", "acceptedAnswer": {"@type": "Answer", "text": "Setiap akses butuh tangga, sehingga menyulitkan lansia dan pengguna kursi roda. Kayu yang sering terendam juga cepat rusak, dan kolong yang ditutup bisa menjadi lembap."}}, {"@type": "Question", "name": "Apakah rumah panggung kayu cocok untuk daerah banjir?", "acceptedAnswer": {"@type": "Answer", "text": "Cocok bila bagian yang terendam memakai material tahan air seperti beton, dan kayu dipakai di bagian atas. Penelitian di pesisir Pekalongan mengusulkan kombinasi ini karena kayu kurang awet terhadap siklus pasang surut."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Belajar", "item": "https://octonaut.id/belajar/"}, {"@type": "ListItem", "position": 3, "name": "Arsitektur Nusantara", "item": "https://octonaut.id/belajar/arsitektur-nusantara/"}, {"@type": "ListItem", "position": 4, "name": "Rumah panggung: kenapa lantai diangkat, apa guna kolong, dan kapan cocok dipakai hari ini", "item": "https://octonaut.id/belajar/rumah-panggung/"}]}, {"@type": "VideoObject", "@id": "https://www.youtube.com/watch?v=t2GCvdiAUIM", "name": "Kenapa Rumah Adat Pakai Panggung? 5 Alasannya", "description": "Short 30 detik seri Arsitektur Nusantara bagian 3: Kenapa Rumah Adat Pakai Panggung? 5 Alasannya. Pasangan artikel di octonaut.id.", "thumbnailUrl": ["https://i.ytimg.com/vi/t2GCvdiAUIM/hqdefault.jpg"], "uploadDate": "2026-12-22T19:27:26-08:00", "duration": "PT30S", "contentUrl": "https://www.youtube.com/watch?v=t2GCvdiAUIM", "embedUrl": "https://www.youtube.com/embed/t2GCvdiAUIM", "inLanguage": "id", "publisher": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/", "sameAs": ["https://www.youtube.com/@octonautid"]}}]}</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/academy/">Octonaut Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/belajar/">Belajar</a> / <a href="/belajar/arsitektur-nusantara/">Arsitektur Nusantara</a> / <a href="/academy/arsitek/#unit-009">Unit 009</a></div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">ARSITEKTUR NUSANTARA · PRINSIP DESAIN TROPIS</span>
+<h1>Rumah panggung: kenapa lantai diangkat, apa guna kolong, dan kapan cocok dipakai hari ini</h1>
+<p class="lede">Hampir semua rumah adat di Nusantara berdiri di atas tiang. Ini bukan soal gaya. Mengangkat lantai menjawab banjir, tanah lembap, lereng, dan hewan sekaligus, dan sebagian alasannya masih berlaku untuk rumah yang kita rancang sekarang.</p>
+<div class="meta"><span>Ditulis oleh <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> · <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">LinkedIn</a></span><span>Terbit 25 Desember 2026</span><span>Seri Arsitektur Nusantara · bagian 3 dari 24 · <a href="/belajar/arsitektur-nusantara/">Pengantar dan daftar seri</a></span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+
+<div class="fact"><div><b>75-100 cm</b><span>tinggi kolong rumah Kaili, Sulawesi Tengah, menurut kajian Angkasa (2017)</span></div><div><b>3</b><span>lapis rumah Bugis: rakkeang (atap), ale bola (hunian), awa bola (kolong)</span></div><div><b>30-40 cm</b><span>kenaikan lantai per tahun dengan urugan di Jeruksari, Pekalongan, akibat rob</span></div></div>
+
+<div class="note"><strong>Ringkasnya:</strong> lantai diangkat supaya rumah aman dari genangan, menjauh dari tanah yang lembap, dan bisa berdiri di lereng atau rawa tanpa banyak mengubah tanah. Kolong lalu menjadi ruang kerja, kandang, atau gudang. Harganya: tangga di setiap akses dan rumah yang sulit dijangkau pengguna kursi roda.</div>
+
+<p>Rumah panggung adalah rumah yang lantainya diangkat di atas tiang, sehingga ada ruang terbuka di bawahnya. Ruang ini disebut kolong. Bentuk ini muncul di banyak tempat dengan iklim dan tanah yang berbeda. Kajian Zuber Angkasa (2017) mencatatnya di kampung nelayan Kepulauan Riau dan pesisir Sulawesi, tepian Musi dan Kapuas, serta kampung Dayak di Kalimantan.</p>
+<p>Bagi arsitek, pertanyaannya bukan "rumah adat mana yang berpanggung", tetapi "masalah apa yang diselesaikan dengan mengangkat lantai". Jawaban itulah yang bisa dibawa ke rancangan hari ini.</p>
+
+<h2>Lima alasan teknis mengangkat lantai</h2>
+<ol>
+<li><strong>Banjir dan pasang surut.</strong> Permukiman Banjar di Kalimantan Selatan umumnya dekat rawa dan sungai. Pada rumah Bubungan Tinggi, panggung melindungi penghuni dari air pasang surut dan banjir (Suryatin dkk., 2022).</li>
+<li><strong>Kelembapan tanah.</strong> Gagoek Hardiman (2012) menyebut rumah panggung sebagai cara menghindarkan kelembapan dari air tanah. Lantai kayu yang tidak menempel ke tanah juga lebih awet.</li>
+<li><strong>Aliran udara di bawah lantai.</strong> Bila kolong dibiarkan terbuka, ia memberi ventilasi bagi lantai (Angkasa, 2017). Pada rumah Melayu, udara juga mengalir di bawah bangunan (Faisal dkk., 2012).</li>
+<li><strong>Hewan.</strong> Panggung memberi rasa aman dari hewan liar, dan kolong bisa dipakai untuk ternak. Kajian rumah Banjar juga menyebut perlindungan dari serangan binatang buas.</li>
+<li><strong>Kontur dan tanah lunak.</strong> Tiang memungkinkan rumah berdiri di topografi berlereng dan landasan yang tidak stabil, seperti tepi sungai, pantai, dan rawa (Angkasa, 2017). Tanah tidak perlu diratakan.</li>
+</ol>
+<p>Alasan kelima sering terlupa. Di lahan miring, panggung mengganti pekerjaan galian dan timbunan dengan tiang yang panjangnya berbeda-beda. Cara menghitung pilihan sebaliknya, yaitu meratakan tanah, ada di artikel <a href="/belajar/kontur-dan-cut-fill/">kontur dan cut and fill</a>.</p>
+
+<h2>Contoh dari beberapa daerah</h2>
+<div class="tw"><table>
+<thead><tr><th>Rumah</th><th>Kondisi tapak</th><th>Catatan tentang panggung</th></tr></thead>
+<tbody>
+<tr><td>Banjar Bubungan Tinggi, Kalimantan Selatan</td><td>Rawa dan tepi sungai</td><td>Ruang bawah disebut barumahan, lebih tinggi dari orang dewasa; di Banjar Kuala tiangnya lebih tinggi karena lahan pasang surut</td></tr>
+<tr><td>Kaili, Sulawesi Tengah</td><td>Darat</td><td>Kolong sekitar 75-100 cm dari tanah</td></tr>
+<tr><td>Rumah Gadang, Minangkabau</td><td>Darat, rawan gempa</td><td>Lantai sekitar 1-2 m di atas tanah, kolong untuk ternak atau gudang, tiang di atas batu</td></tr>
+<tr><td>Rumah Bugis, Sulawesi Selatan</td><td>Darat dan pesisir</td><td>Tiga lapis: rakkeang, ale bola, awa bola</td></tr>
+<tr><td>Rumah Melayu</td><td>Pesisir dan sungai</td><td>Bukaan di tiap sisi dan udara mengalir di bawah lantai</td></tr>
+</tbody></table></div>
+<p>Uraian lebih lengkap ada di artikel rumah adat Bugis dan Rumah Gadang. Pada rumah Bugis, lapis atas (rakkeang) dipakai menyimpan padi, sementara kolong (awa bola) adalah bagian paling bawah rumah (Naing dkk., 2019).</p>
+
+<h2>Kolong sebagai ruang, bukan sisa</h2>
+<p>Kolong punya fungsi yang jelas dalam rumah tradisional. Di rumah darat, ia menjadi gudang atau kandang. Bila cukup tinggi, ia bisa dipakai bermain atau parkir (Angkasa, 2017). Di rumah air, kolong menjadi tempat menambat sampan dan perahu.</p>
+<p>Pada rumah Banjar, saat air tidak pasang, anak-anak bermain di bawah rumah dan keluarga bekerja di sana, misalnya membuat tepung bersama. Saat pasang, ruang yang sama dipakai menambat perahu (Suryatin dkk., 2022). Satu ruang berganti fungsi mengikuti air.</p>
+
+<h3>Berapa tinggi kolong?</h3>
+<p>Tidak ada satu angka. Sumber yang kami buka menyebut sekitar 75-100 cm untuk rumah Kaili dan sekitar 1-2 m untuk Rumah Gadang. Kolong rumah Banjar lebih tinggi dari orang dewasa. Tinggi kolong ditentukan tiga hal:</p>
+<ul>
+<li><strong>Muka air tertinggi</strong> di lokasi, kalau tujuannya menghindari banjir.</li>
+<li><strong>Kegiatan di bawahnya.</strong> Kolong untuk orang bekerja atau parkir harus lebih tinggi dari kolong yang hanya untuk ventilasi.</li>
+<li><strong>Kemiringan lahan.</strong> Di lereng, tinggi kolong berbeda di sisi atas dan sisi bawah.</li>
+</ul>
+
+<h2>Pondasi umpak: tiang yang tidak ditanam</h2>
+<p>Banyak rumah panggung tidak menanam tiangnya ke tanah. Tiang berdiri di atas batu, yang disebut umpak. Kajian Imani dkk. (2021) tentang Rumah Gadang mencatat bahwa pondasi tidak ditanam dan tiang berdiri di atas bebatuan. Saat gempa, bangunan bisa bergeser beberapa sentimeter dari posisi semula.</p>
+<p>Umpak juga menjauhkan kaki tiang kayu dari tanah basah. Sebagian Rumah Gadang memakai balok pengikat di bawah (sloof) supaya batu pondasi tidak bergeser keluar saat gempa. Pembahasan perilaku umpak saat gempa ada di artikel rumah kayu tahan gempa.</p>
+
+<h2>Kekurangan yang harus diakui</h2>
+<ul>
+<li><strong>Tangga di setiap akses.</strong> Rumah Gadang dengan lantai 1-2 m di atas tanah selalu butuh tangga. Untuk lansia, anak kecil, dan orang yang membawa barang, ini beban setiap hari.</li>
+<li><strong>Akses difabel.</strong> Pengguna kursi roda tidak bisa naik tangga. Menambah ram berarti butuh panjang lintasan yang besar, apalagi kalau kolongnya tinggi.</li>
+<li><strong>Keawetan material di air.</strong> Penelitian di pesisir Pekalongan mencatat kayu kurang awet bila terkena siklus pasang surut, sehingga perancangnya memakai beton untuk bagian yang terendam (Sari dkk., 2025).</li>
+<li><strong>Kolong yang ditutup.</strong> Kalau kolong ditutup dinding tanpa bukaan, manfaat aliran udaranya hilang dan ruang bawah bisa menjadi lembap.</li>
+</ul>
+
+<h2>Pelajaran untuk merancang rumah hari ini</h2>
+<p>Rumah panggung relevan lagi di dua jenis lahan: lahan yang tergenang dan lahan yang miring.</p>
+<p><strong>Lahan banjir atau rob.</strong> Di Desa Jeruksari, Pekalongan, warga meninggikan lantai dengan urugan sekitar 30-40 cm per tahun, sesuai kemampuan biaya. Akibatnya, lantai terus naik tetapi atap tidak, sehingga ruang makin rendah. Sari dkk. (2025) mengusulkan rumah panggung sebagai jawaban, dengan beton di bagian yang terendam dan kayu di bagian atas agar bisa dibongkar pasang. Usulan ini masih konseptual dan berasal dari satu desa.</p>
+<p><strong>Lahan berkontur.</strong> Tiang dengan panjang berbeda bisa mengurangi galian dan timbunan. Bandingkan dulu biaya tiang dan pondasinya dengan biaya meratakan tanah.</p>
+<p>Beberapa hal yang perlu dicek saat merancang:</p>
+<ol>
+<li>Cari data muka banjir tertinggi di lokasi, dari warga, pemerintah daerah, atau tanda bekas banjir. Tinggi lantai ditetapkan dari angka itu.</li>
+<li>Putuskan fungsi kolong sejak awal: parkir, gudang, ruang kerja, atau hanya ruang udara. Tinggi bersihnya mengikuti fungsi itu.</li>
+<li>Pakai material tahan air untuk bagian yang bisa terendam, dan rancang sambungan tiang ke pondasi supaya tiang tidak bisa jatuh dari dudukannya.</li>
+<li>Sediakan setidaknya satu akses tanpa tangga, atau siapkan ruang untuk ram atau lift kecil, bila penghuni membutuhkan.</li>
+<li>Biarkan kolong terbuka di beberapa sisi supaya udara tetap mengalir di bawah lantai.</li>
+</ol>
+<p>Rumah panggung bukan jawaban untuk semua lahan. Di tanah datar yang kering dan tidak pernah tergenang, keuntungannya lebih kecil dan tangganya tetap menjadi beban. Pakailah ketika tapak memang memintanya.</p>
+
+<section class="quiz" aria-label="Cek pemahaman">
+<h2>Cek pemahaman</h2>
+<p>Jawab dulu dalam hati, lalu buka jawabannya.</p>
+<details><summary>Sebutkan tiga alasan teknis mengangkat lantai rumah.</summary><p>Menghindari banjir atau pasang surut, menjauhkan lantai dari kelembapan tanah, dan memungkinkan rumah berdiri di lereng atau tanah lunak tanpa meratakan tanah. Alasan lain: aliran udara di bawah lantai dan perlindungan dari hewan.</p></details>
+<details><summary>Apa saja fungsi kolong pada rumah Banjar menurut kajian Suryatin dkk.?</summary><p>Saat air tidak pasang, kolong dipakai anak bermain dan keluarga bekerja, misalnya membuat tepung. Saat pasang, kolong dipakai menambat perahu.</p></details>
+<details><summary>Kenapa urugan tanah setiap tahun bukan solusi jangka panjang untuk rob?</summary><p>Lantai terus naik tetapi atap tidak, sehingga ruang makin rendah dan biaya terus keluar. Di Jeruksari, warga yang tidak mampu akhirnya pindah.</p></details>
+</section>
+
+<section class="quiz faq" aria-label="Pertanyaan umum">
+<h2>Pertanyaan yang sering diajukan</h2>
+<details><summary>Apa kelebihan rumah panggung?</summary><p>Rumah panggung terhindar dari genangan, lantainya jauh dari tanah lembap, udara bisa mengalir di bawah lantai, dan rumah bisa berdiri di lereng atau rawa tanpa banyak mengubah tanah. Kolongnya juga bisa dipakai sebagai gudang, ruang kerja, atau parkir.</p></details>
+<details><summary>Berapa tinggi kolong rumah panggung yang ideal?</summary><p>Tidak ada satu angka. Contoh tradisional berkisar dari sekitar 75-100 cm pada rumah Kaili sampai 1-2 m pada Rumah Gadang. Tentukan dari muka banjir tertinggi dan fungsi kolongnya.</p></details>
+<details><summary>Apa kekurangan rumah panggung?</summary><p>Setiap akses butuh tangga, sehingga menyulitkan lansia dan pengguna kursi roda. Kayu yang sering terendam juga cepat rusak, dan kolong yang ditutup bisa menjadi lembap.</p></details>
+<details><summary>Apakah rumah panggung kayu cocok untuk daerah banjir?</summary><p>Cocok bila bagian yang terendam memakai material tahan air seperti beton, dan kayu dipakai di bagian atas. Penelitian di pesisir Pekalongan mengusulkan kombinasi ini karena kayu kurang awet terhadap siklus pasang surut.</p></details>
+</section>
+
+<aside class="note">Artikel ini mendukung unit <a href="/academy/arsitek/#unit-009">N.71ARS00.009.1 Mengevaluasi Integrasi Sistem Kinerja Lingkungan pada Rancangan Arsitektur</a> di SKKNI bidang Arsitektur (<a href="https://jdih.kemnaker.go.id/peraturan/detail/3037/keputusan-menteri-ketenagakerjaan-nomor-120-tahun-2026" target="_blank" rel="noopener">Kepmenaker No. 120 Tahun 2026</a>). Materi ringkas, latihan, video, dan rujukan unit ada di <a href="/academy/arsitek/">Jalur Arsitek</a>. Octonaut Academy adalah media belajar mandiri, bukan pelatihan atau sertifikasi resmi.</aside>
+
+<div class="pn"><a class="prev" href="/belajar/rumah-joglo/"><small>← Bagian 2</small>Rumah Joglo</a></div>
+
+<aside class="cta-kalk" aria-label="Kalkulator lahan"><p><strong>Merancang rumah atau bangunan kecil?</strong> Cek batas luas bangunan (KDB, KLB, KDH, GSB) dan perkiraan biaya bangun lahan Anda di Kalkulator Octonaut, gratis tanpa login.</p><a href="/kalkulator/" data-cta="bawah">Buka kalkulator →</a></aside>
+
+<section class="yt-videos" aria-label="Video singkat">
+<h2>Video singkat</h2>
+<figure class="yt-video short"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/t2GCvdiAUIM" title="Kenapa Rumah Adat Pakai Panggung? 5 Alasannya" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Kenapa Rumah Adat Pakai Panggung? 5 Alasannya · <a href="https://www.youtube.com/watch?v=t2GCvdiAUIM" target="_blank" rel="noopener">Tonton di YouTube</a> · <a href="https://www.youtube.com/playlist?list=PLBp3xUXX9Ec0" target="_blank" rel="noopener">Semua 24 video seri ini</a></figcaption></figure>
+</section>
+
+<aside class="yt-cta"><p>Lebih mudah dengan video? Tonton ke-24 video singkat seri Arsitektur Nusantara dalam satu playlist di YouTube.</p><a class="yt" href="https://www.youtube.com/playlist?list=PLBp3xUXX9Ec0" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Buka playlist <small>@octonautid</small></span></a></aside>
+<aside class="author-card" aria-label="Tentang penulis"><b>Tentang penulis.</b> <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> adalah arsitek yang menyusun aplikasi dan materi belajar Octonaut. <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">Profil LinkedIn</a>.</aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul><li><a href="https://core.ac.uk/download/229339081.pdf" target="_blank" rel="noopener">Penerapan Konsep Arsitektur Rumah Panggung di Lingkungan Perkotaan</a>, Zuber Angkasa, Jurnal Arsir Vol. 1 No. 2 (2017): Alasan banjir, lereng, hewan, ventilasi kolong; tinggi kolong rumah Kaili 75-100 cm; fungsi kolong; daerah sebaran.</li><li><a href="https://ejournal.brin.go.id/nw/article/view/5637/4103" target="_blank" rel="noopener">Leksikon, Bentuk dan Fungsi Ruang, Serta Makna Ornamen Rumah Adat Banjar Bubungan Tinggi</a>, Suryatin dkk., Naditira Widya Vol. 16 No. 2 (2022): Panggung untuk pasang surut, banjir, binatang buas; barumahan lebih tinggi dari orang dewasa; fungsi kolong; tiang lebih tinggi di Banjar Kuala.</li><li><a href="https://jurnal.ubl.ac.id/index.php/ja/article/download/307/309" target="_blank" rel="noopener">Pertimbangan Iklim Tropis Lembab dalam Konsep Arsitektur Bangunan Modern</a>, Gagoek Hardiman, JA! Universitas Bandar Lampung (2012): Rumah panggung untuk menghindarkan kelembapan dari air tanah.</li><li><a href="https://architecture.archiplan.ugm.ac.id/wp-content/uploads/sites/1203/2020/01/Tipologi_Ventilasi_Bangunan_Vernakular_I_compressed.pdf" target="_blank" rel="noopener">Tipologi Ventilasi Bangunan Vernakular Indonesia</a>, Faisal, Suwarno, Wihardyanto, JA! (2012): Udara mengalir di bawah lantai rumah Melayu.</li><li><a href="https://jurnal.umsb.ac.id/index.php/RANGTEKNIKJOURNAL/article/download/2668/2074" target="_blank" rel="noopener">Asesmen Pondasi Umpak sebagai Upaya Pengurangan Risiko Gempa pada Bangunan Rumah Gadang Minangkabau</a>, Imani dkk., Rang Teknik Journal Vol. 4 No. 2 (2021): Lantai Rumah Gadang sekitar 1-2 m, kolong untuk ternak atau gudang, pondasi tidak ditanam, bangunan bergeser beberapa cm, sloof pengikat.</li><li><a href="https://jurnalpermukiman.pu.go.id/index.php/JP/article/download/255/pdf/1176" target="_blank" rel="noopener">Makna Ruang Sakral pada Tata Ruang Dalam Rumah Panggung Tradisional Bugis</a>, Naing, Hadi, Djamereng, Jurnal Permukiman 14(2) (2019): Tiga lapis rumah Bugis: rakkeang, ale bola, awa bola; rakkeang untuk menyimpan padi.</li><li><a href="https://jurnalpermukiman.pu.go.id/index.php/JP/article/download/601/347/2955" target="_blank" rel="noopener">Desain Hunian Adaptif Perubahan Iklim di Pesisir Kota Pekalongan</a>, Sari dkk., Jurnal Permukiman 20(1) (2025): Urugan 30-40 cm per tahun di Jeruksari, ruang makin rendah, usulan rumah panggung beton-kayu, kayu kurang awet terhadap pasang surut.</li><li>Ilustrasi dan tabel disusun Octonaut dari sumber di atas. Angka yang sumbernya berbeda ditulis sebagai rentang atau disebut sumbernya.</li></ul>
+</section>
+<div class="more"><a class="fill" href="/academy/arsitek/#unit-009">Unit 009 di Jalur Arsitek</a><a href="/belajar/">Semua artikel</a><a href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener">Kanal YouTube Octonaut</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="https://litebim.octonaut.id/">LiteBIM</a>
+<a href="https://studio.octonaut.id/">Octopus Studio</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk keputusan proyek, pakai peraturan, SNI, dan dokumen kontrak yang berlaku.</span></div>
+</footer>
+
+</div>
+</body>
+</html>
