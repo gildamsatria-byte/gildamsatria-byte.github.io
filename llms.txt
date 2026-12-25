@@ -10,7 +10,7 @@ Octonaut dirancang untuk bangunan skala kecil (rumah tinggal, ruko, kantor kecil
 - [Civil](https://civil.octonaut.id/): Perencanaan tapak dan pekerjaan sipil dari data survei: kontur, grading, jalan, drainase, sampai RAB dan laporan.
 - [Octopus Studio](https://studio.octonaut.id/): Ruang kerja arsitek untuk pra-desain, pemodelan, RAB, dan gambar kerja sederhana.
 - [Analisa](https://analisis.octonaut.id/): Analisis pra-desain bangunan dari model IFC: energi dan biaya listrik, kebakaran dan evakuasi, aspek arsitek, serta struktur dan gempa.
-- [Konstruksi](https://konstruksi.octonaut.id/): Perencanaan tata letak lokasi konstruksi: tower crane, passenger hoist, concrete pump, jalur truk mixer, dan fasilitas proyek.
+- [Konstruksi](https://konstruksi.octonaut.id/): Perencanaan tata letak lokasi konstruksi: tower crane, passenger hoist, concrete pump, jalur truk mixer, dan fasilitas proyek, di atas peta satelit, ditambah Trasim untuk simulasi lalu lintas di jalan sekitar proyek.
 - [Gudang](https://gudang.octonaut.id/): Pencatatan stok material proyek: barang masuk, keluar, dan opname, terhubung ke rencana WBS dan model BIM.
 - [Kolab](https://kolab.octonaut.id/): Koordinasi proyek berbasis model untuk kontraktor utama: progres 4D, review, clash detection, issue BCF, dan Last Planner.
 - [Kembar](https://kembar.octonaut.id/): Kembaran digital (digital twin) gedung dari model IFC: data BIM, sensor IoT, dan catatan inspeksi.
