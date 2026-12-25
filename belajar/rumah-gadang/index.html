@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (u.hostname === 'octonaut.id' && u.pathname === '/kalkulator/' && a.dataset.cta) {
+      gtag('event', 'klik_cta_kalkulator', { posisi: a.dataset.cta, halaman: location.pathname });
+      return;
+    }
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rumah Gadang: Atap Gonjong, Struktur, dan Pelajaran Rancang · Octonaut</title>
+<meta name="description" content="Rumah gadang dibaca dari kursi arsitek: atap gonjong dan rangkanya, rumah panggung, lanjar dan ruang, tiang miring, rangkiang, iklim, gempa, dan pelajarannya.">
+<link rel="canonical" href="https://octonaut.id/belajar/rumah-gadang/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/rumah-gadang/">
+<meta property="og:title" content="Rumah Gadang: Atap Gonjong, Struktur, dan Pelajaran Rancang · Octonaut">
+<meta property="og:description" content="Rumah gadang dibaca dari kursi arsitek: atap gonjong dan rangkanya, rumah panggung, lanjar dan ruang, tiang miring, rangkiang, iklim, gempa, dan pelajarannya.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta property="article:published_time" content="2026-12-26">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Rumah Gadang dari Kursi Arsitek: Atap Gonjong, Rangka Panggung, Tiang Miring, dan Pelajaran untuk Rancangan Hari Ini", "description": "Rumah gadang dibaca dari kursi arsitek: atap gonjong dan rangkanya, rumah panggung, lanjar dan ruang, tiang miring, rangkiang, iklim, gempa, dan pelajarannya.", "inLanguage": "id-ID", "datePublished": "2026-12-26", "dateModified": "2026-12-26", "author": {"@type": "Person", "@id": "https://octonaut.id/penulis/gildam-satria/#person", "name": "Gildam Satria", "honorificPrefix": "Ar.", "honorificSuffix": "S.T., M.T., IPM, IAI", "jobTitle": "Arsitek", "url": "https://octonaut.id/penulis/gildam-satria/", "sameAs": ["https://www.linkedin.com/in/gildam-satria-751ba28b/"], "worksFor": {"@id": "https://octonaut.id/#org"}}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/logo.png"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/rumah-gadang/", "isPartOf": {"@type": "CreativeWorkSeries", "name": "Seri Arsitektur Nusantara"}, "about": [{"@type": "Thing", "name": "Arsitektur nusantara"}, {"@type": "Thing", "name": "SKKNI Arsitektur unit 004 Melakukan Integrasi Pengetahuan Perancangan Arsitektur"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Apa ciri khas rumah gadang?", "acceptedAnswer": {"@type": "Answer", "text": "Rumah gadang adalah rumah panggung kayu beratap gonjong, yaitu ujung atap yang melengkung naik dan meruncing. Denahnya memanjang dan dibagi menjadi lanjar dan ruang."}}, {"@type": "Question", "name": "Apa itu atap gonjong?", "acceptedAnswer": {"@type": "Answer", "text": "Gonjong adalah ujung atap rumah gadang yang melengkung naik. Atapnya dibuat dengan sistem rangka dari banyak batang kecil dan tradisionalnya ditutup ijuk."}}, {"@type": "Question", "name": "Apakah rumah gadang tahan gempa?", "acceptedAnswer": {"@type": "Answer", "text": "Penelitian menilai rumah gadang lentur saat gempa karena ringan, memakai sambungan pasak, dan tiangnya bertumpu pada batu. Namun kajian itu berupa pengamatan, bukan uji skala penuh."}}, {"@type": "Question", "name": "Apa fungsi rangkiang?", "acceptedAnswer": {"@type": "Answer", "text": "Rangkiang adalah lumbung padi di halaman rumah gadang. Ada beberapa jenis untuk padi makan sehari-hari, padi untuk dijual atau keperluan adat, dan cadangan masa paceklik."}}, {"@type": "Question", "name": "Berapa kemiringan tiang rumah gadang?", "acceptedAnswer": {"@type": "Answer", "text": "Tiangnya hanya miring beberapa derajat. Satu kajian lapangan menyebut 1 sampai 4 derajat, sementara sumber lain memberi angka sedikit berbeda."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Belajar", "item": "https://octonaut.id/belajar/"}, {"@type": "ListItem", "position": 3, "name": "Arsitektur Nusantara", "item": "https://octonaut.id/belajar/arsitektur-nusantara/"}, {"@type": "ListItem", "position": 4, "name": "Rumah Gadang dari Kursi Arsitek: Atap Gonjong, Rangka Panggung, Tiang Miring, dan Pelajaran untuk Rancangan Hari Ini", "item": "https://octonaut.id/belajar/rumah-gadang/"}]}, {"@type": "VideoObject", "@id": "https://www.youtube.com/watch?v=Y2e-_v6dlxc", "name": "Di Balik Atap Rumah Gadang: 5 Rahasia Strukturnya", "description": "Short 30 detik seri Arsitektur Nusantara bagian 4: Di Balik Atap Rumah Gadang: 5 Rahasia Strukturnya. Pasangan artikel di octonaut.id.", "thumbnailUrl": ["https://i.ytimg.com/vi/Y2e-_v6dlxc/hqdefault.jpg"], "uploadDate": "2026-12-22T19:28:05-08:00", "duration": "PT30S", "contentUrl": "https://www.youtube.com/watch?v=Y2e-_v6dlxc", "embedUrl": "https://www.youtube.com/embed/Y2e-_v6dlxc", "inLanguage": "id", "publisher": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/", "sameAs": ["https://www.youtube.com/@octonautid"]}}]}</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/academy/">Octonaut Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/belajar/">Belajar</a> / <a href="/belajar/arsitektur-nusantara/">Arsitektur Nusantara</a> / <a href="/academy/arsitek/#unit-004">Unit 004</a></div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">ARSITEKTUR NUSANTARA · RUMAH ADAT MINANGKABAU</span>
+<h1>Rumah Gadang dari Kursi Arsitek: Atap Gonjong, Rangka Panggung, Tiang Miring, dan Pelajaran untuk Rancangan Hari Ini</h1>
+<p class="lede">Rumah gadang mudah dikenali dari ujung atapnya yang melengkung naik. Di balik bentuk itu ada sistem yang rapi: rumah panggung kayu di atas batu, ruang memanjang yang dibagi teratur, dan sambungan pasak yang memberi bangunan ruang untuk bergoyang.</p>
+<div class="meta"><span>Ditulis oleh <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> · <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">LinkedIn</a></span><span>Terbit 26 Desember 2026</span><span>Seri Arsitektur Nusantara · bagian 4 dari 24 · <a href="/belajar/arsitektur-nusantara/">Pengantar dan daftar seri</a></span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+
+<div class="fact"><div><b>3 m</b><span>tinggi tiang panggung bisa mencapai sekitar ini</span></div><div><b>4</b><span>lanjar, ruang memanjang di dalam rumah</span></div><div><b>5</b><span>ruang minimal menurut adat, idealnya sembilan</span></div></div>
+
+<div class="note"><strong>Ringkasnya:</strong> Rumah gadang adalah rumah adat Minangkabau berupa rumah panggung kayu dengan atap gonjong. Tiangnya berdiri di atas batu, tidak ditanam, dan sebagian sedikit miring. Sambungannya memakai pasak. Beberapa penelitian menilai sistem ini lentur saat gempa, tetapi kebanyakan berupa kajian pengamatan, bukan uji beban penuh.</div>
+
+<p>Rumah gadang adalah rumah adat Minangkabau di Sumatra Barat. Bentuknya lebar, ditinggikan di atas tiang kayu, dan ditutup atap bergonjong. Artikel ini tidak membahasnya sebagai gambar di buku pelajaran. Kita membacanya sebagai bangunan: bagaimana atapnya dirangka, bagaimana ruangnya dipakai, dan bagaimana ia menjawab hujan dan gempa.</p>
+
+<h2>Atap gonjong dan rangkanya</h2>
+<p>Ciri paling jelas rumah gadang adalah <strong>gonjong</strong>, ujung atap yang melengkung naik dan meruncing. Atap dibangun dengan sistem rangka dan balok silang. Puncaknya disusun dari banyak reng dan kasau kecil, sehingga lengkungnya terbentuk dari batang-batang pendek, bukan dari satu kayu yang dibengkokkan.</p>
+<p>Novio (2016) menyebut struktur atap rumah gadang sebagai sistem rangka (<em>trussed system</em>). Susunan segitiga dari batang-batang adalah bentuk yang stabil. Kajian etnosains Annisa dkk. (2022) di Istano Baso Pagaruyung juga mencatat bahwa gonjong tersusun dari bagian-bagian bertumpuk dengan urutan tertentu.</p>
+<p>Dari sisi iklim, atap yang curam dan meruncing membuang air hujan dengan cepat. Ini penting di Sumatra Barat yang beriklim monsun, dengan hujan lebih banyak antara Oktober dan Mei, dan tanpa musim kemarau panjang.</p>
+
+<h2>Rumah panggung di atas batu</h2>
+<p>Rumah gadang berdiri di atas tiang kayu yang bisa mencapai tinggi sekitar 3 meter dari tanah. Tiang-tiang itu tidak ditanam. Kaki tiang diletakkan di atas batu datar yang cukup besar, sering disebut <strong>batu sandi</strong>. Novio menulis bahwa pondasi rumah gadang tidak tertanam ke dalam tanah.</p>
+<p>Batu ini punya beberapa fungsi. Ia menjauhkan kayu dari kelembapan tanah dan rayap, serta menyebarkan beban. Kajian Ivena dkk. (2024) dari UK Petra menyebut tumpuan ini sebagai sambungan geser, karena kolom di atas batu alam masih bisa bergerak. Pembahasan umum tentang tipe ini ada di artikel <a href="/belajar/rumah-panggung/">rumah panggung</a>.</p>
+<p>Tiang disusun dalam baris memanjang. Rumah yang ideal punya lima baris tiang sepanjang badan rumah. Rumah besar memakai banyak tiang: tipe gajah maharam bisa punya empat puluh tiang, dan rajo babandiang lima puluh.</p>
+
+<h2>Tiang miring: apa yang benar-benar tercatat</h2>
+<p>Banyak tulisan menyebut tiang rumah gadang miring. Sumber penelitian memang mencatatnya, tetapi angkanya berbeda. Abidah dkk. (2023) menulis bahwa setiap tiang diletakkan di atas batu dengan kemiringan antara 1 sampai 4 derajat. Novio (2016) juga menyebut kolom vertikal dan diagonal, dengan angka kemiringan yang tidak persis sama. Annisa dkk. (2022) mengaitkan kemiringan tiang dengan badan rumah yang menyerupai perahu.</p>
+<p>Ketiga kajian itu menghubungkan tiang miring dengan ketahanan gempa. Namun tidak satu pun menyajikan uji beban atau pengukuran getaran. Jadi kita hanya bisa menulis bahwa tiang miring dinilai membantu kestabilan menurut pengamatan peneliti. Kemiringannya kecil, hanya beberapa derajat.</p>
+
+<h2>Ruang memanjang: lanjar, ruang, dan anjuang</h2>
+<p>Denah rumah gadang memanjang. Di dalamnya ada empat <strong>lanjar</strong>, yaitu jalur ruang yang sejajar dengan panjang rumah. Lanjar paling belakang dibagi menjadi kamar tidur. Panjang rumah dihitung dalam satuan <strong>ruang</strong>, yaitu petak di antara baris-baris tiang. Makin banyak ruang, makin panjang rumahnya.</p>
+<p>Menurut adat, rumah gadang paling sedikit punya lima ruang, dan jumlah idealnya sembilan. Abidah dkk. mencatat bahwa umumnya rumah terdiri dari 5 sampai 7 ruang, sehingga bangunan tidak terlalu panjang. Pada rumah tipe Koto Piliang, kedua ujungnya punya <strong>anjuang</strong>, lantai yang ditinggikan untuk tempat duduk pemuka adat dalam upacara.</p>
+<p>Ivena dkk. menyebut balok anak dibatasi sepanjang satu ruang, sekitar 3 meter, agar tidak patah saat gempa. Mereka juga membandingkan dua tipe. Denah Koto Piliang yang lebih ramping dan memanjang dinilai kurang stabil pada satu arah dibanding Bodi Caniago.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Elemen</th><th>Fungsi</th><th>Catatan rancang</th></tr></thead>
+<tbody>
+<tr><td>Atap gonjong</td><td>Menaungi rumah, membuang hujan cepat</td><td>Rangka segitiga dari batang kecil, penutup ijuk atau seng</td></tr>
+<tr><td>Tiang di atas batu sandi</td><td>Mengangkat lantai, menyalurkan beban</td><td>Tidak ditanam, kayu terpisah dari tanah</td></tr>
+<tr><td>Kolong panggung</td><td>Memisahkan lantai dari tanah</td><td>Lantai kering, udara mengalir di bawah</td></tr>
+<tr><td>Lanjar</td><td>Ruang memanjang, kamar di lanjar belakang</td><td>Zona publik di depan, privat di belakang</td></tr>
+<tr><td>Ruang</td><td>Petak di antara baris tiang, penentu panjang rumah</td><td>Modul berulang, bentang balok sekitar 3 m</td></tr>
+<tr><td>Anjuang</td><td>Lantai tinggi di ujung rumah (Koto Piliang)</td><td>Beda tinggi lantai menandai hierarki</td></tr>
+<tr><td>Rangkiang</td><td>Lumbung padi di halaman</td><td>Massa terpisah, ikut berpanggung dan bergonjong</td></tr>
+</tbody>
+</table></div>
+
+<h2>Rangkiang: lumbung di halaman</h2>
+<p>Rumah gadang idealnya ditemani beberapa <strong>rangkiang</strong>, lumbung padi yang berdiri di halaman. Rangkiang juga berpanggung dan beratap gonjong, kecuali jenis kecil yang beratap pelana sederhana. Satu-satunya bukaan berupa pintu kecil di bidang atas dinding ujung, yang dicapai dengan tangga.</p>
+<p>Ada beberapa jenis rangkiang, masing-masing untuk kebutuhan berbeda: padi makan sehari-hari, padi untuk dijual atau keperluan adat, dan cadangan masa paceklik. Rincian fungsi tiap nama sedikit berbeda antarsumber. Jumlah tiangnya juga beragam, ada yang empat, ada yang enam atau lebih.</p>
+<p>Bagi perancang, rangkiang adalah contoh pemisahan fungsi. Gudang makanan berdiri sendiri, terangkat dari tanah, dan mudah diawasi dari rumah.</p>
+
+<h2>Material: kayu, bambu, ijuk, dan seng</h2>
+<p>Rumah gadang sebagian besar dibuat dari kayu. Dinding belakang memakai anyaman bambu. Abidah dkk. menilai dinding kayu dan anyaman bambu lebih ringan dan lentur daripada bata.</p>
+<p>Atap tradisionalnya dari <strong>ijuk</strong>, serat hitam dari pohon aren, yang disusun berlapis untuk mengalirkan hujan. Ijuk disebut bisa bertahan sangat lama. Rumah gadang yang lebih baru sering memakai seng. Novio mencatat bahwa kayu dan penutup seng menjadikan bangunan ringan.</p>
+
+<h2>Gempa: lentur, bukan kebal</h2>
+<p>Sumatra Barat rawan gempa, jadi wajar banyak orang bertanya apakah rumah gadang tahan gempa. Kajian yang ada memberi gambaran konsisten. Sambungan pasak tanpa paku membuat kayu bisa bergerak terbatas seperti engsel. Annisa dkk. menulis bahwa pasak akan sedikit bergeser dan kembali saat gempa berhenti. Novio menyebut bangunan ringan ini cenderung hanya bergoyang dan tidak roboh.</p>
+<p>Ivena dkk. menyimpulkan rumah gadang menggabungkan sambungan kaku dan sambungan geser. Tetapi perlu dicatat: kajian-kajian ini berupa pengamatan lapangan, studi pustaka, atau analisis, bukan uji rumah skala penuh di meja getar. Bacalah sebagai temuan penelitian, bukan jaminan. Prinsip umumnya dibahas di artikel rumah kayu tahan gempa.</p>
+
+<h2>Pelajaran untuk merancang hari ini</h2>
+<ol>
+<li><strong>Atap curam untuk hujan deras.</strong> Kemiringan atap yang cukup dan tritisan lebar menjaga dinding tetap kering. Lihat juga atap dan tritisan rumah tropis.</li>
+<li><strong>Bangunan ringan di daerah gempa.</strong> Massa yang ringan berarti gaya gempa lebih kecil. Ini berlaku untuk kayu, baja ringan, maupun dinding panel.</li>
+<li><strong>Denah sederhana dan simetris.</strong> Ivena dkk. menunjukkan denah yang terlalu ramping kurang stabil pada satu arah. Hindari denah yang sangat panjang tanpa pengaku melintang.</li>
+<li><strong>Modul bentang yang jelas.</strong> Satuan ruang dengan balok sekitar 3 meter adalah grid yang mudah dibangun. Grid seperti ini juga memudahkan hitungan volume dan biaya.</li>
+<li><strong>Pisahkan kayu dari tanah.</strong> Batu sandi menjauhkan tiang dari air dan rayap. Pada rumah kayu masa kini, gunakan umpak atau sloof beton dengan detail kedap air.</li>
+<li><strong>Pikirkan sambungan sebagai penentu perilaku.</strong> Sambungan yang dapat berotasi terbatas memberi bangunan kelenturan. Detail ini perlu dirancang dan diawasi, bukan diserahkan pada kebiasaan tukang.</li>
+</ol>
+
+<section class="quiz" aria-label="Cek pemahaman">
+<h2>Cek pemahaman</h2>
+<p>Jawab dulu dalam hati, lalu buka jawabannya.</p>
+<details><summary>Apa itu lanjar dan ruang pada rumah gadang?</summary><p>Lanjar adalah jalur ruang yang sejajar panjang rumah, ada empat. Ruang adalah petak di antara baris tiang, dan jumlahnya menentukan panjang rumah.</p></details>
+<details><summary>Mengapa tiang rumah gadang tidak ditanam ke tanah?</summary><p>Tiang diletakkan di atas batu sandi agar kayu terpisah dari kelembapan dan rayap, dan menurut penelitian tumpuannya bisa bergeser terbatas saat gempa.</p></details>
+<details><summary>Mengapa klaim tahan gempa rumah gadang perlu dibaca hati-hati?</summary><p>Kajian yang ada berupa pengamatan lapangan dan studi pustaka, bukan uji rumah skala penuh. Hasilnya menunjukkan kelenturan, bukan jaminan tidak rusak.</p></details>
+</section>
+
+<section class="quiz faq" aria-label="Pertanyaan umum">
+<h2>Pertanyaan yang sering diajukan</h2>
+<details><summary>Apa ciri khas rumah gadang?</summary><p>Rumah gadang adalah rumah panggung kayu beratap gonjong, yaitu ujung atap yang melengkung naik dan meruncing. Denahnya memanjang dan dibagi menjadi lanjar dan ruang.</p></details>
+<details><summary>Apa itu atap gonjong?</summary><p>Gonjong adalah ujung atap rumah gadang yang melengkung naik. Atapnya dibuat dengan sistem rangka dari banyak batang kecil dan tradisionalnya ditutup ijuk.</p></details>
+<details><summary>Apakah rumah gadang tahan gempa?</summary><p>Penelitian menilai rumah gadang lentur saat gempa karena ringan, memakai sambungan pasak, dan tiangnya bertumpu pada batu. Namun kajian itu berupa pengamatan, bukan uji skala penuh.</p></details>
+<details><summary>Apa fungsi rangkiang?</summary><p>Rangkiang adalah lumbung padi di halaman rumah gadang. Ada beberapa jenis untuk padi makan sehari-hari, padi untuk dijual atau keperluan adat, dan cadangan masa paceklik.</p></details>
+<details><summary>Berapa kemiringan tiang rumah gadang?</summary><p>Tiangnya hanya miring beberapa derajat. Satu kajian lapangan menyebut 1 sampai 4 derajat, sementara sumber lain memberi angka sedikit berbeda.</p></details>
+</section>
+
+<aside class="note">Artikel ini mendukung unit <a href="/academy/arsitek/#unit-004">N.71ARS00.004.1 Melakukan Integrasi Pengetahuan Perancangan Arsitektur</a> di SKKNI bidang Arsitektur (<a href="https://jdih.kemnaker.go.id/peraturan/detail/3037/keputusan-menteri-ketenagakerjaan-nomor-120-tahun-2026" target="_blank" rel="noopener">Kepmenaker No. 120 Tahun 2026</a>). Materi ringkas, latihan, video, dan rujukan unit ada di <a href="/academy/arsitek/">Jalur Arsitek</a>. Octonaut Academy adalah media belajar mandiri, bukan pelatihan atau sertifikasi resmi.</aside>
+
+<div class="pn"><a class="prev" href="/belajar/rumah-panggung/"><small>← Bagian 3</small>Rumah Panggung</a></div>
+
+<aside class="cta-kalk" aria-label="Kalkulator lahan"><p><strong>Merancang rumah atau bangunan kecil?</strong> Cek batas luas bangunan (KDB, KLB, KDH, GSB) dan perkiraan biaya bangun lahan Anda di Kalkulator Octonaut, gratis tanpa login.</p><a href="/kalkulator/" data-cta="bawah">Buka kalkulator →</a></aside>
+
+<section class="yt-videos" aria-label="Video singkat">
+<h2>Video singkat</h2>
+<figure class="yt-video short"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/Y2e-_v6dlxc" title="Di Balik Atap Rumah Gadang: 5 Rahasia Strukturnya" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Di Balik Atap Rumah Gadang: 5 Rahasia Strukturnya · <a href="https://www.youtube.com/watch?v=Y2e-_v6dlxc" target="_blank" rel="noopener">Tonton di YouTube</a> · <a href="https://www.youtube.com/playlist?list=PLBp3xUXX9Ec0" target="_blank" rel="noopener">Semua 24 video seri ini</a></figcaption></figure>
+</section>
+
+<aside class="yt-cta"><p>Lebih mudah dengan video? Tonton ke-24 video singkat seri Arsitektur Nusantara dalam satu playlist di YouTube.</p><a class="yt" href="https://www.youtube.com/playlist?list=PLBp3xUXX9Ec0" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Buka playlist <small>@octonautid</small></span></a></aside>
+<aside class="author-card" aria-label="Tentang penulis"><b>Tentang penulis.</b> <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> adalah arsitek yang menyusun aplikasi dan materi belajar Octonaut. <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">Profil LinkedIn</a>.</aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul><li><a href="https://en.wikipedia.org/wiki/Rumah_Gadang" target="_blank" rel="noopener">Rumah Gadang</a>, Wikipedia: Rangka dan balok silang atap, tiang hingga 3 m, lima baris tiang, jumlah tiang gajah maharam dan rajo babandiang, empat lanjar, minimal lima ruang ideal sembilan, anjuang, ijuk dan seng, dinding bambu, iklim monsun.</li><li><a href="https://en.wikipedia.org/wiki/Rangkiang" target="_blank" rel="noopener">Rangkiang</a>, Wikipedia: Rangkiang berpanggung dan bergonjong, bukaan kecil di bidang atas dengan tangga, jenis dan jumlah tiang, rangkiang kaciak beratap pelana.</li><li><a href="https://repository.petra.ac.id/21580/1/Publikasi1_99033_11302.pdf" target="_blank" rel="noopener">Perbandingan Sistem Struktur Rumah Gadang Koto Piliang dan Bodi Caniago Terhadap Gempa</a>, Ivena dkk., ACESA Vol. 6 No. 2 (2024), UK Petra: Kolom di atas batu sebagai sambungan geser, pasak seperti engsel, balok anak satu ruang sekitar 3 m, perbandingan stabilitas Koto Piliang dan Bodi Caniago.</li><li><a href="https://karya.brin.go.id/24576/1/2580-8737_7_2_2023-3.pdf" target="_blank" rel="noopener">Analisa Elemen-elemen Struktur Tahan Gempa Rumah Sederhana pada Arsitektur Nusantara Rumah Gadang</a>, Abidah dkk., G-Tech Vol. 7 No. 2 (2023): Kemiringan tiang 1-4 derajat, umpak tidak tertanam, pasak dan pin, dinding kayu dan bambu ringan, umumnya 5-7 ruang.</li><li><a href="https://semesta.ppj.unp.ac.id/index.php/semesta/article/download/52/86/487" target="_blank" rel="noopener">Ethnoscience Analysis of Rumah Gadang Construction Based on Minangkabau Natural Local Wisdom</a>, Annisa dkk., Semesta Vol. 5 No. 2 (2022), UNP: Tiang miring dikaitkan dengan gempa dan bentuk perahu, batu sandi besar dan rata, pasak bergeser dan kembali, susunan bagian gonjong, atap ijuk.</li><li><a href="https://core.ac.uk/download/288021419.pdf" target="_blank" rel="noopener">Kearifan Arsitektur Rumah Gadang Minangkabau dalam Mitigasi Bencana</a>, Rery Novio, Jurnal Geografi Vol. 5 No. 1 (2016), UNP: Atap sistem rangka segitiga, kolom vertikal dan diagonal, pondasi tidak tertanam, sambungan pasak, bangunan ringan dengan seng, ijuk berlapis.</li><li>Ilustrasi dan tabel disusun Octonaut dari sumber di atas. Angka yang sumbernya berbeda ditulis sebagai rentang atau disebut sumbernya.</li></ul>
+</section>
+<div class="more"><a class="fill" href="/academy/arsitek/#unit-004">Unit 004 di Jalur Arsitek</a><a href="/belajar/">Semua artikel</a><a href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener">Kanal YouTube Octonaut</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="https://litebim.octonaut.id/">LiteBIM</a>
+<a href="https://studio.octonaut.id/">Octopus Studio</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk keputusan proyek, pakai peraturan, SNI, dan dokumen kontrak yang berlaku.</span></div>
+</footer>
+
+</div>
+</body>
+</html>
