@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (u.hostname === 'octonaut.id' && u.pathname === '/kalkulator/' && a.dataset.cta) {
+      gtag('event', 'klik_cta_kalkulator', { posisi: a.dataset.cta, halaman: location.pathname });
+      return;
+    }
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tongkonan: Atap Perahu, Struktur Panggung, dan Alang · Octonaut</title>
+<meta name="description" content="Tongkonan dibaca dari kursi arsitek: atap bambu melengkung seperti perahu, tiang dan sambungan tanpa paku, alang yang berhadapan, orientasi, dan pelajarannya.">
+<link rel="canonical" href="https://octonaut.id/belajar/tongkonan/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/tongkonan/">
+<meta property="og:title" content="Tongkonan: Atap Perahu, Struktur Panggung, dan Alang · Octonaut">
+<meta property="og:description" content="Tongkonan dibaca dari kursi arsitek: atap bambu melengkung seperti perahu, tiang dan sambungan tanpa paku, alang yang berhadapan, orientasi, dan pelajarannya.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta property="article:published_time" content="2026-12-27">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Tongkonan dari Kursi Arsitek: Atap Bambu Melengkung, Panggung Kayu, Alang, dan Pelajaran untuk Rancangan Hari Ini", "description": "Tongkonan dibaca dari kursi arsitek: atap bambu melengkung seperti perahu, tiang dan sambungan tanpa paku, alang yang berhadapan, orientasi, dan pelajarannya.", "inLanguage": "id-ID", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "author": {"@type": "Person", "@id": "https://octonaut.id/penulis/gildam-satria/#person", "name": "Gildam Satria", "honorificPrefix": "Ar.", "honorificSuffix": "S.T., M.T., IPM, IAI", "jobTitle": "Arsitek", "url": "https://octonaut.id/penulis/gildam-satria/", "sameAs": ["https://www.linkedin.com/in/gildam-satria-751ba28b/"], "worksFor": {"@id": "https://octonaut.id/#org"}}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/logo.png"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/tongkonan/", "isPartOf": {"@type": "CreativeWorkSeries", "name": "Seri Arsitektur Nusantara"}, "about": [{"@type": "Thing", "name": "Arsitektur nusantara"}, {"@type": "Thing", "name": "SKKNI Arsitektur unit 004 Melakukan Integrasi Pengetahuan Perancangan Arsitektur"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Mengapa atap tongkonan berbentuk perahu?", "acceptedAnswer": {"@type": "Answer", "text": "Atap tongkonan adalah atap pelana besar dengan ujung bubungan melengkung naik, sehingga bentuknya sering disamakan dengan perahu atau tanduk kerbau. Atap ini menjorok jauh ke depan dan belakang dan melindungi badan rumah dari hujan."}}, {"@type": "Question", "name": "Terbuat dari apa atap tongkonan?", "acceptedAnswer": {"@type": "Answer", "text": "Atap tradisionalnya dari bambu belah yang diikat menjadi modul dan disusun tumpang tindih dengan ikatan rotan. Kini seng makin sering dipakai sebagai pengganti."}}, {"@type": "Question", "name": "Tongkonan menghadap ke mana?", "acceptedAnswer": {"@type": "Answer", "text": "Sumber pemerintah menyebut tongkonan dibangun menghadap utara, sedangkan lumbungnya mengarah ke selatan. Wikipedia merumuskannya sebagai sumbu utara-selatan."}}, {"@type": "Question", "name": "Apa itu alang pada rumah adat Toraja?", "acceptedAnswer": {"@type": "Answer", "text": "Alang adalah lumbung padi yang berdiri berderet di depan tongkonan. Deretan rumah dan alang saling berhadapan dengan halaman di antaranya."}}, {"@type": "Question", "name": "Apakah tongkonan dibangun tanpa paku?", "acceptedAnswer": {"@type": "Answer", "text": "Ya. Tongkonan dirakit dengan sistem pasak, takik, pen dan lubang, serta ikatan rotan, tanpa paku."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Belajar", "item": "https://octonaut.id/belajar/"}, {"@type": "ListItem", "position": 3, "name": "Arsitektur Nusantara", "item": "https://octonaut.id/belajar/arsitektur-nusantara/"}, {"@type": "ListItem", "position": 4, "name": "Tongkonan dari Kursi Arsitek: Atap Bambu Melengkung, Panggung Kayu, Alang, dan Pelajaran untuk Rancangan Hari Ini", "item": "https://octonaut.id/belajar/tongkonan/"}]}, {"@type": "VideoObject", "@id": "https://www.youtube.com/watch?v=JMAM0mBmRFI", "name": "Kenapa Atap Tongkonan Seperti Perahu? Rumah Toraja", "description": "Short 30 detik seri Arsitektur Nusantara bagian 5: Kenapa Atap Tongkonan Seperti Perahu? Rumah Toraja. Pasangan artikel di octonaut.id.", "thumbnailUrl": ["https://i.ytimg.com/vi/JMAM0mBmRFI/hqdefault.jpg"], "uploadDate": "2026-12-22T19:30:29-08:00", "duration": "PT30S", "contentUrl": "https://www.youtube.com/watch?v=JMAM0mBmRFI", "embedUrl": "https://www.youtube.com/embed/JMAM0mBmRFI", "inLanguage": "id", "publisher": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/", "sameAs": ["https://www.youtube.com/@octonautid"]}}]}</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/academy/">Octonaut Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/belajar/">Belajar</a> / <a href="/belajar/arsitektur-nusantara/">Arsitektur Nusantara</a> / <a href="/academy/arsitek/#unit-004">Unit 004</a></div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">ARSITEKTUR NUSANTARA · RUMAH ADAT TORAJA</span>
+<h1>Tongkonan dari Kursi Arsitek: Atap Bambu Melengkung, Panggung Kayu, Alang, dan Pelajaran untuk Rancangan Hari Ini</h1>
+<p class="lede">Tongkonan, rumah adat Toraja, dikenal dari atapnya yang melengkung seperti perahu dan menjorok jauh ke depan dan belakang. Di bawah atap itu ada sistem yang cermat: tiang kayu di atas batu, badan rumah yang dirakit tanpa paku, dan atap dari ikatan bambu yang disusun berlapis.</p>
+<div class="meta"><span>Ditulis oleh <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> · <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">LinkedIn</a></span><span>Terbit 27 Desember 2026</span><span>Seri Arsitektur Nusantara · bagian 5 dari 24 · <a href="/belajar/arsitektur-nusantara/">Pengantar dan daftar seri</a></span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+
+<div class="fact"><div><b>3</b><span>bagian vertikal: kaki (sullu banua), badan (kale banua), kepala (rattiang banua)</span></div><div><b>10-12</b><span>batang bambu belah per ikatan modul atap, menurut satu kajian lapangan</span></div><div><b>Tanpa paku</b><span>sambungan memakai pasak, takik, pen, dan ikatan rotan</span></div></div>
+
+<div class="note"><strong>Ringkasnya:</strong> Tongkonan adalah rumah panggung kayu dengan atap pelana melengkung yang mendominasi seluruh bangunan. Ia dibagi tiga secara vertikal: kolong, badan rumah, dan ruang atap. Sambungannya tanpa paku. Atapnya dari ikatan bambu belah yang ditumpuk berlapis. Di depannya berjajar alang, lumbung padi, sehingga rumah dan lumbung saling berhadapan.</div>
+
+<p>Tongkonan adalah rumah adat masyarakat Toraja di Sulawesi Selatan. Artikel ini membacanya dari sudut perancang: bagaimana atap besar itu dirangka, bagaimana badan rumah dipikul, bagaimana rumah dan lumbung ditata, dan apa yang bisa dipakai untuk merancang hari ini. Untuk konteks yang lebih luas, lihat seri <a href="/belajar/arsitektur-nusantara/">arsitektur nusantara</a>.</p>
+
+<h2>Atap melengkung seperti perahu</h2>
+<p>Atap tongkonan adalah atap pelana yang besar, dengan kedua ujung bubungan melengkung naik. Bentuknya sering disamakan dengan perahu atau tanduk kerbau. Atap ini menjorok jauh ke depan dan ke belakang, sehingga secara visual mendominasi seluruh bangunan.</p>
+<p>Ujung atap yang menjorok itu umumnya diberi penopang. Pada tongkonan yang dikaji Safitri (2024) di Panta'nakan Lolo, Toraja Utara, tiang depan dan belakang yang disebut <strong>tulak somba</strong> memikul bagian atap yang menjorok, yang disebut <em>longa</em>. Menariknya, kajian Oktawati dan Ansyah (2021) mencatat bahwa pada generasi rumah yang lebih tua, Banua Tamben, atap menjorok ke depan dan belakang tanpa tulak somba. Jadi bentuk ini juga berkembang dari generasi ke generasi.</p>
+
+<h2>Atap dari bambu yang disusun berlapis</h2>
+<p>Penutup atap tradisional tongkonan adalah bambu pilihan yang disusun tumpang tindih. Bambu dibelah, lalu diikat menjadi modul. Safitri mencatat setiap ikatan berisi 10 sampai 12 batang. Modul diikat ke kasau dengan rotan dan ditumpuk lapis demi lapis sampai atap kedap air. Lapisan paling atas disebut bubung.</p>
+<p>Sumber lain menyebut bilah bambu dipasang melintang, diikat dengan rotan ke kasau, dengan batang bambu utuh sebagai lapisan bawah. Susunan berlapis ini membuat atap menahan hujan sekaligus tetap bisa bernapas. Kini, seng makin sering dipakai sebagai pengganti, misalnya pada teras depan.</p>
+<p>Prinsip ini sama dengan atap ijuk atau alang-alang di daerah lain: banyak lapisan tipis yang saling menutup, dengan kemiringan cukup agar air cepat turun. Pembahasan umum ada di artikel atap dan tritisan rumah tropis.</p>
+
+<h2>Tiga bagian vertikal dan konstruksi panggung</h2>
+<p>Secara vertikal, tongkonan dibagi tiga. Bagian kaki, <strong>sullu banua</strong> (ada yang menulis sallu banua), terdiri dari pondasi, tiang, dan kolong. Bagian badan, <strong>kale banua</strong>, adalah ruang tinggal. Bagian kepala, <strong>rattiang banua</strong>, adalah ruang atap. Wikipedia mencatat fungsinya: ruang atap untuk benda pusaka, badan untuk tinggal, dan kolong untuk hewan.</p>
+<p>Rumah berdiri di atas tiang kayu besar yang diletakkan di atas batu. Tiang utama dibuat dari kayu uru. Pada rumah yang dikaji Safitri, rumah lama punya tujuh tiang uru yang berjajar di sisi lebar bangunan. Di tengah ada tiang pusat, <strong>a'riri posi</strong>, yang dianggap sakral. Pada kasus itu, tiangnya dari kayu nangka dan diukir.</p>
+<p>Tiang ditakik untuk menerima balok memanjang dan melintang. Generasi rumah yang lebih tua menunjukkan cara lain. Pada Banua Tamben, kolom dibuat dari batang kayu bulat yang disusun melintang sampai empat susun, dengan kayu besar di bawah dan kecil di atas.</p>
+
+<h2>Sambungan tanpa paku</h2>
+<p>Tongkonan dirakit dengan sistem pasak, yang oleh Rahayu (2017) disebut sebagai konstruksi bongkar pasang. Sambungannya tanpa paku dan tanpa alat penyambung selain kayu. Tiang punya lubang yang mencengkeram balok pengikat. Wikipedia menyebut teknik lidah dan alur (<em>tongue and groove</em>).</p>
+<p>Di atap, sambungan memakai ikatan rotan, takik, serta pen dan lubang. Rangka kuda-kuda mengikuti bentuk atap yang melengkung. Lantainya papan kayu di atas balok kayu keras. Pada Banua Tamben, papan lantai diikat rotan dengan celah sekitar 1 cm.</p>
+<p>Membangun tongkonan adalah kerja bersama keluarga dan kerabat. Menurut catatan Wikipedia, tongkonan besar butuh sekitar sepuluh orang selama kira-kira tiga bulan, lalu sekitar satu bulan lagi untuk mengukir dan mewarnai.</p>
+
+<h2>Ruang dalam: tangdo, sali, sumbung</h2>
+<p>Badan rumah biasanya berisi tiga ruang utama, diurutkan dari depan ke belakang. Ruang dalamnya kecil dan gelap, terutama dipakai untuk tidur, menyimpan, dan berkumpul.</p>
+<div class="tw"><table>
+<thead><tr><th>Bagian</th><th>Letak</th><th>Fungsi</th></tr></thead>
+<tbody>
+<tr><td>Tangdo</td><td>Depan (utara)</td><td>Ruang pemuka adat untuk upacara, juga teras peralihan</td></tr>
+<tr><td>Sali</td><td>Tengah</td><td>Memasak, menerima tamu, membaringkan jenazah</td></tr>
+<tr><td>Sumbung</td><td>Belakang (selatan)</td><td>Tidur dan menyimpan pusaka</td></tr>
+<tr><td>Rattiang banua</td><td>Ruang atap</td><td>Menyimpan pusaka dan benda adat</td></tr>
+<tr><td>Kolong (sullu banua)</td><td>Di bawah lantai</td><td>Tempat hewan peliharaan</td></tr>
+<tr><td>Alang</td><td>Di depan rumah, berhadapan</td><td>Lumbung padi</td></tr>
+</tbody>
+</table></div>
+
+<h2>Orientasi dan alang yang berhadapan</h2>
+<p>Dua terbitan pemerintah, Rahayu (2017) dan Bahrum (2009), menyebut tongkonan dibangun menghadap utara. Rahayu mengaitkannya dengan arah Puang Matua, Sang Pencipta, dalam kepercayaan Toraja. Bahrum menambahkan bahwa lumbungnya mengarah ke selatan.</p>
+<p>Wikipedia merumuskannya sebagai sumbu utara-selatan, dan menyebut pola depan rumah menghadap utara terutama di desa yang lebih besar. Jadi aturan ini paling tepat dibaca sebagai konvensi yang kuat. Saat mengamati tongkonan tertentu, cek orientasinya di lapangan.</p>
+<p>Di depan deretan rumah berdiri deretan <strong>alang</strong>, lumbung padi. Deretan rumah dan alang saling berhadapan, dengan halaman di antaranya. Hasilnya adalah tata tapak linear: dua baris massa sejajar yang membingkai ruang luar bersama.</p>
+
+<h2>Ukiran dan warna, secukupnya</h2>
+<p>Dinding kayu tongkonan dipenuhi ukiran. Rahayu mengutip J.S. Sande yang mencatat sedikitnya 67 motif ukiran Toraja, masing-masing dengan nama dan maknanya. Warna utamanya merah, hitam, kuning, dan putih. Menurut Wikipedia, hitam melambangkan kematian, kuning berkah dan kuasa, putih kesucian, dan merah kehidupan manusia.</p>
+<p>Pigmennya dari bahan setempat: jelaga untuk hitam, kapur untuk putih, tanah berwarna untuk merah dan kuning. Bagi perancang, ini contoh ornamen yang menyatu dengan dinding, bukan tempelan.</p>
+
+<h2>Pelajaran untuk merancang hari ini</h2>
+<ol>
+<li><strong>Atap sebagai pelindung utama.</strong> Atap yang besar dan menjorok jauh melindungi dinding dan lantai dari hujan. Pada rumah tropis, tritisan lebar sering lebih efektif daripada lapisan cat tahan air.</li>
+<li><strong>Bagi bangunan secara vertikal.</strong> Kolong, badan, dan ruang atap punya fungsi jelas. Ruang atap yang berventilasi bisa jadi gudang, dan kolong bisa jadi ruang servis atau parkir.</li>
+<li><strong>Rancang dengan modul.</strong> Ikatan bambu dengan jumlah batang tetap adalah modul yang mudah diproduksi dan diganti. Prinsip yang sama berlaku untuk panel atap atau dinding prafabrikasi.</li>
+<li><strong>Sambungan yang bisa dibongkar.</strong> Konstruksi pasak memungkinkan perbaikan dan penggantian elemen. Ini sejalan dengan gagasan bangunan yang mudah dirawat dan dibongkar pasang.</li>
+<li><strong>Tata tapak membentuk ruang luar.</strong> Deretan rumah dan alang yang berhadapan menciptakan halaman bersama. Pada perumahan, susunan massa yang saling berhadapan bisa membentuk ruang komunal yang hidup.</li>
+<li><strong>Perhatikan cahaya dalam ruang.</strong> Ruang dalam tongkonan kecil dan gelap. Kalau meminjam bentuknya untuk rumah tinggal hari ini, tambahkan bukaan dan ventilasi agar ruang tetap sehat dan terang.</li>
+</ol>
+
+<section class="quiz" aria-label="Cek pemahaman">
+<h2>Cek pemahaman</h2>
+<p>Jawab dulu dalam hati, lalu buka jawabannya.</p>
+<details><summary>Sebutkan tiga bagian vertikal tongkonan dan fungsinya.</summary><p>Sullu banua (kaki dan kolong, untuk hewan), kale banua (badan rumah, tempat tinggal), dan rattiang banua (ruang atap, menyimpan pusaka).</p></details>
+<details><summary>Bagaimana penutup atap bambu tongkonan disusun?</summary><p>Bambu dibelah, diikat menjadi modul, lalu diikat ke kasau dengan rotan dan ditumpuk berlapis sampai kedap air.</p></details>
+<details><summary>Bagaimana posisi alang terhadap tongkonan?</summary><p>Deretan alang berdiri di depan deretan rumah dan saling berhadapan, dengan halaman bersama di antaranya.</p></details>
+</section>
+
+<section class="quiz faq" aria-label="Pertanyaan umum">
+<h2>Pertanyaan yang sering diajukan</h2>
+<details><summary>Mengapa atap tongkonan berbentuk perahu?</summary><p>Atap tongkonan adalah atap pelana besar dengan ujung bubungan melengkung naik, sehingga bentuknya sering disamakan dengan perahu atau tanduk kerbau. Atap ini menjorok jauh ke depan dan belakang dan melindungi badan rumah dari hujan.</p></details>
+<details><summary>Terbuat dari apa atap tongkonan?</summary><p>Atap tradisionalnya dari bambu belah yang diikat menjadi modul dan disusun tumpang tindih dengan ikatan rotan. Kini seng makin sering dipakai sebagai pengganti.</p></details>
+<details><summary>Tongkonan menghadap ke mana?</summary><p>Sumber pemerintah menyebut tongkonan dibangun menghadap utara, sedangkan lumbungnya mengarah ke selatan. Wikipedia merumuskannya sebagai sumbu utara-selatan.</p></details>
+<details><summary>Apa itu alang pada rumah adat Toraja?</summary><p>Alang adalah lumbung padi yang berdiri berderet di depan tongkonan. Deretan rumah dan alang saling berhadapan dengan halaman di antaranya.</p></details>
+<details><summary>Apakah tongkonan dibangun tanpa paku?</summary><p>Ya. Tongkonan dirakit dengan sistem pasak, takik, pen dan lubang, serta ikatan rotan, tanpa paku.</p></details>
+</section>
+
+<aside class="note">Artikel ini mendukung unit <a href="/academy/arsitek/#unit-004">N.71ARS00.004.1 Melakukan Integrasi Pengetahuan Perancangan Arsitektur</a> di SKKNI bidang Arsitektur (<a href="https://jdih.kemnaker.go.id/peraturan/detail/3037/keputusan-menteri-ketenagakerjaan-nomor-120-tahun-2026" target="_blank" rel="noopener">Kepmenaker No. 120 Tahun 2026</a>). Materi ringkas, latihan, video, dan rujukan unit ada di <a href="/academy/arsitek/">Jalur Arsitek</a>. Octonaut Academy adalah media belajar mandiri, bukan pelatihan atau sertifikasi resmi.</aside>
+
+<div class="pn"><a class="prev" href="/belajar/rumah-gadang/"><small>← Bagian 4</small>Rumah Gadang</a></div>
+
+<aside class="cta-kalk" aria-label="Kalkulator lahan"><p><strong>Merancang rumah atau bangunan kecil?</strong> Cek batas luas bangunan (KDB, KLB, KDH, GSB) dan perkiraan biaya bangun lahan Anda di Kalkulator Octonaut, gratis tanpa login.</p><a href="/kalkulator/" data-cta="bawah">Buka kalkulator →</a></aside>
+
+<section class="yt-videos" aria-label="Video singkat">
+<h2>Video singkat</h2>
+<figure class="yt-video short"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/JMAM0mBmRFI" title="Kenapa Atap Tongkonan Seperti Perahu? Rumah Toraja" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Kenapa Atap Tongkonan Seperti Perahu? Rumah Toraja · <a href="https://www.youtube.com/watch?v=JMAM0mBmRFI" target="_blank" rel="noopener">Tonton di YouTube</a> · <a href="https://www.youtube.com/playlist?list=PLBp3xUXX9Ec0" target="_blank" rel="noopener">Semua 24 video seri ini</a></figcaption></figure>
+</section>
+
+<aside class="yt-cta"><p>Lebih mudah dengan video? Tonton ke-24 video singkat seri Arsitektur Nusantara dalam satu playlist di YouTube.</p><a class="yt" href="https://www.youtube.com/playlist?list=PLBp3xUXX9Ec0" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Buka playlist <small>@octonautid</small></span></a></aside>
+<aside class="author-card" aria-label="Tentang penulis"><b>Tentang penulis.</b> <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> adalah arsitek yang menyusun aplikasi dan materi belajar Octonaut. <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">Profil LinkedIn</a>.</aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul><li><a href="https://en.wikipedia.org/wiki/Tongkonan" target="_blank" rel="noopener">Tongkonan</a>, Wikipedia: Atap pelana besar yang mendominasi, bambu diikat rotan ke kasau, seng sebagai pengganti, tiang dengan lubang dan sambungan lidah-alur tanpa paku, sumbu utara-selatan, alang berhadapan, fungsi tiga tingkat, waktu bangun, warna dan pigmen.</li><li><a href="https://lobo.apps01.yorku.ca/wp-content/uploads/2021/09/Rahayu-2017.pdf" target="_blank" rel="noopener">Tongkonan: Mahakarya Arsitektur Tradisional Suku Toraja</a>, Weni Rahayu, Badan Pengembangan dan Pembinaan Bahasa, Kemendikbud (2017): Menghadap utara dan kaitannya dengan Puang Matua, rumah dan alang berhadapan, tangdo-sali-sumbung, konstruksi pasak tanpa paku, kayu uru, atap bambu tumpang tindih, 67 motif ukiran menurut J.S. Sande.</li><li><a href="https://core.ac.uk/download/227154904.pdf" target="_blank" rel="noopener">Bangunan Sosial Tongkonan</a>, Shaifuddin Bahrum, Departemen Kebudayaan dan Pariwisata (2009): Rumah mengarah ke utara dan lumbung ke selatan, atap seperti perahu atau tanduk kerbau, ariri possi sebagai tiang pusat.</li><li><a href="https://ojs.upj.ac.id/index.php/journal_widya/article/download/874/pdf_1" target="_blank" rel="noopener">Eksistensi Desain Tongkonan terhadap Penggunaan Material Pabrikasi di Desa Panta&#x27;nakan Lolo, Toraja Utara</a>, Ratna Safitri, Widyakala Vol. 11 No. 1 (2024): Tujuh tiang uru, a&#x27;riri posi dari kayu nangka, tulak somba dan longa, sambungan ikat-takik-pen, ikatan bambu 10-12 batang, bubung, tangdo beratap seng.</li><li><a href="https://core.ac.uk/download/478474576.pdf" target="_blank" rel="noopener">Karakteristik Struktur dan Konstruksi Banua Tamben</a>, Oktawati dan Ansyah, Jurnal Nature Vol. 8 No. 1 (2021): Kolom kayu buangin disusun sampai empat susun, sambungan tanpa paku, celah lantai sekitar 1 cm, atap tanpa tulak somba, pembagian sullu-kale-rattiang banua.</li><li>Ilustrasi dan tabel disusun Octonaut dari sumber di atas. Angka yang sumbernya berbeda ditulis sebagai rentang atau disebut sumbernya.</li></ul>
+</section>
+<div class="more"><a class="fill" href="/academy/arsitek/#unit-004">Unit 004 di Jalur Arsitek</a><a href="/belajar/">Semua artikel</a><a href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener">Kanal YouTube Octonaut</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="https://litebim.octonaut.id/">LiteBIM</a>
+<a href="https://studio.octonaut.id/">Octopus Studio</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk keputusan proyek, pakai peraturan, SNI, dan dokumen kontrak yang berlaku.</span></div>
+</footer>
+
+</div>
+</body>
+</html>
