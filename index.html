@@ -171,6 +171,7 @@ footer nav{display:flex;gap:28px;flex-wrap:wrap}
 footer nav a{color:var(--dark-text);text-decoration:none}
 footer .fine{border-top:1px solid var(--dark-rule);padding-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-family:var(--mono);font-size:13px}
 /* responsive */
+@media (max-width:1280px){.nav nav{gap:20px}.nav nav a{white-space:nowrap}}
 @media (max-width:1100px){
  .cards,.cards.c3,.feats,.posts{grid-template-columns:repeat(2,minmax(0,1fr))}
  .flow{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -200,6 +201,7 @@ footer .fine{border-top:1px solid var(--dark-rule);padding-top:20px;display:flex
 <nav aria-label="Navigasi utama">
 <a href="#produk">Produk</a>
 <a href="/academy/">Octonaut Academy</a>
+<a href="https://galeri.octonaut.id/">Galeri</a>
 <a href="#alur">Alur kerja</a>
 <a href="#fitur">Fitur</a>
 <a href="/kalkulator/">Kalkulator</a>
@@ -232,7 +234,7 @@ footer .fine{border-top:1px solid var(--dark-rule);padding-top:20px;display:flex
 <section class="sec" id="produk">
 <div class="head-row">
 <div class="head" style="max-width:760px"><span class="eyebrow">Empat aplikasi, satu ekosistem</span><h2>Pilih alat yang sesuai tahap pekerjaan Anda</h2></div>
-<p>Semua aplikasi jalan langsung di browser, tanpa instalasi: cukup buka tautannya di komputer atau tablet. Data proyek tersimpan per proyek dan bisa diekspor.</p>
+<p>Semua aplikasi jalan langsung di browser, tanpa instalasi: cukup buka tautannya di komputer atau tablet. Data proyek tersimpan per proyek dan bisa diekspor. Lihat contoh rumah buatan pengguna LiteBIM di <a href="https://galeri.octonaut.id/">Galeri Desain</a>.</p>
 </div>
 <div class="cards">
 <article class="card">
@@ -437,6 +439,7 @@ if(window.gtag)gtag('event','pilih_masukan',{aplikasi:sel.value});});})();
 <nav aria-label="Tautan footer">
 <a href="https://litebim.octonaut.id/">LiteBIM</a>
 <a href="https://studio.octonaut.id/">Octopus Studio</a>
+<a href="https://galeri.octonaut.id/">Galeri Desain</a>
 <a href="/belajar/">Belajar</a>
 <a href="/project-manajemen/">Project manajemen</a>
 <a href="/academy/">Octonaut Academy</a>
