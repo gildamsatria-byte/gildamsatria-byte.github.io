@@ -2,11 +2,12 @@ name: Terbitkan seri Arsitektur Nusantara
 
 # Menerbitkan artikel seri Arsitektur Nusantara sesuai jadwal di
 # _terjadwal/nusantara/publish.py (tanggal di zona Asia/Jakarta).
-# Jalan setiap hari pukul 00.01 WIB, dengan cadangan pukul 06.00 WIB.
+# Jalan setiap jam (menit ke-7). Jadwal GitHub kadang terlewat, jadi pengecekan
+# tiap jam memastikan artikel yang tanggalnya sudah tiba tetap terbit. Skrip idempoten:
+# bila tidak ada artikel baru, tidak ada commit.
 on:
   schedule:
-    - cron: '1 17 * * *'
-    - cron: '0 23 * * *'
+    - cron: '7 * * * *'
   workflow_dispatch:
 
 permissions:

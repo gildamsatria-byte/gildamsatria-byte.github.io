@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (u.hostname === 'octonaut.id' && u.pathname === '/kalkulator/' && a.dataset.cta) {
+      gtag('event', 'klik_cta_kalkulator', { posisi: a.dataset.cta, halaman: location.pathname });
+      return;
+    }
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Maclaine Pont dan Karsten: Aula ITB sampai Pasar Gede · Octonaut</title>
+<meta name="description" content="Maclaine Pont merancang Aula Barat ITB, Thomas Karsten merancang kota dan pasar. Cara keduanya memadukan arsitektur nusantara dengan teknik modern.">
+<link rel="canonical" href="https://octonaut.id/belajar/maclaine-pont-dan-karsten/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/maclaine-pont-dan-karsten/">
+<meta property="og:title" content="Maclaine Pont dan Karsten: Aula ITB sampai Pasar Gede · Octonaut">
+<meta property="og:description" content="Maclaine Pont merancang Aula Barat ITB, Thomas Karsten merancang kota dan pasar. Cara keduanya memadukan arsitektur nusantara dengan teknik modern.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta property="article:published_time" content="2026-12-28">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Maclaine Pont dan Thomas Karsten: Memadukan Arsitektur Nusantara dengan Teknik Modern, dari Aula Barat ITB sampai Pasar Gede", "description": "Maclaine Pont merancang Aula Barat ITB, Thomas Karsten merancang kota dan pasar. Cara keduanya memadukan arsitektur nusantara dengan teknik modern.", "inLanguage": "id-ID", "datePublished": "2026-12-28", "dateModified": "2026-12-28", "author": {"@type": "Person", "@id": "https://octonaut.id/penulis/gildam-satria/#person", "name": "Gildam Satria", "honorificPrefix": "Ar.", "honorificSuffix": "S.T., M.T., IPM, IAI", "jobTitle": "Arsitek", "url": "https://octonaut.id/penulis/gildam-satria/", "sameAs": ["https://www.linkedin.com/in/gildam-satria-751ba28b/"], "worksFor": {"@id": "https://octonaut.id/#org"}}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/logo.png"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/maclaine-pont-dan-karsten/", "isPartOf": {"@type": "CreativeWorkSeries", "name": "Seri Arsitektur Nusantara"}, "about": [{"@type": "Thing", "name": "Arsitektur nusantara"}, {"@type": "Thing", "name": "SKKNI Arsitektur unit 004 Melakukan Integrasi Pengetahuan Perancangan Arsitektur"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Siapa arsitek Aula Barat ITB?", "acceptedAnswer": {"@type": "Answer", "text": "Aula Barat dan Aula Timur ITB dirancang oleh Henri Maclaine Pont. Menurut ITB, keduanya dirancang pada 1918 sebagai gedung kuliah pertama Technische Hoogeschool Bandung."}}, {"@type": "Question", "name": "Atap Aula Barat ITB terinspirasi rumah adat apa?", "acceptedAnswer": {"@type": "Answer", "text": "Sumber berbeda. ITB menyebut atapnya mirip rumah Batak dan Minangkabau, sebagian membandingkannya dengan capit gunting Sunda, dan ada yang menyebutnya julang ngapak."}}, {"@type": "Question", "name": "Siapa arsitek Pasar Gede Solo?", "acceptedAnswer": {"@type": "Answer", "text": "Pasar Gede dirancang oleh Thomas Karsten atas perintah Pakubuwono X. Pembangunannya dimulai 1927 dan pasar diresmikan pada 12 Januari 1930."}}, {"@type": "Question", "name": "Apa itu arsitektur Indis?", "acceptedAnswer": {"@type": "Answer", "text": "Istilah untuk arsitektur masa Hindia Belanda yang memadukan unsur Eropa dan Nusantara. ITB menyebut Aula Barat dan Timur bergaya Indo-Eropa atau Indis tropis."}}, {"@type": "Question", "name": "Apa karya Maclaine Pont selain Aula ITB?", "acceptedAnswer": {"@type": "Answer", "text": "Di antaranya Museum Trowulan lama di Mojokerto dan Gereja Katolik Pohsarang di Kediri yang dibangun sekitar 1936-1937."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Belajar", "item": "https://octonaut.id/belajar/"}, {"@type": "ListItem", "position": 3, "name": "Arsitektur Nusantara", "item": "https://octonaut.id/belajar/arsitektur-nusantara/"}, {"@type": "ListItem", "position": 4, "name": "Maclaine Pont dan Thomas Karsten: Memadukan Arsitektur Nusantara dengan Teknik Modern, dari Aula Barat ITB sampai Pasar Gede", "item": "https://octonaut.id/belajar/maclaine-pont-dan-karsten/"}]}, {"@type": "VideoObject", "@id": "https://www.youtube.com/watch?v=ADIcPQiL__0", "name": "Atap Adat, Teknik Modern: Aula ITB & Pasar Gede Solo", "description": "Short 30 detik seri Arsitektur Nusantara bagian 6: Atap Adat, Teknik Modern: Aula ITB & Pasar Gede Solo. Pasangan artikel di octonaut.id.", "thumbnailUrl": ["https://i.ytimg.com/vi/ADIcPQiL__0/hqdefault.jpg"], "uploadDate": "2026-12-22T19:29:04-08:00", "duration": "PT30S", "contentUrl": "https://www.youtube.com/watch?v=ADIcPQiL__0", "embedUrl": "https://www.youtube.com/embed/ADIcPQiL__0", "inLanguage": "id", "publisher": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/", "sameAs": ["https://www.youtube.com/@octonautid"]}}]}</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/academy/">Octonaut Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/belajar/">Belajar</a> / <a href="/belajar/arsitektur-nusantara/">Arsitektur Nusantara</a> / <a href="/academy/arsitek/#unit-004">Unit 004</a></div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">ARSITEKTUR NUSANTARA · TOKOH</span>
+<h1>Maclaine Pont dan Thomas Karsten: Memadukan Arsitektur Nusantara dengan Teknik Modern, dari Aula Barat ITB sampai Pasar Gede</h1>
+<p class="lede">Dua insinyur lulusan Delft bekerja di Hindia Belanda pada awal abad ke-20. Henri Maclaine Pont mencari bentuk atap dan ruang dari tradisi setempat. Herman Thomas Karsten membawa pertanyaan yang sama ke skala kota dan pasar.</p>
+<div class="meta"><span>Ditulis oleh <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> · <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">LinkedIn</a></span><span>Terbit 28 Desember 2026</span><span>Seri Arsitektur Nusantara · bagian 6 dari 24 · <a href="/belajar/arsitektur-nusantara/">Pengantar dan daftar seri</a></span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+
+<div class="fact"><div><b>1918</b><span>tahun Aula Barat dan Aula Timur ITB dirancang Maclaine Pont (ITB)</span></div><div><b>3 Juli 1920</b><span>Technische Hoogeschool Bandung, cikal bakal ITB, dibuka</span></div><div><b>1930</b><span>Pasar Gede Solo rancangan Karsten diresmikan, 12 Januari</span></div></div>
+
+<div class="note"><strong>Ringkasnya:</strong> Maclaine Pont dan Karsten sama-sama menolak gedung kolonial yang sekadar menyalin Eropa. Maclaine Pont bekerja lewat atap, kayu, dan bahan setempat. Karsten bekerja lewat rencana kota dan pasar yang sehat. Keduanya tetap bekerja di dalam sistem kolonial, dan itu perlu dibaca dengan kritis.</div>
+
+<p>Pada awal abad ke-20, gedung pemerintah di Hindia Belanda umumnya meniru gaya Eropa. Kolom, pedimen, dan simetri klasik dibawa ke iklim tropis lembap, seperti dibahas di <a href="/belajar/sejarah-arsitektur-renaisans-sampai-neoklasik/">sejarah arsitektur Renaisans sampai Neoklasik</a>. Dua arsitek mencoba jalan lain. Mereka belajar dari rumah dan candi setempat, lalu menggabungkannya dengan teknik modern.</p>
+
+<h2>Dua insinyur Delft di Semarang</h2>
+<p>Henri Maclaine Pont lahir di Batavia pada 1884 dan belajar teknik sipil di Delft. Ia kembali ke Hindia Belanda dan pada 1911 mendapat proyek besar pertamanya, kantor pusat perusahaan trem uap Semarang-Cheribon. Ia lalu membuka biro di Semarang.</p>
+<p>Herman Thomas Karsten lahir di Amsterdam pada tahun yang sama dan juga belajar di Delft. Saat masih mahasiswa, ia terlibat dalam reformasi perumahan rakyat di Amsterdam. Ia datang ke Hindia Belanda atas undangan Maclaine Pont, teman kuliahnya, untuk membantu biro tersebut. Ketika Maclaine Pont sakit dan pulang ke Belanda, biro itu dijual kepada Karsten dan rekan-rekannya.</p>
+
+<h2>Aula Barat dan Aula Timur ITB: atap besar dari kayu kecil</h2>
+<p>Karya Maclaine Pont yang paling dikenal adalah dua aula kembar di kampus Technische Hoogeschool (THS) Bandung. Menurut ITB, aula ini dirancang pada 1918 di Utrecht dan dibangun dalam waktu sekitar setahun. THS sendiri dibuka pada 3 Juli 1920. Kedua aula menjadi gedung kuliah pertama THS.</p>
+<p>Ciri utamanya adalah atap yang tinggi dan melengkung di ujung. Sumber berbeda soal asal bentuknya. Laman ITB menyebut atapnya mirip rumah Batak dan Minangkabau, dan sebagian orang membandingkannya dengan bentuk capit gunting Sunda. Artikel Good News from Indonesia menyebutnya mirip sayap burung yang terbentang, julang ngapak. ITB sendiri menilai rancangan ini menciptakan bentuk baru, bukan menyalin satu rumah adat.</p>
+<p>Yang paling menarik bagi arsitek adalah strukturnya. ITB mencatat atap berbentang besar ini disusun dari potongan kayu berukuran kecil dengan teknik kayu laminasi, teknologi modern pada masanya. Penutupnya sirap kayu. Dinding luar memakai batu kali dan bata, dengan bukaan ventilasi di bagian bawah dan atas. Selasar terbuka ditopang kolom besar dari batu kali. Bukaan atas dan bawah ini memungkinkan ventilasi silang di iklim Bandung yang lembap.</p>
+<p>Kedua aula sudah berstatus cagar budaya tingkat kota dan provinsi. Pada September 2025 Tim Ahli Cagar Budaya Nasional meninjaunya dalam proses pengusulan peringkat nasional.</p>
+
+<h2>Trowulan dan Gereja Pohsarang</h2>
+<p>Maclaine Pont juga meneliti arsitektur Jawa pra-Islam. Ia ikut mendirikan Museum Trowulan lama bersama Bupati Mojokerto Kromodjojo Adinegoro, terutama untuk menahan penjarahan di situs Trowulan. Wikipedia mencatat museum lama ini berdiri pada 1932.</p>
+<p>Gereja Katolik Pohsarang (Puhsarang) di Kediri dibangun sekitar 1936-1937. Kajian mahasiswa arsitektur Universitas Brawijaya mencatat proyek ini digagas sejak 1933 oleh Pastor Jan Wolters, yang memilih Maclaine Pont karena minatnya pada budaya Jawa. Kajian itu menyebut bentuk gereja terinspirasi Museum Trowulan, yang memadukan eksperimen struktur modern dengan atap Jawa. Tata duduknya mengikuti kebiasaan lesehan, melingkar menghadap altar, dan ukurannya dihitung dengan sistem petungan Jawa. Tiang berdiri di atas umpak setinggi sekitar 0,3 m. Pada 2024 Kemendikbudristek menetapkan gereja ini sebagai cagar budaya peringkat nasional.</p>
+
+<h2>Karsten: dari rencana kota sampai pasar</h2>
+<p>Karsten bekerja di skala yang lebih besar. Ia menjadi konsultan perencanaan untuk Semarang, Bogor, Madiun, Malang, Batavia, Magelang, dan Bandung, serta terlibat di banyak kota lain. Rencananya untuk kawasan Candi Baru (Nieuw Tjandi) di Semarang disetujui sekitar 1917. Kawasan ini memiliki alun-alun, fasilitas olahraga, serta tempat mandi dan cuci umum.</p>
+<p>Gagasan pokok Karsten adalah menolak perencanaan kolonial yang memisahkan penduduk berdasarkan etnis dan ras. Ia berpendapat aspek sosial dan teknis perencanaan harus diselesaikan bersama. Makalahnya tentang perencanaan kota Hindia (1921) memengaruhi pedoman perumahan pemerintah pada 1926 dan 1928.</p>
+<p>Karya bangunannya yang paling dikenal adalah pasar. <strong>Pasar Gede</strong> di Solo dibangun atas perintah Pakubuwono X, mulai 1927 dan diresmikan 12 Januari 1930. Bangunannya dua lantai. Lantai atas dipakai untuk daging dan ikan sehingga lalat berkurang dan aliran udara lebih baik. Lantai bawah sedikit lebih tinggi dari jalan agar barang mudah didorong keluar masuk. Gerbang utamanya menyerupai atap keraton.</p>
+<p><strong>Pasar Johar</strong> di Semarang, menurut detikcom, dirancang Karsten pada 1933 dan mulai dibangun 1938. Penopang atapnya berbentuk cendawan, dengan bagian atap segi delapan yang ditinggikan. Rancangannya sengaja menyulitkan burung bersarang dan orang memaku struktur, agar pasar tetap bersih. Saat kebakaran 9 Mei 2015, struktur betonnya tetap berdiri meski kios di dalamnya hangus. Dosen teknik sipil yang diwawancarai detikcom mengaitkannya dengan mutu beton yang tinggi, dan struktur ini kemudian diselidiki untuk rehabilitasi.</p>
+
+<h2>Perbandingan cara kerja keduanya</h2>
+<div class="tw"><table>
+<thead><tr><th>Aspek</th><th>Henri Maclaine Pont</th><th>Herman Thomas Karsten</th></tr></thead>
+<tbody>
+<tr><td>Skala utama</td><td>Bangunan tunggal</td><td>Kota, kawasan, dan pasar</td></tr>
+<tr><td>Karya kunci</td><td>Aula Barat dan Timur ITB, Museum Trowulan lama, Gereja Pohsarang</td><td>Rencana Candi Baru Semarang, Pasar Gede Solo, Pasar Johar Semarang</td></tr>
+<tr><td>Sumber gagasan</td><td>Atap rumah adat, arsitektur Jawa pra-Islam</td><td>Kampung, pasar, dan kebutuhan sosial penduduk</td></tr>
+<tr><td>Teknik modern</td><td>Kayu laminasi untuk bentang besar</td><td>Beton bertulang, penopang cendawan</td></tr>
+<tr><td>Jawaban iklim</td><td>Ventilasi atas dan bawah, selasar terbuka, atap tinggi</td><td>Lantai atas untuk daging dan ikan demi aliran udara, bagian atap segi delapan yang ditinggikan</td></tr>
+</tbody>
+</table></div>
+
+<h2>Membaca konteks kolonial</h2>
+<p>Karya keduanya mudah dipuji, tetapi tetap lahir di dalam sistem kolonial. Mahasiswa angkatan pertama THS berjumlah 28 orang: 22 orang Eropa, 2 orang pribumi, dan 4 orang Tionghoa. Gedung yang menghormati bentuk Nusantara itu awalnya melayani sedikit sekali warga Nusantara.</p>
+<p>Rencana kota Karsten juga punya batas. Kawasan Candi Baru tidak memisahkan penghuni secara etnis seketat kawasan lama, tetapi masih sangat berlapis menurut kelas. Rumah besarnya ditujukan untuk orang Belanda dan warga kaya, dan sedikit warga miskin yang pindah ke sana. Maclaine Pont sendiri sempat berpolemik dengan Prof. Wolff Schoemaker. Polemik ini menunjukkan bahwa arah arsitektur Hindia saat itu masih diperdebatkan. Konteks lebih luas tentang periode ini ada di artikel <a href="/belajar/sejarah-arsitektur-indonesia/">sejarah arsitektur Indonesia</a>.</p>
+
+<h2>Pelajaran untuk merancang hari ini</h2>
+<ol>
+<li><strong>Pelajari prinsip, bukan menyalin bentuk.</strong> Aula ITB tidak menyalin satu rumah adat. Ia mengambil logika atap tinggi dan bertritisan lalu membuat bentuk baru.</li>
+<li><strong>Teknologi melayani bentuk lokal.</strong> Kayu laminasi memungkinkan bentang besar dari kayu kecil. Hari ini prinsip yang sama berlaku untuk bambu laminasi atau kayu rekayasa.</li>
+<li><strong>Rancang untuk udara.</strong> Bukaan atas dan bawah, selasar, dan atap yang ditinggikan adalah alat pendingin pasif yang murah.</li>
+<li><strong>Pasar adalah soal kesehatan.</strong> Karsten memisahkan zona basah, mengatur aliran udara, dan menyulitkan burung bersarang. Ini pelajaran langsung untuk pasar dan kantin hari ini.</li>
+<li><strong>Tanyakan siapa yang dilayani.</strong> Bentuk yang menghormati tradisi belum tentu adil. Arsitek perlu memeriksa siapa yang benar-benar memakai ruangnya.</li>
+</ol>
+
+<section class="quiz" aria-label="Cek pemahaman">
+<h2>Cek pemahaman</h2>
+<p>Jawab dulu dalam hati, lalu buka jawabannya.</p>
+<details><summary>Teknik apa yang dipakai Maclaine Pont agar atap Aula ITB bisa berbentang besar?</summary><p>Kayu laminasi, yaitu potongan kayu berukuran kecil yang disusun berlapis untuk membentuk bentang besar.</p></details>
+<details><summary>Mengapa lantai atas Pasar Gede dipakai untuk daging dan ikan?</summary><p>Supaya lalat berkurang dan aliran udara lebih baik, sehingga pasar lebih sehat.</p></details>
+<details><summary>Apa gagasan pokok Karsten dalam perencanaan kota?</summary><p>Menolak pemisahan penduduk berdasarkan etnis dan ras, dan menyelesaikan aspek sosial serta teknis perencanaan secara bersamaan.</p></details>
+</section>
+
+<section class="quiz faq" aria-label="Pertanyaan umum">
+<h2>Pertanyaan yang sering diajukan</h2>
+<details><summary>Siapa arsitek Aula Barat ITB?</summary><p>Aula Barat dan Aula Timur ITB dirancang oleh Henri Maclaine Pont. Menurut ITB, keduanya dirancang pada 1918 sebagai gedung kuliah pertama Technische Hoogeschool Bandung.</p></details>
+<details><summary>Atap Aula Barat ITB terinspirasi rumah adat apa?</summary><p>Sumber berbeda. ITB menyebut atapnya mirip rumah Batak dan Minangkabau, sebagian membandingkannya dengan capit gunting Sunda, dan ada yang menyebutnya julang ngapak.</p></details>
+<details><summary>Siapa arsitek Pasar Gede Solo?</summary><p>Pasar Gede dirancang oleh Thomas Karsten atas perintah Pakubuwono X. Pembangunannya dimulai 1927 dan pasar diresmikan pada 12 Januari 1930.</p></details>
+<details><summary>Apa itu arsitektur Indis?</summary><p>Istilah untuk arsitektur masa Hindia Belanda yang memadukan unsur Eropa dan Nusantara. ITB menyebut Aula Barat dan Timur bergaya Indo-Eropa atau Indis tropis.</p></details>
+<details><summary>Apa karya Maclaine Pont selain Aula ITB?</summary><p>Di antaranya Museum Trowulan lama di Mojokerto dan Gereja Katolik Pohsarang di Kediri yang dibangun sekitar 1936-1937.</p></details>
+</section>
+
+<aside class="note">Artikel ini mendukung unit <a href="/academy/arsitek/#unit-004">N.71ARS00.004.1 Melakukan Integrasi Pengetahuan Perancangan Arsitektur</a> di SKKNI bidang Arsitektur (<a href="https://jdih.kemnaker.go.id/peraturan/detail/3037/keputusan-menteri-ketenagakerjaan-nomor-120-tahun-2026" target="_blank" rel="noopener">Kepmenaker No. 120 Tahun 2026</a>). Materi ringkas, latihan, video, dan rujukan unit ada di <a href="/academy/arsitek/">Jalur Arsitek</a>. Octonaut Academy adalah media belajar mandiri, bukan pelatihan atau sertifikasi resmi.</aside>
+
+<div class="pn"><a class="prev" href="/belajar/tongkonan/"><small>← Bagian 5</small>Tongkonan</a><a class="next" href="/belajar/rumah-kayu-tahan-gempa/"><small>Bagian 7 →</small>Rumah Tahan Gempa</a></div>
+
+<aside class="cta-kalk" aria-label="Kalkulator lahan"><p><strong>Merancang rumah atau bangunan kecil?</strong> Cek batas luas bangunan (KDB, KLB, KDH, GSB) dan perkiraan biaya bangun lahan Anda di Kalkulator Octonaut, gratis tanpa login.</p><a href="/kalkulator/" data-cta="bawah">Buka kalkulator →</a></aside>
+
+<section class="yt-videos" aria-label="Video singkat">
+<h2>Video singkat</h2>
+<figure class="yt-video short"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/ADIcPQiL__0" title="Atap Adat, Teknik Modern: Aula ITB &amp; Pasar Gede Solo" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Atap Adat, Teknik Modern: Aula ITB &amp; Pasar Gede Solo · <a href="https://www.youtube.com/watch?v=ADIcPQiL__0" target="_blank" rel="noopener">Tonton di YouTube</a> · <a href="https://www.youtube.com/playlist?list=PLBp3xUXX9Ec0" target="_blank" rel="noopener">Semua 24 video seri ini</a></figcaption></figure>
+</section>
+
+<aside class="yt-cta"><p>Lebih mudah dengan video? Tonton ke-24 video singkat seri Arsitektur Nusantara dalam satu playlist di YouTube.</p><a class="yt" href="https://www.youtube.com/playlist?list=PLBp3xUXX9Ec0" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Buka playlist <small>@octonautid</small></span></a></aside>
+<aside class="author-card" aria-label="Tentang penulis"><b>Tentang penulis.</b> <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> adalah arsitek yang menyusun aplikasi dan materi belajar Octonaut. <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">Profil LinkedIn</a>.</aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul><li><a href="https://itb.ac.id/news/itbs-west-hall-and-east-hall-proposed-as-national-cultural-heritage-sites/62869" target="_blank" rel="noopener">ITB&#x27;s West Hall and East Hall Proposed as National Cultural Heritage Sites</a>, Institut Teknologi Bandung: Dirancang 1918 di Utrecht, dibangun dalam setahun, inspirasi atap, sirap, batu kali dan bata, ventilasi, selasar, status cagar budaya, kunjungan TACB 2025..</li><li><a href="https://itb.ac.id/news/4049.xhtml" target="_blank" rel="noopener">West Hall and East Hall of ITB, the Timeless Twin Building</a>, Institut Teknologi Bandung: Kayu laminasi, bentang besar dari kayu kecil, ventilasi untuk iklim tropis..</li><li><a href="https://ceritakawan.goodnewsfromindonesia.id/humaniora/sejarah-hari-ini-3-juli-1920-technische-hoogeschool-cikal-bakal-institut-teknologi-bandung" target="_blank" rel="noopener">Sejarah Hari Ini 3 Juli 1920: Technische Hoogeschool</a>, Good News from Indonesia: Tanggal pembukaan THS, komposisi 28 mahasiswa pertama, sebutan julang ngapak..</li><li><a href="https://en.wikipedia.org/wiki/Henri_Maclaine_Pont" target="_blank" rel="noopener">Henri Maclaine Pont</a>, Wikipedia: Lahir 1884 di Batavia, studi Delft, proyek 1911, biro di Semarang yang dijual ke Karsten, Museum Trowulan 1932, Pohsarang, polemik dengan Wolff Schoemaker..</li><li><a href="https://en.wikipedia.org/wiki/Trowulan_Museum" target="_blank" rel="noopener">Trowulan Museum</a>, Wikipedia: Museum lama didirikan bersama Bupati Kromodjojo Adinegoro untuk menahan penjarahan..</li><li><a href="https://arsitektur.studentjournal.ub.ac.id/index.php/jma/article/view/731/609" target="_blank" rel="noopener">Geometri Arsitektur pada Gereja Katolik Santa Maria Puhsarang (Eliza dan Amiuza)</a>, Universitas Brawijaya: Digagas 1933, dibangun 1936, Pastor Jan Wolters, inspirasi Museum Trowulan, lesehan, petungan, umpak 0,3 m..</li><li><a href="https://lifestyle.seatoday.com/putu-elmira/7748/puhsarang-church-in-kediri-designated-as-national-cultural-heritage" target="_blank" rel="noopener">Puhsarang Church in Kediri Designated as National Cultural Heritage</a>, SEA Today: Dibangun 1936-1937, penetapan cagar budaya nasional 2024..</li><li><a href="https://en.wikipedia.org/wiki/Thomas_Karsten" target="_blank" rel="noopener">Thomas Karsten</a>, Wikipedia: Lahir 1884 Amsterdam, studi Delft, reformasi perumahan, undangan Maclaine Pont, daftar kota, makalah 1921, penolakan segregasi etnis..</li><li><a href="https://en.wikipedia.org/wiki/Dutch_architecture_in_Semarang" target="_blank" rel="noopener">Dutch architecture in Semarang</a>, Wikipedia: Rencana Candi Baru sekitar 1917, fasilitas umum, pelapisan kelas..</li><li><a href="https://en.wikipedia.org/wiki/Pasar_Gede_Hardjonagoro" target="_blank" rel="noopener">Pasar Gede Hardjonagoro</a>, Wikipedia: Perintah Pakubuwono X, mulai 1927, diresmikan 12 Januari 1930, dua lantai, lantai atas daging dan ikan, gerbang..</li><li><a href="https://news.detik.com/berita/d-2912585/ini-rahasia-cendawan-pasar-johar-rancangan-belanda-yang-kokoh-meski-terbakar" target="_blank" rel="noopener">Ini Rahasia Cendawan Pasar Johar Rancangan Belanda yang Kokoh Meski Terbakar</a>, detikcom: Dirancang 1933, dibangun 1938, penopang cendawan, atap segi delapan, desain anti burung dan paku, kebakaran 2015..</li><li><a href="https://e-journal.trisakti.ac.id/index.php/agora/article/view/9849" target="_blank" rel="noopener">Penyelidikan Struktur Bangunan Cagar Budaya Pasar Johar Semarang (Purnomo dkk., 2021)</a>, Agora, Universitas Trisakti: Penyelidikan struktur pascakebakaran untuk rehabilitasi..</li><li>Ilustrasi dan tabel disusun Octonaut dari sumber di atas. Angka yang sumbernya berbeda ditulis sebagai rentang atau disebut sumbernya.</li></ul>
+</section>
+<div class="more"><a class="fill" href="/academy/arsitek/#unit-004">Unit 004 di Jalur Arsitek</a><a href="/belajar/">Semua artikel</a><a href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener">Kanal YouTube Octonaut</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="https://litebim.octonaut.id/">LiteBIM</a>
+<a href="https://studio.octonaut.id/">Octopus Studio</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2026 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk keputusan proyek, pakai peraturan, SNI, dan dokumen kontrak yang berlaku.</span></div>
+</footer>
+
+</div>
+</body>
+</html>
