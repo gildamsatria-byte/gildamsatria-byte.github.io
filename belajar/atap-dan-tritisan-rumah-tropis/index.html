@@ -1,0 +1,200 @@
+<!doctype html>
+<html lang="id">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JYZ42Z5BK7"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JYZ42Z5BK7');
+  // Catat klik ke aplikasi (subdomain *.octonaut.id atau /Gtwin/) sebagai event klik_aplikasi
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a) return;
+    var u;
+    try { u = new URL(a.href, location.href); } catch (err) { return; }
+    var isApp = /\.octonaut\.id$/.test(u.hostname) || /^\/Gtwin\//.test(u.pathname);
+    if (u.hostname === 'octonaut.id' && u.pathname === '/kalkulator/' && a.dataset.cta) {
+      gtag('event', 'klik_cta_kalkulator', { posisi: a.dataset.cta, halaman: location.pathname });
+      return;
+    }
+    if (!isApp) return;
+    gtag('event', 'klik_aplikasi', {
+      app_host: u.hostname + u.pathname,
+      teks_tombol: (a.textContent || '').trim().replace(/\s+/g, ' ').slice(0, 60)
+    });
+  });
+</script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Desain Rumah Tropis: Atap, Tritisan, dan Cara Mengukurnya</title>
+<meta name="description" content="Desain rumah tropis dimulai dari atap: kemiringan untuk hujan, tritisan yang membayangi dinding, ruang bawah atap, OTTV SNI 6389:2020, dan rumus tritisan.">
+<link rel="canonical" href="https://octonaut.id/belajar/atap-dan-tritisan-rumah-tropis/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#0F141C">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="id_ID">
+<meta property="og:site_name" content="Octonaut">
+<meta property="og:url" content="https://octonaut.id/belajar/atap-dan-tritisan-rumah-tropis/">
+<meta property="og:title" content="Desain Rumah Tropis: Atap, Tritisan, dan Cara Mengukurnya">
+<meta property="og:description" content="Desain rumah tropis dimulai dari atap: kemiringan untuk hujan, tritisan yang membayangi dinding, ruang bawah atap, OTTV SNI 6389:2020, dan rumus tritisan.">
+<meta property="og:image" content="https://octonaut.id/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Logo Octonaut: gurita berhelm proyek, BIM · Architecture · Construction">
+<meta property="article:published_time" content="2027-01-02">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="../belajar.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Desain rumah tropis dimulai dari atap: tritisan, kemiringan, dan cara mengira panjang overstek", "description": "Desain rumah tropis dimulai dari atap: kemiringan untuk hujan, tritisan yang membayangi dinding, ruang bawah atap, OTTV SNI 6389:2020, dan rumus tritisan.", "inLanguage": "id-ID", "datePublished": "2027-01-02", "dateModified": "2027-01-02", "author": {"@type": "Person", "@id": "https://octonaut.id/penulis/gildam-satria/#person", "name": "Gildam Satria", "honorificPrefix": "Ar.", "honorificSuffix": "S.T., M.T., IPM, IAI", "jobTitle": "Arsitek", "url": "https://octonaut.id/penulis/gildam-satria/", "sameAs": ["https://www.linkedin.com/in/gildam-satria-751ba28b/"], "worksFor": {"@id": "https://octonaut.id/#org"}}, "publisher": {"@type": "Organization", "@id": "https://octonaut.id/#org", "name": "Octonaut", "url": "https://octonaut.id/", "logo": {"@type": "ImageObject", "url": "https://octonaut.id/logo.png"}}, "image": "https://octonaut.id/og.jpg", "mainEntityOfPage": "https://octonaut.id/belajar/atap-dan-tritisan-rumah-tropis/", "isPartOf": {"@type": "CreativeWorkSeries", "name": "Seri Arsitektur Nusantara"}, "about": [{"@type": "Thing", "name": "Arsitektur nusantara"}, {"@type": "Thing", "name": "SKKNI Arsitektur unit 009 Mengevaluasi Integrasi Sistem Kinerja Lingkungan pada Rancangan Arsitektur"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Berapa lebar tritisan rumah tropis yang ideal?", "acceptedAnswer": {"@type": "Answer", "text": "Tidak ada satu angka. Lebar tritisan bergantung pada tinggi tepinya dari jendela dan sudut matahari di sisi itu. Pakai rumus P = D / tan θ lalu cek bayangannya di model 3D."}}, {"@type": "Question", "name": "Berapa kemiringan atap rumah tropis?", "acceptedAnswer": {"@type": "Answer", "text": "Beberapa tulisan menyarankan sekitar 30 derajat atau lebih untuk membuang hujan deras. Batas yang mengikat adalah kemiringan minimum dari produsen penutup atap yang dipakai."}}, {"@type": "Question", "name": "Apa itu OTTV dan berapa batasnya?", "acceptedAnswer": {"@type": "Answer", "text": "OTTV adalah nilai perpindahan panas menyeluruh lewat dinding luar. SNI 6389:2020 menetapkan batas 35 W/m², dan untuk atap RTTV juga 35 W/m² atau 10 W/m² bila atap tanpa bidang kaca."}}, {"@type": "Question", "name": "Apakah tritisan bisa menurunkan OTTV?", "acceptedAnswer": {"@type": "Answer", "text": "Bisa. SNI 6389:2020 memasukkan peneduh luar seperti tritisan dan sirip ke hitungan lewat koefisien peneduh efektif, sehingga jendela yang terbayangi meneruskan lebih sedikit panas matahari."}}, {"@type": "Question", "name": "Kenapa atap datar kurang cocok untuk rumah tropis?", "acceptedAnswer": {"@type": "Answer", "text": "Atap datar rawan bocor saat hujan deras dan butuh drainase yang baik. Atap datar juga tidak memberi tritisan dan rongga udara di bawah atap seperti atap miring."}}]}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://octonaut.id/"}, {"@type": "ListItem", "position": 2, "name": "Belajar", "item": "https://octonaut.id/belajar/"}, {"@type": "ListItem", "position": 3, "name": "Arsitektur Nusantara", "item": "https://octonaut.id/belajar/arsitektur-nusantara/"}, {"@type": "ListItem", "position": 4, "name": "Desain rumah tropis dimulai dari atap: tritisan, kemiringan, dan cara mengira panjang overstek", "item": "https://octonaut.id/belajar/atap-dan-tritisan-rumah-tropis/"}]}, {"@type": "VideoObject", "@id": "https://www.youtube.com/watch?v=nnDVsGXuH4k", "name": "Rumah Tropis Mulai dari Atap: Cara Hitung Tritisan", "description": "Short 30 detik seri Arsitektur Nusantara bagian 11: Rumah Tropis Mulai dari Atap: Cara Hitung Tritisan. Pasangan artikel di octonaut.id.", "thumbnailUrl": ["https://i.ytimg.com/vi/nnDVsGXuH4k/hqdefault.jpg"], "uploadDate": "2026-12-22T19:32:44-08:00", "duration": "PT30S", "contentUrl": "https://www.youtube.com/watch?v=nnDVsGXuH4k", "embedUrl": "https://www.youtube.com/embed/nnDVsGXuH4k", "inLanguage": "id", "publisher": {"@type": "Organization", "name": "Octonaut", "url": "https://octonaut.id/", "sameAs": ["https://www.youtube.com/@octonautid"]}}]}</script>
+</head>
+<body>
+<div class="wrap">
+
+<header class="nav">
+<a class="logo" href="/"><img src="/logo-mark.svg" width="40" height="39" alt="" aria-hidden="true"><span>OCTONAUT</span></a>
+<nav aria-label="Navigasi utama">
+<a href="/#produk">Produk</a>
+<a href="/academy/">Octonaut Academy</a>
+<a class="btn" href="/#produk">Buka aplikasi</a>
+</nav>
+</header>
+
+<section class="phead">
+<div class="crumbs"><a href="/">Beranda</a> / <a href="/belajar/">Belajar</a> / <a href="/belajar/arsitektur-nusantara/">Arsitektur Nusantara</a> / <a href="/academy/arsitek/#unit-009">Unit 009</a></div>
+<span class="tag" style="align-self:flex-start;color:var(--accent)">ARSITEKTUR NUSANTARA · PRINSIP DESAIN TROPIS</span>
+<h1>Desain rumah tropis dimulai dari atap: tritisan, kemiringan, dan cara mengira panjang overstek</h1>
+<p class="lede">Rumah di Nusantara dirancang dari atap, bukan dari dinding. Atap yang besar dan tritisan yang lebar memayungi dinding dan jendela dari matahari dan hujan. Artikel ini menjelaskan alasannya, kaitannya dengan OTTV, dan cara menghitung panjang tritisan dengan geometri sederhana.</p>
+<div class="meta"><span>Ditulis oleh <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> · <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">LinkedIn</a></span><span>Terbit 2 Januari 2027</span><span>Seri Arsitektur Nusantara · bagian 11 dari 24 · <a href="/belajar/arsitektur-nusantara/">Pengantar dan daftar seri</a></span></div>
+</section>
+
+<main class="article">
+<article class="prose">
+
+<div class="fact"><div><b>35 W/m²</b><span>batas OTTV dinding luar menurut SNI 6389:2020</span></div><div><b>10 W/m²</b><span>batas RTTV atap yang tidak punya bidang kaca, menurut SNI 6389:2020</span></div><div><b>2008</b><span>tahun Prijotomo menyampaikan orasi Arsitektur Nusantara: Arsitektur Perteduhan di ITS</span></div></div>
+
+<div class="note"><strong>Ringkasnya:</strong> di iklim tropis lembap, atap adalah peneduh utama. Kemiringannya membuang hujan, tritisannya membayangi dinding dan jendela, dan ruang di bawahnya menyangga panas sebelum masuk ke kamar. Panjang tritisan bisa dikira dari sudut matahari dengan rumus P = D / tan θ, lalu diperiksa dengan analisis matahari.</div>
+
+<p>Kalau rumah tropis disederhanakan menjadi satu elemen, elemen itu adalah atap. Pada 19 April 2008, Josef Prijotomo menyampaikan orasi guru besar di ITS berjudul <em>Arsitektur Nusantara: Arsitektur Perteduhan dan Arsitektur Liyan</em>. Menurut laporan ITS, ia menyebut arsitektur Jawa lebih mengarah pada konsep berteduh daripada berlindung.</p>
+<p>Prijotomo juga membandingkan urutan merancang. Arsitektur manca dimulai dari denah dan diakhiri dengan atap. Arsitektur Nusantara dimulai dengan mengamankan atap. Dinding tidak wajib, karena bangunan perteduhan ingin menyatu dengan lingkungannya.</p>
+
+<h2>Atap sebagai peneduh, bukan penutup</h2>
+<p>Gagoek Hardiman (2012) merangkum prinsip dasar arsitektur tradisional Nusantara: atap untuk perlindungan terhadap radiasi matahari dan air hujan. Dua beban iklim utama di Indonesia memang datang dari atas. Matahari tinggi hampir sepanjang tahun, dan hujan bisa turun deras dengan angin.</p>
+<p>Karena itu, atap rumah adat sering tampak dominan dibanding dindingnya. Atap tidak hanya menutup ruang dalam. Ia juga membayangi teras, dinding, dan halaman di sekitarnya. Di bawah atap seperti ini, kegiatan bisa berlangsung di ruang setengah terbuka yang tetap teduh dan kering.</p>
+
+<h2>Kemiringan atap untuk hujan deras</h2>
+<p>Atap miring membuang air lebih cepat dan lebih jarang bocor dibanding atap datar. Kajian Junita dkk. (2025) tentang arsitektur tropis di Indonesia menyebut atap datar rawan bocor dan butuh drainase yang baik bila dipakai. Kajian yang sama menyebut curah hujan bisa lebih dari 3000 mm per tahun.</p>
+<p>Berapa derajat? Dua tulisan yang kami buka menyarankan sekitar 30 derajat atau lebih (Nugroho dan Wahyuningrum, 2013; Junita dkk., 2025). Keduanya tidak menyertakan data pendukung. Batas yang mengikat di lapangan adalah kemiringan minimum produk penutup atap yang dipakai, sesuai petunjuk produsennya.</p>
+
+<h2>Tritisan: payung untuk dinding dan jendela</h2>
+<p>Tritisan atau overstek adalah bagian atap yang menjorok keluar dari dinding. Fungsinya dua. Pertama, membayangi dinding dan bukaan dari matahari langsung. Kedua, menahan hujan yang terbawa angin supaya tidak membasahi dinding dan masuk lewat jendela (Hardiman, 2012; Junita dkk., 2025).</p>
+<p>Dinding yang tidak terkena matahari langsung lebih sedikit menyimpan panas. Jendela yang terbayangi meneruskan lebih sedikit panas matahari ke dalam ruang. Inilah yang dihitung dalam OTTV.</p>
+
+<h3>Hubungannya dengan OTTV dan SNI 6389:2020</h3>
+<p>SNI 6389:2020 tentang konservasi energi selubung bangunan pada bangunan gedung menetapkan nilai OTTV dinding luar tidak boleh melebihi 35 W/m². Untuk atap, batas RTTV juga 35 W/m², atau 10 W/m² bila atap tidak punya bidang kaca.</p>
+<p>Peneduh luar masuk ke hitungan lewat koefisien peneduh. Koefisien peneduh sistem fenestrasi dihitung sebagai SC = SCk × SCeff, yaitu koefisien kaca dikali koefisien peneduh efektif. SNI ini membedakan peneduh horizontal (tritisan), sirip vertikal, dan kombinasi keduanya. Tirai dan krei di dalam ruang diabaikan dalam OTTV. Artinya, tritisan yang dirancang baik bisa menurunkan OTTV tanpa mengganti kaca.</p>
+<p>Standar ini berlaku untuk bangunan gedung, tetapi logikanya berguna juga untuk rumah. Cara membaca hasil OTTV dari model dijelaskan di artikel <a href="/belajar/analisis-energi-model-ifc/">analisis energi model IFC</a>. Pemeriksaan di lapangan agar kaca dan atap sesuai hitungan dibahas di <a href="/belajar/pengawasan-selubung-bangunan/">pengawasan selubung bangunan</a>.</p>
+
+<h2>Ruang di bawah atap sebagai penyangga panas</h2>
+<p>Atap menerima panas matahari paling banyak. Ruang di antara penutup atap dan plafon menjadi lapisan udara yang menahan sebagian panas itu sebelum sampai ke kamar. Junita dkk. (2025) menyebut ruang di bawah atap miring membantu mengurangi panas, dan mengutip Shang dkk. (2020) bahwa rongga plafon dan lapisan reflektif menambah tahanan termal.</p>
+<p>Warna juga berpengaruh. Permukaan atap berwarna terang menyerap radiasi matahari lebih sedikit daripada yang gelap. Pada rumah tradisional, ruang bawah atap sering dipakai juga, misalnya rakkeang rumah Bugis untuk menyimpan padi.</p>
+
+<div class="tw"><table>
+<thead><tr><th>Elemen atap</th><th>Fungsi</th><th>Ukuran rujukan atau aturan praktis</th></tr></thead>
+<tbody>
+<tr><td>Kemiringan bidang atap</td><td>Membuang hujan deras dengan cepat</td><td>Sekitar 30 derajat atau lebih disarankan Nugroho dan Wahyuningrum (2013) serta Junita dkk. (2025); batas minimum mengikuti produk penutup atap</td></tr>
+<tr><td>Tritisan atau overstek</td><td>Membayangi dinding dan jendela, menahan tempias</td><td>Tidak ada angka seragam di sumber yang dibuka; kira dengan P = D / tan θ</td></tr>
+<tr><td>Peneduh pada jendela</td><td>Mengurangi panas matahari lewat kaca</td><td>Masuk OTTV sebagai SC = SCk × SCeff (SNI 6389:2020)</td></tr>
+<tr><td>Atap secara keseluruhan</td><td>Membatasi panas yang masuk lewat atap</td><td>RTTV maksimum 35 W/m², atau 10 W/m² tanpa bidang kaca (SNI 6389:2020)</td></tr>
+<tr><td>Rongga atap dan plafon</td><td>Menyangga panas sebelum masuk ruang</td><td>Rongga dan lapisan reflektif menambah tahanan termal (Junita dkk., mengutip Shang dkk.)</td></tr>
+<tr><td>Warna penutup atap</td><td>Mengurangi panas yang diserap</td><td>Warna terang menyerap lebih sedikit radiasi (Junita dkk., 2025)</td></tr>
+</tbody></table></div>
+
+<h2>Mengira panjang tritisan dari sudut matahari</h2>
+<p>Bayangkan potongan tegak lurus dinding. Tepi tritisan menjorok sejauh P dari dinding. D adalah jarak tegak dari tepi tritisan ke titik terbawah yang ingin dibayangi, misalnya ambang bawah jendela. θ adalah sudut bayangan vertikal, yaitu sudut sinar matahari terhadap bidang datar bila dilihat pada potongan itu.</p>
+<p>Bayangan tepi tritisan jatuh sejauh P × tan θ di bawahnya. Supaya titik terbawah ikut terbayangi, P × tan θ harus sama dengan atau lebih besar dari D. Jadi:</p>
+<p><strong>P = D / tan θ</strong></p>
+<p>Sudut bayangan vertikal tidak sama dengan tinggi matahari, kecuali matahari tepat di depan dinding. Hubungannya: tan θ = tan(tinggi matahari) / cos(selisih azimut matahari dan arah hadap dinding). Ambil tinggi dan azimut matahari dari diagram lintasan matahari lokasi Anda.</p>
+<p><strong>Contoh dengan asumsi.</strong> Angka berikut hanya asumsi untuk latihan, bukan data lokasi tertentu. Tepi tritisan 1,9 m di atas ambang bawah jendela, jadi D = 1,9 m.</p>
+<ul>
+<li>Bila θ = 70°, tan θ ≈ 2,75, maka P ≈ 1,9 / 2,75 ≈ 0,69 m.</li>
+<li>Bila θ = 60°, tan θ ≈ 1,73, maka P ≈ 1,10 m.</li>
+<li>Bila θ = 45°, tan θ = 1, maka P = 1,9 m.</li>
+</ul>
+<p>Polanya jelas. Saat matahari rendah, tritisan yang dibutuhkan cepat memanjang. Pada dinding yang menerima matahari rendah pagi atau sore, tritisan saja sering tidak cukup. Di sana, sirip vertikal, kisi, atau pohon lebih masuk akal, dan SNI 6389:2020 juga menghitung sirip vertikal serta kombinasinya.</p>
+
+<h2>Memeriksa bayangan di LiteBIM</h2>
+<p>Rumus di atas memberi perkiraan awal. Untuk memeriksanya, modelkan rumah di <a href="https://litebim.octonaut.id/" target="_blank" rel="noopener">LiteBIM</a>. Menurut keterangan produknya, LiteBIM punya render 3D dengan bayangan matahari sesuai lokasi dan jam. Ada juga analisis indikatif energi (OTTV), lintasan matahari, dan pencahayaan dengan laporan PDF.</p>
+<p>Atap bisa dibuat dengan alat Atap untuk denah persegi atau Atap (polyline) untuk denah tidak persegi. Ada juga atap otomatis perisai atau pelana yang mengikuti bentuk denah, termasuk denah L dan T. Urutan kerjanya ada di panduan <a href="/belajar/mulai-litebim/">mulai LiteBIM</a>.</p>
+
+<h2>Pelajaran untuk merancang rumah hari ini</h2>
+<ol>
+<li><strong>Mulai dari atap.</strong> Tentukan bidang atap, tritisan, dan teras sebelum mengunci letak jendela. Jendela yang tidak terlindungi atap akan menjadi sumber panas dan tempias.</li>
+<li><strong>Hitung tritisan per sisi.</strong> Sisi yang berbeda menerima sudut matahari berbeda. Pakai P = D / tan θ untuk tiap sisi, lalu cek dengan bayangan di model.</li>
+<li><strong>Jangan andalkan tritisan untuk matahari rendah.</strong> Tambahkan sirip, kisi, atau vegetasi pada sisi yang terkena matahari pagi atau sore.</li>
+<li><strong>Beri ruang bawah atap.</strong> Rongga atap dengan lapisan reflektif dan plafon membantu menahan panas. Atap terang lebih baik daripada atap gelap untuk panas.</li>
+<li><strong>Cek aturan dan produk.</strong> Kemiringan mengikuti penutup atap yang dipilih. Untuk bangunan gedung, pastikan OTTV dan RTTV memenuhi SNI 6389:2020.</li>
+</ol>
+<p>Hubungan atap dengan aliran udara dibahas di ventilasi silang, dan penerapannya pada rumah kecil di rumah tropis tipe 36.</p>
+
+<section class="quiz" aria-label="Cek pemahaman">
+<h2>Cek pemahaman</h2>
+<p>Jawab dulu dalam hati, lalu buka jawabannya.</p>
+<details><summary>Apa maksud Prijotomo dengan arsitektur perteduhan?</summary><p>Arsitektur Nusantara dimulai dengan mengamankan atap untuk berteduh, bukan dengan dinding untuk berlindung. Dinding tidak wajib karena bangunan ingin menyatu dengan lingkungannya.</p></details>
+<details><summary>Tepi tritisan 1,5 m di atas ambang jendela dan sudut bayangan vertikal diasumsikan 60 derajat. Berapa panjang tritisan minimum?</summary><p>P = D / tan θ = 1,5 / 1,73 ≈ 0,87 m.</p></details>
+<details><summary>Bagaimana tritisan masuk ke hitungan OTTV menurut SNI 6389:2020?</summary><p>Lewat koefisien peneduh sistem fenestrasi, SC = SCk × SCeff, dengan SCeff sebagai koefisien peneduh efektif dari peneduh luar seperti tritisan dan sirip.</p></details>
+</section>
+
+<section class="quiz faq" aria-label="Pertanyaan umum">
+<h2>Pertanyaan yang sering diajukan</h2>
+<details><summary>Berapa lebar tritisan rumah tropis yang ideal?</summary><p>Tidak ada satu angka. Lebar tritisan bergantung pada tinggi tepinya dari jendela dan sudut matahari di sisi itu. Pakai rumus P = D / tan θ lalu cek bayangannya di model 3D.</p></details>
+<details><summary>Berapa kemiringan atap rumah tropis?</summary><p>Beberapa tulisan menyarankan sekitar 30 derajat atau lebih untuk membuang hujan deras. Batas yang mengikat adalah kemiringan minimum dari produsen penutup atap yang dipakai.</p></details>
+<details><summary>Apa itu OTTV dan berapa batasnya?</summary><p>OTTV adalah nilai perpindahan panas menyeluruh lewat dinding luar. SNI 6389:2020 menetapkan batas 35 W/m², dan untuk atap RTTV juga 35 W/m² atau 10 W/m² bila atap tanpa bidang kaca.</p></details>
+<details><summary>Apakah tritisan bisa menurunkan OTTV?</summary><p>Bisa. SNI 6389:2020 memasukkan peneduh luar seperti tritisan dan sirip ke hitungan lewat koefisien peneduh efektif, sehingga jendela yang terbayangi meneruskan lebih sedikit panas matahari.</p></details>
+<details><summary>Kenapa atap datar kurang cocok untuk rumah tropis?</summary><p>Atap datar rawan bocor saat hujan deras dan butuh drainase yang baik. Atap datar juga tidak memberi tritisan dan rongga udara di bawah atap seperti atap miring.</p></details>
+</section>
+
+<aside class="note">Artikel ini mendukung unit <a href="/academy/arsitek/#unit-009">N.71ARS00.009.1 Mengevaluasi Integrasi Sistem Kinerja Lingkungan pada Rancangan Arsitektur</a> di SKKNI bidang Arsitektur (<a href="https://jdih.kemnaker.go.id/peraturan/detail/3037/keputusan-menteri-ketenagakerjaan-nomor-120-tahun-2026" target="_blank" rel="noopener">Kepmenaker No. 120 Tahun 2026</a>). Materi ringkas, latihan, video, dan rujukan unit ada di <a href="/academy/arsitek/">Jalur Arsitek</a>. Octonaut Academy adalah media belajar mandiri, bukan pelatihan atau sertifikasi resmi.</aside>
+
+<div class="pn"><a class="prev" href="/belajar/mbaru-niang-wae-rebo/"><small>← Bagian 10</small>Mbaru Niang Wae Rebo</a></div>
+
+<aside class="cta-kalk" aria-label="Kalkulator lahan"><p><strong>Merancang rumah atau bangunan kecil?</strong> Cek batas luas bangunan (KDB, KLB, KDH, GSB) dan perkiraan biaya bangun lahan Anda di Kalkulator Octonaut, gratis tanpa login.</p><a href="/kalkulator/" data-cta="bawah">Buka kalkulator →</a></aside>
+
+<section class="yt-videos" aria-label="Video singkat">
+<h2>Video singkat</h2>
+<figure class="yt-video short"><div class="yt-frame"><iframe src="https://www.youtube.com/embed/nnDVsGXuH4k" title="Rumah Tropis Mulai dari Atap: Cara Hitung Tritisan" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><figcaption>Rumah Tropis Mulai dari Atap: Cara Hitung Tritisan · <a href="https://www.youtube.com/watch?v=nnDVsGXuH4k" target="_blank" rel="noopener">Tonton di YouTube</a> · <a href="https://www.youtube.com/playlist?list=PLBp3xUXX9Ec0" target="_blank" rel="noopener">Semua 24 video seri ini</a></figcaption></figure>
+</section>
+
+<aside class="yt-cta"><p>Lebih mudah dengan video? Tonton ke-24 video singkat seri Arsitektur Nusantara dalam satu playlist di YouTube.</p><a class="yt" href="https://www.youtube.com/playlist?list=PLBp3xUXX9Ec0" target="_blank" rel="noopener"><svg width="30" height="30" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#fff"/><path d="M10 8.2v7.6l6-3.8z" fill="#FF0033"/></svg><span>Buka playlist <small>@octonautid</small></span></a></aside>
+<aside class="author-card" aria-label="Tentang penulis"><b>Tentang penulis.</b> <a href="/penulis/gildam-satria/" rel="author">Ar. Gildam Satria, S.T., M.T., IPM, IAI</a> adalah arsitek yang menyusun aplikasi dan materi belajar Octonaut. <a href="https://www.linkedin.com/in/gildam-satria-751ba28b/" target="_blank" rel="noopener">Profil LinkedIn</a>.</aside>
+<section class="sources">
+<h2>Sumber</h2>
+<ul><li><a href="https://www.its.ac.id/news/gubes-ke-65-angkat-arsitektur-nusantara-sebagai-liyan/" target="_blank" rel="noopener">Gubes ke-65 Angkat Arsitektur Nusantara sebagai Liyan</a>, ITS: Orasi Prijotomo 19 April 2008, konsep berteduh vs berlindung, desain dimulai dari atap, dinding tidak wajib.</li><li><a href="https://jurnal.ubl.ac.id/index.php/ja/article/download/307/309" target="_blank" rel="noopener">Pertimbangan Iklim Tropis Lembab dalam Konsep Arsitektur Bangunan Modern</a>, Gagoek Hardiman, JA! Universitas Bandar Lampung (2012): Atap untuk perlindungan terhadap radiasi matahari dan hujan; tritisan melindungi bukaan.</li><li><a href="https://journal.um-surabaya.ac.id/architeria/article/download/16687/11395/93117" target="_blank" rel="noopener">Perkembangan Arsitektur Tropis di Indonesia</a>, Junita, Chafifah, Brilliana, ARCHIteria Vol. 4 No. 2 (2025): Kemiringan di atas 30 derajat, atap datar rawan bocor, tritisan lebar, ruang bawah atap, rongga plafon dan lapisan reflektif, warna terang, curah hujan lebih dari 3000 mm per tahun.</li><li><a href="https://ejournal.undip.ac.id/index.php/modul/article/download/4750/4300" target="_blank" rel="noopener">Kesesuaian Rumah Minimalis Terhadap Iklim Tropis</a>, Nugroho dan Wahyuningrum, MODUL Vol. 13 No. 1 (2013): Saran kemiringan atap sekitar 30 derajat; tritisan melindungi dinding dari matahari.</li><li><a href="https://greenbuilding.ft.ugm.ac.id/wp-content/uploads/sites/978/2025/03/SNI-6389_2020-OTTV.pdf" target="_blank" rel="noopener">SNI 6389:2020 Konservasi energi selubung bangunan pada bangunan gedung</a>, BSN (salinan di situs Green Building FT UGM): Batas OTTV 35 W/m², RTTV 35 dan 10 W/m², SC = SCk × SCeff, peneduh horizontal, sirip vertikal, kombinasi, tirai dalam diabaikan.</li><li><a href="https://jurnalpermukiman.pu.go.id/index.php/JP/article/download/255/pdf/1176" target="_blank" rel="noopener">Makna Ruang Sakral pada Tata Ruang Dalam Rumah Panggung Tradisional Bugis</a>, Naing, Hadi, Djamereng, Jurnal Permukiman 14(2) (2019): Rakkeang rumah Bugis dipakai menyimpan padi.</li><li>Ilustrasi dan tabel disusun Octonaut dari sumber di atas. Angka yang sumbernya berbeda ditulis sebagai rentang atau disebut sumbernya.</li></ul>
+</section>
+<div class="more"><a class="fill" href="/academy/arsitek/#unit-009">Unit 009 di Jalur Arsitek</a><a href="/belajar/">Semua artikel</a><a href="https://www.youtube.com/@octonautid" target="_blank" rel="noopener">Kanal YouTube Octonaut</a></div>
+</article>
+</main>
+
+<footer>
+<div class="row">
+<div><b>OCTONAUT</b><span>Alat bantu sederhana untuk arsitek dan kontraktor.</span></div>
+<nav aria-label="Tautan footer">
+<a href="/">Beranda</a>
+<a href="/belajar/">Belajar</a>
+<a href="https://litebim.octonaut.id/">LiteBIM</a>
+<a href="https://studio.octonaut.id/">Octopus Studio</a>
+<a href="https://www.tiktok.com/@octopusarsitek" rel="me noopener" target="_blank">TikTok</a>
+<a href="https://www.youtube.com/@octonautid" rel="me noopener" target="_blank">YouTube</a>
+</nav>
+</div>
+<div class="fine"><span>© 2027 Octonaut</span><span>Artikel ini bersifat edukasi. Untuk keputusan proyek, pakai peraturan, SNI, dan dokumen kontrak yang berlaku.</span></div>
+</footer>
+
+</div>
+</body>
+</html>

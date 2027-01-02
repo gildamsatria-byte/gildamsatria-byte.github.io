@@ -201,7 +201,8 @@ def render(a, arts, live, gtag):
             pn += f'<a class="next" href="/belajar/{next_}/"><small>Bagian {arts[next_]["no"]} →</small>{esc(arts[next_]["title"].split(":")[0])}</a>'
         pn += '</div>'
     hub_link = '' if slug == HUB else f' · <a href="/belajar/{HUB}/">Pengantar dan daftar seri</a>'
-    title = esc(a['title'] + ' · Octonaut')
+    full = a['title'] + ' · Octonaut'
+    title = esc(full if len(full) <= 60 else a['title'])
     desc = esc(a['desc'])
     return f'''<!doctype html>
 <html lang="id">
